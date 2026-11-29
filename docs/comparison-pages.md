@@ -72,5 +72,5 @@ Keep the top light: the reader should reach the table within one screen.
 - **Wiring:** routed on the product's own address (`/compare`, `/compare/`
   in `vercel.json`), listed in its sitemap and `llms.txt`, linked from the
   story page and the Plans navigation, and covered by `tests/compare.test.mjs`.
-- **Review every quarter:** re-check competitor names, products, trials and
+- **Review every six months (May and November):** re-check competitor names, products, trials and
   sources, and update the "checked" month.
