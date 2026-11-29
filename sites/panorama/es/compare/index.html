@@ -1,0 +1,387 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Nicola Anderson">
+<title>Pulsus Panorama vs Pensemos, ClearPoint Strategy, Spider Impact e ISOTools | Comparación de software de cuadro de mando integral y OKR</title>
+<meta name="description" content="Cómo se compara Pulsus Panorama con Pensemos (Suite Visión Empresarial), ClearPoint Strategy, Spider Impact e ISOTools: para qué está diseñado cada uno, qué cubre, cómo empezar y cómo probarlo, con fuentes.">
+<link rel="canonical" href="https://aboutpanorama.pulsus.tech/es/compare/">
+<link rel="alternate" hreflang="en" href="https://aboutpanorama.pulsus.tech/compare/"><link rel="alternate" hreflang="es" href="https://aboutpanorama.pulsus.tech/es/compare/"><link rel="alternate" hreflang="x-default" href="https://aboutpanorama.pulsus.tech/compare/">
+<link rel="icon" href="/sites/panorama/assets/emblem.webp">
+<meta property="og:type" content="website"><meta property="og:url" content="https://aboutpanorama.pulsus.tech/es/compare/"><meta property="og:locale" content="es_ES"><meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Pulsus Panorama vs Pensemos, ClearPoint Strategy, Spider Impact e ISOTools | Comparación de software de cuadro de mando integral y OKR">
+<meta property="og:description" content="Cómo se compara Pulsus Panorama con Pensemos (Suite Visión Empresarial), ClearPoint Strategy, Spider Impact e ISOTools: para qué está diseñado cada uno, qué cubre, cómo empezar y cómo probarlo, con fuentes.">
+<meta property="og:image" content="https://aboutpanorama.pulsus.tech/sites/panorama/assets/og-es.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f5f1">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0}
+
+/* Layout: the Pulsus Panorama site's own palette and type; copied from the English comparison page; the header follows the Spanish story and plans pages. */
+:root{
+  --paper:#f3f5f1; --paper2:#e6ebe3; --ink:#0b1f4d; --body:#3c4256; --mute:#5f6474;
+  --line:#dcd6c8; --accent:#c8102e; --good:#1d7a46; --good-t:#e3f9ea; --card:#ffffff; --us-t:#e8edf7; --hl:#fff1a8; --hl-ink:#3d3200;
+  --display:"Sora",system-ui,sans-serif; --text:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+body{background:var(--paper);color:var(--body);font:16px/1.6 var(--text)}
+a{color:var(--ink)}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+.draft{background:var(--hl);color:var(--hl-ink);font:500 13px/1.5 var(--mono);text-align:center;padding:8px 16px}
+.draft b{font-weight:600}
+header{padding-block:28px 8px}
+.brand{font:800 15px/1 var(--display);color:var(--ink);letter-spacing:.14em}
+.brand span{color:var(--accent)}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:40px 0 12px}
+h1{font:800 clamp(30px,5vw,48px)/1.1 var(--display);color:var(--ink);margin:0 0 16px;text-wrap:balance;max-width:22ch}
+h2{font:700 clamp(22px,3vw,28px)/1.2 var(--display);color:var(--ink);margin:0 0 12px;text-wrap:balance}
+h3{font:700 17px/1.3 var(--display);color:var(--ink);margin:0 0 8px}
+p{margin:0 0 14px;max-width:66ch}
+.lede{font-size:18px}
+section{padding-block:36px;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.meta{font:400 13px/1.5 var(--mono);color:var(--mute)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:36px;align-items:center;border-top:0}
+.hero h1{font-size:clamp(30px,4.4vw,46px)}
+.heroshot{margin:0;min-width:0}
+.heroshot img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(11,31,77,.45);background:#fff}
+.heroshot figcaption{font-size:12px;color:var(--mute);margin-top:8px}
+@media (max-width:820px){.hero{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:4px 0 8px}
+.tile{display:grid;grid-template-columns:36px 1fr;column-gap:12px;row-gap:2px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.tile svg{grid-row:1/3;width:36px;height:36px;padding:7px;border-radius:9px;background:var(--us-t);fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tile b{font:700 15px/1.3 var(--display);color:var(--ink)}
+.tile span{font-size:14px;line-height:1.45}
+.chip{display:inline-block;font:500 12px/1.2 var(--text);padding:5px 9px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--body);margin:0 4px 6px 0;white-space:nowrap}
+td.us .chip{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.mini{font-size:12px;margin-left:2px}
+.note{display:block;font-size:12px;color:var(--mute)}
+td.span{color:var(--mute);font-style:italic;background:var(--card)}
+.src{display:block;font:400 11px/1.4 var(--mono);color:var(--mute);margin-top:4px;letter-spacing:.02em}
+.src a{color:var(--accent);text-decoration:none;font-weight:500}
+.src.us{color:var(--paper);opacity:.75}
+.sub{display:block;font-weight:400}
+.pl{display:inline-flex;align-items:center;gap:8px}
+.emb{width:22px;height:22px;border-radius:6px;background:#fff;padding:2px}
+.emb-chip{display:inline-flex;align-items:center;gap:6px}
+.emb-chip img{width:16px;height:16px;border-radius:4px;background:#fff}
+.scrollhint{display:none}
+@media (max-width:900px){.scrollhint{display:block;margin-top:8px}}
+
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);margin-top:18px}
+table{border-collapse:collapse;width:100%;min-width:860px;font-size:14px}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{font:600 13px/1.3 var(--text);color:var(--ink);background:var(--paper2)}
+thead th.us{background:var(--ink);color:var(--paper)}
+tbody th{font-weight:600;color:var(--ink);width:130px;min-width:130px}
+td.us{background:var(--us-t);color:var(--ink);font-weight:500}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+sup a{font:500 11px/1 var(--mono);text-decoration:none;color:var(--accent);padding-left:2px}
+.owners{background:var(--ink);color:var(--paper);border-radius:12px;padding:28px 24px;margin-top:8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.owners h2{color:var(--paper);grid-column:1/-1;margin:0}
+.owners p{color:var(--paper);opacity:.9;margin:0;font-size:15px}
+.owners b{display:block;font:700 15px/1.3 var(--display);margin-bottom:6px;opacity:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
+.card p{font-size:14px;line-height:1.5;margin-bottom:0}
+.card .when{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.card.us{border-color:var(--ink);background:var(--us-t)}
+.card.us .when{color:var(--ink)}
+.shots{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:16px;align-items:start}
+.shots figure{margin:0;min-width:0}
+.shots img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+@media (max-width:700px){.shots{grid-template-columns:1fr 1fr}.shots figure:first-child{grid-column:1/-1}}
+ul{margin:0 0 14px;padding-left:20px;max-width:70ch}
+li{margin-bottom:8px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-block;font:600 15px/1 var(--text);padding:13px 18px;border-radius:8px;text-decoration:none}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid var(--ink);color:var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ol.sources{font-size:14px;padding-left:22px;max-width:80ch}
+ol.sources li{margin-bottom:6px;overflow-wrap:anywhere}
+footer{padding-block:24px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+footer p{max-width:none}
+:root{--red:#c8102e}
+header.site{border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.nav nav{display:flex;gap:22px;margin-left:auto;font:500 15px 'IBM Plex Sans'}.nav nav a{color:var(--ink);text-decoration:none}
+@media(max-width:760px){.nav nav{display:none}}
+/* Pulsus lockup, as on the parent site: PULSUS, the product between red rules, the strapline */
+.lockup{display:inline-flex;flex-direction:column;align-items:stretch;color:var(--ink);text-decoration:none;font-family:Sora}
+.lockup .wm{font-weight:800;font-size:34px;letter-spacing:.2em;display:flex;align-items:baseline;gap:1px;margin-right:-.2em;line-height:1}
+.lockup .u{position:relative}
+.lockup .u::after{content:"";position:absolute;left:calc(50% - .085em);top:50%;width:.2em;height:.2em;margin:-.12em 0 0 -.1em;border-radius:50%;background:var(--red)}
+.lockup .prod{display:flex;align-items:center;gap:10px;font:700 12px/1 'IBM Plex Sans';letter-spacing:.5em;margin:5px 0 6px;color:var(--red)}
+.lockup .prod::before,.lockup .prod::after{content:"";flex:1;height:1.5px;background:var(--red)}
+.lockup .prod span{margin-right:-.5em}
+.lockup .tag{font:500 11.5px/1 'IBM Plex Sans';letter-spacing:.06em;text-align:center;color:var(--ink)}
+.lockup .tag b{color:var(--red);font-weight:500}
+.nav{height:92px}
+@media(max-width:760px){.lockup .wm{font-size:26px}.lockup .prod{font-size:10px;letter-spacing:.45em}.lockup .tag{font-size:10px}.nav{height:80px}}
+/* Header as on the Spanish story and plans pages: suite bar, lockup, nav, EN | ES, sign in, demo, and the mobile menu */
+.suitebar{background:var(--ink);color:#cfd6ea;font:500 12.5px/1 'IBM Plex Sans';letter-spacing:.04em}
+.suitebar .wrap{display:flex;justify-content:flex-end;align-items:center;height:32px;gap:8px}
+.suitebar a{color:#fff;text-decoration:none}
+.suitebar a b{color:#ff5a73;font-weight:600}
+header .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font:600 15px 'IBM Plex Sans';white-space:nowrap}
+.btn.red{background:var(--red);color:#fff}.btn.line{border:1.5px solid var(--ink);color:var(--ink)}
+.langs{display:flex;align-items:center;gap:2px;font:600 13px 'IBM Plex Mono',monospace;color:var(--mute)}
+.langs a{color:var(--ink);text-decoration:none;padding:6px 6px;border-radius:6px}
+.langs a[aria-current]{color:var(--red);text-decoration:underline;text-underline-offset:4px}
+.mtoggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;margin-left:auto;border:1.5px solid var(--ink);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer;flex:0 0 auto}
+.mtoggle svg{width:22px;height:22px}
+.mtoggle:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+header.has-m .mtoggle{display:inline-flex}
+header.has-m .nav{gap:12px}
+.mnav{border-bottom:1px solid var(--line);background:var(--paper);box-shadow:0 18px 30px -24px rgba(11,31,77,.5);position:relative;z-index:30}
+.mnav[hidden]{display:none}
+.mnav .wrap{display:flex;flex-direction:column;padding-top:8px;padding-bottom:16px}
+.mnav a{display:block;padding:13px 4px;border-bottom:1px solid var(--line);color:var(--ink);font:600 17px 'IBM Plex Sans',sans-serif;text-decoration:none}
+.mnav a[aria-current]{color:var(--red)}
+.mnav a.msign{border-bottom:0;margin-top:10px;text-align:center;border:1.5px solid var(--ink);border-radius:10px}
+.mnav .mlang{display:flex;gap:18px;padding:12px 4px 0}
+.mnav .mlang a{border:0;padding:6px 0;font-weight:500}
+.nav nav{display:flex}
+@media(max-width:940px){header nav,header .btn.line{display:none}}
+@media(max-width:760px){header .langs{display:none}.suitebar .wrap{justify-content:center}.nav .btn.red{padding:9px 14px;font-size:14px}}
+</style>
+</head><body>
+<div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Parte de <b>Pulsus Intelligence Suite</b> →</a></div></div>
+<header class="site"><div class="wrap nav"><a class="lockup" href="/es/" aria-label="Pulsus Panorama"><span class="wm">PULS<span class="u">U</span>S</span><span class="prod"><span>PANORAMA</span></span><span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
+<nav aria-label="Principal"><a href="/es/">La historia</a><a href="/es/plans/">Precios y planes</a><a href="/es/compare/" aria-current="page">Cómo se compara</a></nav>
+<span class="langs"><a href="/compare/" hreflang="en" lang="en">EN</a><span aria-hidden="true">|</span><a href="/es/compare/" hreflang="es" lang="es" aria-current="true">ES</a></span>
+<a class="btn line" href="https://panorama.pulsus.tech/login">Iniciar sesión</a><button class="mtoggle" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><a class="btn red" href="https://executive.pulsus.tech/demo/register?app=panorama&amp;next=https%3A%2F%2Fdemo-panorama.pulsus.tech%2F">Probar demo →</a></div></header>
+<main class="wrap">
+
+
+<section class="hero">
+  <div class="herotext">
+    <div class="eyebrow">Pulsus Panorama vs Pensemos, ClearPoint Strategy, Spider Impact e ISOTools</div>
+    <h1>Un solo cuadro de mando, del consejo a cada sucursal.</h1>
+    <p class="lede">Las plataformas de estrategia suelen quedar en manos de la oficina de estrategia. Pulsus Panorama puntúa el mapa estratégico del consejo con las cifras que cada departamento, sucursal, hospital o campus registra por sí mismo, y muestra cómo se obtuvo cada puntuación. Para bancos, cooperativas, el sector público y cualquier organización con varias sedes.</p>
+    <div class="cta"><a class="btn primary" href="https://panorama.pulsus.tech/signup">Comenzar prueba gratuita</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=panorama&amp;next=https%3A%2F%2Fdemo-panorama.pulsus.tech%2F">Probar demo</a></div>
+  </div>
+  <figure class="heroshot"><img src="/sites/panorama/assets/p-strategy.webp" fetchpriority="high" alt="Mapa estratégico de Pulsus Panorama: seis objetivos en las perspectivas Financiera, Cliente, Procesos y Aprendizaje y crecimiento, unidos por causa y efecto, cada uno con su puntuación, indicadores e iniciativas" width="1040" height="640"><figcaption>El mapa estratégico en la demo de Pulsus Panorama. Organización ficticia; captura con la interfaz en inglés.</figcaption></figure>
+</section>
+
+<div class="tiles">
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M12 9H6v4M12 9h6v4M4 13h4v4H4zM10 13h4v4h-4zM16 13h4v4h-4z"/><path d="M12 9v4"/></svg><b>Cada unidad tiene su cuadro de mando</b><span>Sucursales y departamentos registran sus propias cifras, que alimentan la puntuación del consejo.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M7 16V10M12 16V6M17 16v-4"/></svg><b>Una puntuación que muestra su cálculo</b><span>Sus perspectivas y pesos, seis bandas y cada indicador detrás del número.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg><b>Empiece sin un proyecto</b><span>Cargue su cuadro de mando desde Excel, con una demo en vivo y una prueba gratuita de 14 días sin tarjeta.</span></div>
+</div>
+
+<section>
+  <h2>Lado a lado</h2>
+  <p class="meta">Para bancos y servicios financieros, cooperativas, gobierno, salud, educación superior y otras organizaciones con varias sedes, de cualquier tamaño. Datos de la competencia revisados en noviembre de 2026; las fuentes de cada competidor van numeradas bajo su nombre y se listan al final.</p>
+  <div class="tablebox">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col"></th>
+          <th scope="col" class="us"><span class="pl"><img class="emb" src="/sites/panorama/assets/emblem.webp" alt="" width="22" height="22">Pulsus Panorama</span><span class="src us">Este producto</span></th>
+          <th scope="col">Pensemos<span class="sub">Suite Visión Empresarial</span><span class="src">Fuentes <a href="#s1">1</a>, <a href="#s2">2</a></span></th>
+          <th scope="col">ClearPoint Strategy<span class="src">Fuentes <a href="#s3">3</a>, <a href="#s4">4</a></span></th>
+          <th scope="col">Spider Impact<span class="sub">antes QuickScore</span><span class="src">Fuentes <a href="#s5">5</a>, <a href="#s6">6</a></span></th>
+          <th scope="col">ISOTools<span class="sub">ESG Innova Group</span><span class="src">Fuentes <a href="#s7">7</a>, <a href="#s8">8</a></span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Diseñado para</th>
+          <td class="us">El consejo, la dirección <em>y</em> cada unidad, en un solo cuadro de mando integral</td>
+          <td>Gestión estratégica e indicadores, en una suite modular para entidades públicas y privadas</td>
+          <td>Oficinas de estrategia que informan a consejos y concejos</td>
+          <td>Programas de cuadro de mando integral y de indicadores clave</td>
+          <td>Sistemas de gestión ISO, con un módulo de cuadro de mando integral</td>
+        </tr>
+        <tr>
+          <th scope="row">Más indicado para</th>
+          <td class="us">Bancos, cooperativas, gobierno, salud, educación y organizaciones con varias sedes</td>
+          <td>Entidades públicas colombianas (MIPG y MECI) y empresas privadas</td>
+          <td>Gobierno local, salud y educación superior</td>
+          <td>Industria, gobierno y organizaciones sin fines de lucro, incluida la banca</td>
+          <td>Organizaciones que gestionan normas ISO de calidad, seguridad de la información y riesgos</td>
+        </tr>
+        <tr>
+          <th scope="row">Precio</th>
+          <td class="us"><span class="chip">Planes publicados</span><a class="mini" href="/es/plans/">Ver planes</a></td>
+          <td><span class="chip">Consulte al proveedor</span><span class="note">Tras agendar una demo</span></td>
+          <td><span class="chip">Cotización</span><span class="note">Tras una llamada de precios</span></td>
+          <td><span class="chip">Paquetes por número de usuarios</span><span class="note">Enterprise por cotización</span></td>
+          <td><span class="chip">Consulte al proveedor</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Pruébelo antes de comprar</th>
+          <td class="us"><span class="chip">Demo en vivo</span><span class="chip">Prueba gratuita de 14 días</span><span class="chip">Sin tarjeta</span></td>
+          <td><span class="chip">Demo agendada</span><span class="note">Pregunte por pruebas</span></td>
+          <td><span class="chip">Demo a solicitud</span><span class="note">Pregunte por pruebas</span></td>
+          <td><span class="chip">Recorrido personalizado</span><span class="chip">Prueba gratuita de 30 días</span></td>
+          <td><span class="chip">Demo en vivo en línea</span><span class="note">Capterra indica prueba gratuita; confírmela con el proveedor</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Cómo se empieza</th>
+          <td class="us"><span class="chip">Configuración por cuenta propia</span><span class="chip">Plantilla de Excel</span><span class="chip">Nada que instalar</span></td>
+          <td><span class="chip">Asesoría estratégica</span><span class="chip">Capacitación</span></td>
+          <td><span class="chip">Capacitación e incorporación incluidas</span></td>
+          <td><span class="chip">Incorporación y capacitación</span><span class="chip">En la nube o en sus servidores</span></td>
+          <td><span class="chip">Implantación por módulos</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Qué cubre</th>
+          <td class="us"><span class="chip">Cuadro de mando integral</span><span class="chip">Mapa estratégico</span><span class="chip">Causa y efecto</span><span class="chip">Iniciativas y gasto</span><span class="chip">OKR</span><span class="chip">Cuadros de mando de unidad</span><span class="chip">Mapa de calor</span><span class="chip">Previsión y escenarios</span><span class="chip">Análisis</span><span class="chip">Apetito de riesgo</span><span class="chip">Informe al consejo</span><span class="chip">API REST y webhooks</span></td>
+          <td><span class="chip">Balanced scorecard</span><span class="chip">Mapas estratégicos</span><span class="chip">Indicadores</span><span class="chip">Planes y proyectos</span><span class="chip">Riesgos</span><span class="chip">Mejora continua</span><span class="chip">Gestión documental</span><span class="chip">Reuniones</span><span class="chip">MIPG y MECI</span><span class="chip">Inteligencia de negocios</span></td>
+          <td><span class="chip">Cuadro de mando integral</span><span class="chip">OKR</span><span class="chip">Mapas estratégicos</span><span class="chip">Cuadros de mando en cascada</span><span class="chip">Proyectos e iniciativas</span><span class="chip">Informes a consejos y concejos</span><span class="chip">ClearPoint AI</span></td>
+          <td><span class="chip">Cuadro de mando integral</span><span class="chip">OKR</span><span class="chip">Mapas estratégicos</span><span class="chip">Iniciativas</span><span class="chip">Tableros</span><span class="chip">Informes</span><span class="chip">Reuniones y presentaciones</span></td>
+          <td><span class="chip">Cuadro de mando integral</span><span class="chip">Relaciones causa y efecto</span><span class="chip">Indicadores</span><span class="chip">Sistemas de gestión ISO</span><span class="chip">Riesgos</span><span class="chip">Cumplimiento</span><span class="chip">Proveedores</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Idioma y presencia</th>
+          <td class="us"><span class="chip">Aplicación en español</span><span class="chip">Informe al consejo en español</span><span class="note">Cada persona elige su idioma</span></td>
+          <td><span class="chip">Proveedor colombiano</span><span class="chip">Material en español</span></td>
+          <td><span class="chip">Traducción al español en ampliación</span><span class="note">Según sus notas de versión</span></td>
+          <td><span class="chip">Interfaz traducida al español</span></td>
+          <td><span class="chip">Oficinas en Chile, Colombia, México y Perú</span></td>
+        </tr>
+        <tr>
+          <th scope="row">En la suite</th>
+          <td class="us"><span class="chip">Pulsus Accord · niveles de servicio</span><span class="chip">Cifras de Pulsus Quality, Risk y Tech</span><span class="chip">Platform · Salud operativa</span></td>
+          <td colspan="4" class="span">Cada uno es una plataforma propia, con los módulos indicados en Qué cubre. Consulte a cada proveedor por sus integraciones.</td>
+        </tr>
+        <tr>
+          <th scope="row">Unidades y sucursales</th>
+          <td class="us">El cuadro de mando de cada unidad alimenta el del consejo. El acceso se define por unidad, así que una sucursal ve y registra solo sus propias cifras.</td>
+          <td colspan="4" class="span">Los cuatro describen planes alineados o cuadros de mando vinculados. Quién ve y registra cada cifra depende de cómo se configure cada uno.</td>
+        </tr>
+        <tr>
+          <th scope="row">Antes de que una cifra cuente</th>
+          <td class="us">Con las aprobaciones activadas, una cifra solo cuenta cuando la aprueba alguien distinto de quien la registró</td>
+          <td colspan="4" class="span">Pregunte a cada proveedor cómo se revisa una cifra antes de que llegue al cuadro de mando.</td>
+        </tr>
+        <tr>
+          <th scope="row">Cierre del mes</th>
+          <td class="us">Un mes cerrado sigue cerrado. Desbloquearlo requiere un motivo, y una corrección es una reexpresión registrada.</td>
+          <td colspan="4" class="span">Pregunte a cada proveedor cómo se cierra un mes reportado y cómo se muestran las correcciones posteriores.</td>
+        </tr>
+        <tr>
+          <th scope="row">Registro de cambios</th>
+          <td class="us">A prueba de manipulaciones: cada registro queda sellado al anterior</td>
+          <td colspan="4" class="span">Pregunte a cada proveedor qué historial conserva y cómo lo protege.</td>
+        </tr>
+        <tr>
+          <th scope="row">Al consejo</th>
+          <td class="us">Un informe al consejo con su marca, en PDF o PowerPoint, enviado por correo según el calendario que usted defina</td>
+          <td colspan="4" class="span">Los cuatro ofrecen informes. Pida a cada uno que arme el informe al consejo del próximo mes con cifras en vivo.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="meta scrollhint">Deslice la tabla hacia los lados para ver todos los productos.</p>
+</section>
+
+<section>
+  <div class="owners">
+    <h2>Hecho para el consejo y para el terreno, no solo para la oficina de estrategia.</h2>
+    <p><b>Una lectura del mes.</b>El Pulso da al consejo una puntuación ponderada en una de seis bandas, una barra por perspectiva con su peso y los indicadores que requieren atención.</p>
+    <p><b>Cada cifra tiene un responsable.</b>Sucursales, departamentos y responsables de indicadores registran sus propias cifras y comentarios, desde la computadora o el teléfono, y registran el avance de sus OKR.</p>
+    <p><b>El cierre del año, antes de que llegue.</b>Cada indicador se proyecta a diciembre con un rango del 80 %, para que la dirección vea qué metas están en riesgo mientras todavía hay tiempo.</p>
+  </div>
+  <div class="shots">
+    <figure><img src="/sites/panorama/assets/p-pulse.webp" loading="lazy" alt="El Pulso en Pulsus Panorama: 10 de 13 indicadores en objetivo, una puntuación ponderada de 85 en la banda Vigilar y una barra por perspectiva" width="1040" height="640"><figcaption>El Pulso: una puntuación ponderada, con su cálculo a la vista.</figcaption></figure>
+    <figure><img src="/sites/panorama/assets/pulse-phone.webp" loading="lazy" alt="El Pulso en un teléfono: 10 de 13 indicadores en objetivo, puntuación ponderada 85, Vigilar, con una barra por perspectiva" width="420" height="646"><figcaption>La misma lectura en el teléfono.</figcaption></figure>
+    <figure><img src="/sites/panorama/assets/forecast-desk.webp" loading="lazy" alt="La tarjeta de previsión de la adopción del canal digital: la proyección al cierre del año, su rango y el control para probar otro objetivo" width="524" height="389"><figcaption>La previsión de cierre de año de un indicador, con un objetivo «¿y si…?».</figcaption></figure>
+  </div>
+  <p class="meta">Pantallas de la demo de Pulsus Panorama para Meridian Financial Group, con la interfaz en inglés. La organización y las personas son ficticias. La aplicación también está disponible en español.</p>
+</section>
+
+<section>
+  <h2>Cuál elegir, y cuándo</h2>
+  <div class="grid">
+    <div class="card us">
+      <div class="when">Elija Pulsus Panorama si</div>
+      <p>Quiere el cuadro de mando integral y los OKR en un solo lugar, puntuados con las cifras que cada sucursal, departamento o campus registra por sí mismo, con una puntuación ponderada para el consejo. Y quiere probarlo usted mismo y empezar sin un proyecto.</p>
+    </div>
+    <div class="card">
+      <div class="when">Elija Pensemos si</div>
+      <p>Es una entidad pública colombiana que quiere llevar el MIPG, el MECI, el plan institucional, los riesgos y la mejora continua en una misma suite modular, con un proveedor local y acompañamiento de asesoría.</p>
+    </div>
+    <div class="card">
+      <div class="when">Elija ClearPoint si</div>
+      <p>Su oficina de estrategia dedica la mayor parte de su tiempo a preparar informes para un consejo o concejo, y quiere la incorporación incluida y soporte para varios marcos de gestión.</p>
+    </div>
+    <div class="card">
+      <div class="when">Elija Spider Impact si</div>
+      <p>Quiere una herramienta de cuadro de mando integral con larga trayectoria y la interfaz en español, puede probarla 30 días con sus propios datos y quizá necesite alojarla en sus servidores.</p>
+    </div>
+    <div class="card">
+      <div class="when">Elija ISOTools si</div>
+      <p>Su prioridad son los sistemas de gestión ISO, como calidad, seguridad de la información o riesgos, y quiere el cuadro de mando integral dentro de esa misma plataforma, con un proveedor presente en la región.</p>
+    </div>
+    <div class="card">
+      <div class="when">Siga con sus hojas de cálculo si</div>
+      <p>Su cuadro de mando es corto, tiene un solo responsable y llega al consejo pocas veces al año. Cuando se multiplican las unidades, los responsables y los meses, una hoja de cálculo hace cada vez más difícil mostrar cómo se obtuvo una puntuación y quién cambió qué.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Qué hace diferente a Pulsus Panorama</h2>
+  <ul>
+    <li><strong>Su cuadro de mando, con sus palabras.</strong> Las perspectivas, los objetivos y los indicadores salen de su propio cuadro de mando y se conservan tal como están escritos. Usted define cuánto cuenta cada perspectiva y cada indicador, y la puntuación ponderada muestra su cálculo.</li>
+    <li><strong>El terreno alimenta al consejo.</strong> Departamentos, sucursales, hospitales y campus llevan su propio cuadro de mando de unidad, ven y registran solo sus propias cifras, y suman a la puntuación de la empresa.</li>
+    <li><strong>Mapa estratégico y OKR juntos.</strong> Los objetivos se unen por causa y efecto, las iniciativas muestran su avance, su gasto y sus hitos, y un resultado clave puede seguir un indicador del cuadro de mando para que su cifra se actualice sola.</li>
+    <li><strong>Cifras que puede respaldar.</strong> Doble control con aprobaciones, meses cerrados, reexpresiones registradas y un historial a prueba de manipulaciones de cada cambio. Los datos de cada empresa se guardan por separado y cifrados con sus propias claves.</li>
+    <li><strong>La primera lectura, ya hecha, y en español.</strong> Previsiones de cierre de año con un rango del 80 % y objetivos «¿y si…?», escalado de los indicadores fuera del apetito de riesgo, y un informe al consejo en PDF o PowerPoint. Cada persona puede usar la aplicación en español o en inglés.</li>
+    <li><strong>Parte de una suite, si la quiere.</strong> Pulsus Panorama funciona por sí solo. Conectado a Pulsus Platform, su pulso alimenta la salud operativa de su organización, y los indicadores pueden vincularse a cifras aprobadas de Pulsus Quality, Risk y Tech.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Demo, prueba y precios</h2>
+  <p>Explore el cuadro de mando, el mapa estratégico y los OKR de una organización ficticia en la demo en vivo, y después haga su propia prueba de 14 días sin tarjeta. Los precios están publicados en la página de precios y planes.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://panorama.pulsus.tech/signup">Comenzar prueba gratuita</a>
+    <a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=panorama&amp;next=https%3A%2F%2Fdemo-panorama.pulsus.tech%2F">Probar demo</a>
+    <a class="btn ghost" href="/es/plans/">Ver precios y planes</a>
+  </div>
+</section>
+
+<section>
+  <h2>Fuentes y avisos</h2>
+  <p class="meta">Datos de la competencia revisados en noviembre de 2026, a partir de las fuentes públicas de cada proveedor.</p>
+  <ol class="sources">
+    <li id="s1">Pensemos, Suite Visión Empresarial: <a href="https://pensemos.com/suite-vision-empresarial/">Suite Visión Empresarial</a>; <a href="https://pensemos.com/bsc-software-balanced-scorecard/">software Balanced Scorecard</a>; <a href="https://pensemos.com/software-gestion-estrategica/">software de gestión estratégica</a>; <a href="https://pensemos.com/software-cpm/">software CPM</a>; <a href="https://pensemos.com/software-gestion-publica/">software de gestión pública</a>; <a href="https://pensemos.com/software-mipg/">software MIPG</a>; <a href="https://pensemos.com/software-erm/">software ERM</a>; <a href="https://pensemos.com/suite-vision-empresarial/mejora-continua/">mejora continua</a>; <a href="https://pensemos.com/suite-vision-empresarial/gestiondocumental/">gestión documental</a>; <a href="https://pensemos.com/suite-vision-empresarial/gestion-de-reuniones/">gestión de reuniones</a>; <a href="https://pensemos.com/business-intelligence/">business intelligence</a></li>
+    <li id="s2">Pensemos, demo y acompañamiento: <a href="https://gestion.pensemos.com/demo">agendar una demo</a>; <a href="https://gestion.pensemos.com/asesoria-estrategica">asesoría estratégica</a>; <a href="https://training.pensemos.com/display/SVE90/Bsc">Pensemos Training, Suite Visión Empresarial 9.0</a></li>
+    <li id="s3">ClearPoint Strategy: <a href="https://www.clearpointstrategy.com/features">funciones de la plataforma</a>; <a href="https://www.clearpointstrategy.com/solutions/reporting">informes a consejos y concejos</a>; <a href="https://www.clearpointstrategy.com/sectors/local-government">gobierno local</a>; <a href="https://www.clearpointstrategy.com/blog/best-balanced-scorecard-software-2026">“Best balanced scorecard software 2026”</a>; <a href="https://clearpointstrategy.com/get-a-demo">solicitar una demo</a>; idiomas: <a href="https://news.clearpointstrategy.com/">notas de versión de ClearPoint</a></li>
+    <li id="s4">Precios de ClearPoint Strategy: <a href="https://clearpointstrategy.com/pricing">clearpointstrategy.com/pricing</a>; G2: <a href="https://www.g2.com/products/clearpoint-strategy/pricing">g2.com/products/clearpoint-strategy/pricing</a></li>
+    <li id="s5">Spider Impact, de Spider Strategies: <a href="https://www.spiderstrategies.com/balanced-scorecard-software/">software de cuadro de mando integral</a>; <a href="https://www.spiderstrategies.com/industry/banking-and-finance/">banca y finanzas</a>; <a href="https://www.spiderstrategies.com/scoreboard-quickscore/">“QuickScore &amp; Scoreboard are now Spider Impact”</a>; <a href="https://support.spiderstrategies.com/hc/en-us/articles/360041175212-Strategy-Maps">mapas estratégicos</a>; idiomas: <a href="https://www.spiderstrategies.com/faq/">preguntas frecuentes</a>; sitio del producto <a href="https://www.spiderstrategies.com/">spiderstrategies.com</a></li>
+    <li id="s6">Precios, prueba e incorporación de Spider Impact, según su distribuidor internacional Intrafocus: <a href="https://www.intrafocus.com/pricing/">precios y planes</a>, <a href="https://www.intrafocus.com/free-trial/">prueba gratuita</a>; opciones de despliegue, Capterra: <a href="https://www.capterra.com/p/113352/SpiderImpact/">capterra.com/p/113352/SpiderImpact</a></li>
+    <li id="s7">ISOTools, de ESG Innova Group: <a href="https://www.isotools.us/soluciones/gobierno-corporativo/balanced-scorecard/">Balanced Scorecard</a>; <a href="https://isotools.us/software/estrategia-balanced-scorecard">software Balanced Scorecard</a>; <a href="https://isotools.org/about-us/">sobre ISOTools y sus oficinas</a>; <a href="https://www.esginnova.com/sala-de-prensa/iso-90012026-llega-a-cdmx-junto-a-isotools/">“ISO 9001:2026 llega a CDMX junto a ISOTools”</a>; <a href="https://www.esginnova.com/sala-de-prensa/nuevo-caso-de-exito-bodegas-norton-en-argentina/">caso de éxito por módulos</a></li>
+    <li id="s8">ISOTools, demo y modelo de precios: <a href="https://co.isotools.org/inscribete-de-forma-gratuita-en-la-demo-en-vivo-de-isotools-excellence/">demo en vivo de ISOTools Excellence</a>; Capterra: <a href="https://www.capterra.es/software/179366/isotools">capterra.es/software/179366/isotools</a></li>
+  </ol>
+</section>
+
+</main>
+<footer class="wrap">
+  <p>Pensemos, Suite Visión Empresarial, ClearPoint Strategy, ClearPoint, Spider Impact, Spider Strategies, QuickScore, Intrafocus, ISOTools y ESG Innova son marcas de sus respectivos titulares. Se mencionan aquí solo para comparar productos. Pulsus Panorama no está afiliado, respaldado ni patrocinado por ninguno de ellos. Datos revisados en noviembre de 2026 a partir de fuentes públicas.</p>
+  <p>Pulsus Panorama · Parte de Pulsus Intelligence Suite · Un producto de Tumblehill Labs, estudio de productos de Tumblehill Holdings LLC.</p>
+</footer>
+<script>
+(function(){
+ const h=document.querySelector('header'),b=h&&h.querySelector('.mtoggle');if(!b)return;
+ const nav=h.querySelector('nav'),sign=h.querySelector('.btn.line'),langs=h.querySelector('.langs');
+ const m=document.createElement('div');m.id='mnav';m.className='mnav';m.hidden=true;const w=document.createElement('div');w.className='wrap';m.appendChild(w);
+ if(nav)nav.querySelectorAll('a').forEach(a=>{const c=a.cloneNode(true);w.appendChild(c);});
+ if(sign){const c=sign.cloneNode(true);c.className='msign';w.appendChild(c);}
+ if(langs){const l=document.createElement('div');l.className='mlang';langs.querySelectorAll('a').forEach(a=>l.appendChild(a.cloneNode(true)));w.appendChild(l);}
+ h.after(m);
+ const hidden=el=>!el||getComputedStyle(el).display==='none';
+ function fit(){const need=(nav&&hidden(nav))||(sign&&hidden(sign))||(langs&&hidden(langs));h.classList.toggle('has-m',!!need);if(!need)close();}
+ function open(){m.hidden=false;b.setAttribute('aria-expanded','true');const f=w.querySelector('a');f&&f.focus();}
+ function close(){m.hidden=true;b.setAttribute('aria-expanded','false');}
+ b.addEventListener('click',()=>m.hidden?open():close());
+ w.addEventListener('click',e=>{if(e.target.closest('a'))close();});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden){close();b.focus();}});
+ document.addEventListener('click',e=>{if(!m.hidden&&!m.contains(e.target)&&!b.contains(e.target))close();});
+ addEventListener('resize',fit);fit();
+})();
+</script>
+
+</body></html>
