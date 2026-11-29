@@ -172,6 +172,18 @@ main.wrap{padding-top:0}
 .nav nav a{white-space:nowrap}
 header .wrap.nav{max-width:1180px}@media(max-width:1030px){header .nav>nav{display:none}header .nav .btn.line{display:none}}.nav nav{gap:18px}.nav .btn{white-space:nowrap;flex:none}
 @media(min-width:1100px){.tablebox table:not(.cap){min-width:0;table-layout:fixed;font-size:13px}.tablebox table:not(.cap) th,.tablebox table:not(.cap) td{padding:10px 9px}.tablebox table:not(.cap) tbody th{width:112px;min-width:0}.tablebox table:not(.cap) .chip{white-space:normal;font-size:11.5px;padding:4px 8px}}
+.tilehead{margin:8px 0 10px}
+.grid.three{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+@media(min-width:900px){.grid.three{grid-template-columns:repeat(3,1fr)}}
+.life{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;max-width:none}
+.life li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:4px;margin:0;position:relative}
+.life li:last-child{background:var(--us-t);border-color:var(--ink)}
+.life .n{font:500 12px/1 var(--mono);color:var(--accent)}
+.life b{font:700 16px/1.25 var(--display);color:var(--ink)}
+.life li span:last-child{font-size:14px;line-height:1.45}
+@media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
+.hero{grid-template-columns:1fr!important;padding-block:40px 28px}.hero .herotext{max-width:780px}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -181,22 +193,14 @@ header .wrap.nav{max-width:1180px}@media(max-width:1030px){header .nav>nav{displ
 <svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
 <main class="wrap">
 
-
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Quality vs SafetyCulture, GoAudits, Ideagen Quality Management and Octave Reliance</div>
-    <h1>Quality management that proves the fix, at every site.</h1>
-    <p class="lede">Inspection apps capture the check, and enterprise quality systems run the quality programme. Pulsus Quality follows each finding from a review on a phone to a verified fix, and shows what keeps coming back, site by site.</p>
+    <h1>Inspections. Verified fixes. Measurable improvement.</h1>
+    <p class="lede">See what was checked at every site, what fell short, what was fixed and what keeps coming back. Pulsus Quality follows each finding from a review on a phone to an independently verified fix, and imports your sites, people and open actions from Excel or CSV.</p>
     <div class="cta"><a class="btn primary" href="https://quality.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=quality&amp;next=https%3A%2F%2Fdemo-quality.pulsus.tech%2F">Try the demo</a></div>
   </div>
-  <figure class="heroshot"><img src="/sites/quality/assets/q-pulse.webp" fetchpriority="high" alt="Pulsus Quality Pulse screen: defect, resolution and recurring rates across six branches" width="1280" height="768"><figcaption>The Pulse in the Pulsus Quality demo. Fictional organisation.</figcaption></figure>
 </section>
-
-<div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><b>Fixes are proven, not claimed</b><span>Nobody approves their own review, and someone independent verifies every action.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/><path d="M12 8v4l2.5 2"/></svg><b>Repeat defects surface</b><span>Recurring issues are detected and traced to the process area behind them.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg><b>Start without a project</b><span>Self-service set-up, a live demo and a 14-day free trial with no card.</span></div>
-</div>
 
 <section>
   <h2>Side by side</h2>
@@ -263,36 +267,28 @@ header .wrap.nav{max-width:1180px}@media(max-width:1030px){header .nav>nav{displ
           <td><span class="chip">Document control</span><span class="chip">Change management</span><span class="chip">Audit management</span><span class="chip">CAPA</span><span class="chip">Training</span><span class="chip">Supplier quality</span></td>
         </tr>
         <tr>
-          <th scope="row">Across the suite</th>
-          <td class="us"><span class="chip">Pulsus Assurance · with Pulsus Risk</span><span class="chip">Platform · Operational Health</span></td>
-          <td colspan="4" class="span">Each sells further plans, modules or applications, listed under What's covered.</td>
-        </tr>
-        <tr>
           <th scope="row">On a phone</th>
           <td class="us">Inspectors review in the browser, saved on the device as they type. No app to install.</td>
           <td><span class="chip">Mobile app</span><span class="chip">Works offline</span></td>
           <td><span class="chip">Mobile app</span><span class="chip">Works offline</span></td>
-          <td colspan="2" class="span">Ask each vendor to show an inspection on a phone.</td>
-        </tr>
-        <tr>
-          <th scope="row">Approving a review</th>
-          <td class="us">Someone other than its author approves it before it counts</td>
-          <td colspan="4" class="span">Approval steps vary by plan and set-up. Ask each vendor who can approve whose work.</td>
-        </tr>
-        <tr>
-          <th scope="row">Closing an action</th>
-          <td class="us">Verified by someone who did not raise, submit or own it</td>
-          <td colspan="4" class="span">All four track corrective actions. Independent verification depends on how each is configured.</td>
-        </tr>
-        <tr>
-          <th scope="row">Record of changes</th>
-          <td class="us">Tamper-evident: each entry sealed to the one before</td>
-          <td colspan="4" class="span">Ask each vendor how their history of changes is kept and protected.</td>
+          <td><span class="chip">Mobile app</span><span class="chip">Offline audits</span><span class="note">For Ideagen Quality Management customers</span></td>
+          <td><span class="chip">Mobile app</span><span class="chip">Works offline</span></td>
         </tr>
       </tbody>
     </table>
   </div>
   <p class="meta scrollhint">Swipe the table sideways to see every product.</p>
+</section>
+
+<section>
+  <h2>Quality governance across every site</h2>
+  <p>Other platforms also run inspections and corrective actions. What sets Pulsus Quality apart is that every review and every fix is checked by someone other than the person who made it, and that what keeps coming back is found for you.</p>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Quality approach</th></tr></thead><tbody><tr><th scope="row">Inspections</th><td>Any published checklist, on a phone, with photos, signatures and a live score</td></tr><tr><th scope="row">Approval</th><td>A supervisor who did not carry out the review approves or returns it before it counts</td></tr><tr><th scope="row">Corrective and preventive action</th><td>An owner, a due date, a root cause (5 whys and fishbone) and evidence</td></tr><tr><th scope="row">Independent verification</th><td>Whoever raised, owns or submitted an action cannot verify it, whatever roles they hold</td></tr><tr><th scope="row">Effectiveness</th><td>The failed question passing on a later inspection; a finding that fails again reopens its action</td></tr><tr><th scope="row">Recurring issues</th><td>Detected and traced to the process area behind them</td></tr><tr><th scope="row">Site risk</th><td>A score per site from weighted drivers, setting how often each site is visited</td></tr><tr><th scope="row">Reported issues</th><td>Anyone reports from a site's QR poster or link, on a phone, with no sign-in or app</td></tr><tr><th scope="row">Record of changes</th><td>Tamper-evident: each entry sealed to the one before</td></tr><tr><th scope="row">Executive oversight</th><td>Executive report printable to PDF, committee report in PDF and Excel, and Operational Health in Pulsus Platform</td></tr><tr><th scope="row">Part of a suite, if you want it</th><td>Pulsus Quality works on its own. With Pulsus Risk it forms Pulsus Assurance, and connected to Pulsus Platform it feeds your organisation's Operational Health.</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>From inspection to measurable improvement</h2>
+  <ol class="life"><li><span class="n">01</span><b>Inspect</b><span>On a phone, against your own checklist</span></li><li><span class="n">02</span><b>Approve</b><span>A supervisor who did not carry it out approves or returns it</span></li><li><span class="n">03</span><b>Act</b><span>A corrective action with a root cause, an owner and a due date</span></li><li><span class="n">04</span><b>Verify</b><span>Someone who did not raise, own or submit it checks the fix</span></li><li><span class="n">05</span><b>Recheck</b><span>A later inspection shows whether the fix held</span></li><li><span class="n">06</span><b>Improve</b><span>Defect, resolution and recurring rates, and Operational Health in Pulsus Platform</span></li></ol>
 </section>
 
 <section>
@@ -341,18 +337,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1030px){header .nav>nav{displ
 </section>
 
 <section>
-  <h2>What makes Pulsus Quality different</h2>
-  <ul>
-    <li><strong>Maker and checker, enforced.</strong> Nobody approves their own review. The person who raised an action, submitted it or owns it cannot verify it, whatever roles they hold.</li>
-    <li><strong>Three rates, one view.</strong> The defect rate, the share of defects resolved and the share that keep recurring, for every site and process area, month by month.</li>
-    <li><strong>The first read, done for you.</strong> A watchlist ranks where to focus, the resolution gap shows what was found against what was fixed, and recurring issues are detected and traced to the process behind them.</li>
-    <li><strong>Your standards, not ours.</strong> Each organisation sets up its own sites, process areas and Operational Standard scorecard, and the wording follows the sector you choose: government, healthcare, banking, higher education or general.</li>
-    <li><strong>A history you can trust.</strong> Every review and action keeps its trail, with who and when, in a tamper-evident history. Staff can sign in with Microsoft.</li>
-    <li><strong>Part of a suite, if you want it.</strong> Pulsus Quality works on its own. With Pulsus Risk it forms Pulsus Assurance, and connected to Pulsus Platform it feeds your organisation's Operational Health.</li>
-  </ul>
-</section>
-
-<section>
   <h2>Demo, trial and pricing</h2>
   <p>Explore a fictional organisation in the live demo, then run your own 14-day trial with no card. Prices are published on the Plans page.</p>
   <div class="cta">
@@ -365,13 +349,13 @@ header .wrap.nav{max-width:1180px}@media(max-width:1030px){header .nav>nav{displ
 <section>
   <h2>Sources and disclosures</h2>
   <ol class="sources">
-    <li id="s1">SafetyCulture (formerly iAuditor): product website <a href="https://safetyculture.com/">safetyculture.com</a>; <a href="https://safetyculture.com/inspections-and-reports/">inspections and reports</a>; <a href="https://apps.apple.com/us/app/iauditor-inspections-checks/id499999532">SafetyCulture (iAuditor) on the App Store</a></li>
+    <li id="s1">SafetyCulture (formerly iAuditor): product website <a href="https://safetyculture.com/">safetyculture.com</a>; <a href="https://safetyculture.com/inspections-and-reports/">inspections and reports</a>; <a href="https://apps.apple.com/us/app/iauditor-inspections-checks/id499999532">SafetyCulture (iAuditor) on the App Store</a>; <a href="https://help.safetyculture.com/en-US/000065">conducting inspections offline</a></li>
     <li id="s2">SafetyCulture plans: <a href="https://safetyculture.com/pricing">safetyculture.com/pricing</a>; <a href="https://help.safetyculture.com/000867">Free Plan, SafetyCulture help centre</a>; G2: <a href="https://www.g2.com/products/safetyculturehq/pricing">g2.com/products/safetyculturehq/pricing</a></li>
-    <li id="s3">GoAudits: <a href="https://goaudits.com/pricing/uk/">plans and 14-day free trial</a>; <a href="https://apps.apple.com/app/id1077350870">GoAudits Inspections &amp; Audits on the App Store</a></li>
+    <li id="s3">GoAudits: <a href="https://goaudits.com/pricing/uk/">plans and 14-day free trial</a>; <a href="https://apps.apple.com/app/id1077350870">GoAudits Inspections &amp; Audits on the App Store</a>; <a href="https://goaudits.com/blog/offline-inspections/">offline inspections</a></li>
     <li id="s4">GoAudits, Capterra: <a href="https://www.capterra.com/p/191777/GoAudits/">capterra.com/p/191777/GoAudits</a></li>
-    <li id="s5">Ideagen Quality Management (formerly Q-Pulse): <a href="https://ideagen.com/lp/quality/q-pulse-is-now-ideagen-quality-management">“Q-Pulse is now Ideagen Quality Management”</a>; <a href="https://www.ideagen.com/solutions/quality">quality solutions</a>; <a href="https://www.ideagen.com/solutions/quality/capa-management">CAPA management</a>; <a href="https://au.ideagen.com/lp/quality-management-software">quality management software and walkthrough</a></li>
+    <li id="s5">Ideagen Quality Management (formerly Q-Pulse): <a href="https://ideagen.com/lp/quality/q-pulse-is-now-ideagen-quality-management">“Q-Pulse is now Ideagen Quality Management”</a>; <a href="https://www.ideagen.com/solutions/quality">quality solutions</a>; <a href="https://www.ideagen.com/solutions/quality/capa-management">CAPA management</a>; <a href="https://apps.apple.com/us/app/-/id6743488241">Ideagen Quality Management on the App Store</a>; <a href="https://au.ideagen.com/lp/quality-management-software">quality management software and walkthrough</a></li>
     <li id="s6">Ideagen Quality Management pricing and deployment, Capterra: <a href="https://www.capterra.com/p/155354/Q-Pulse/">capterra.com/p/155354/Q-Pulse</a>; Software Advice: <a href="https://www.softwareadvice.com/quality-management/ideagen-quality-management-profile/">Ideagen Quality Management profile</a></li>
-    <li id="s7">Octave Reliance (formerly ETQ Reliance): <a href="https://www.octave.com/products/asset-performance-management/reliance">Octave Reliance</a>; <a href="https://www.octave.com/products/asset-performance-management/reliance/eqms-software">Octave Reliance eQMS software</a></li>
+    <li id="s7">Octave Reliance (formerly ETQ Reliance): <a href="https://www.octave.com/products/asset-performance-management/reliance">Octave Reliance</a>; <a href="https://www.octave.com/products/asset-performance-management/reliance/eqms-software">Octave Reliance eQMS software</a>; <a href="https://apps.apple.com/us/app/id1479080044">ETQ Reliance on the App Store</a></li>
     <li id="s8">Octave Reliance pricing: <a href="https://aws.amazon.com/marketplace/pp/prodview-u4isjstyj57n2">AWS Marketplace listing</a>; Capterra: <a href="https://www.capterra.com/p/172042/Quality-Management-Software/pricing/">capterra.com/p/172042/Quality-Management-Software/pricing</a></li>
   </ol>
 </section>

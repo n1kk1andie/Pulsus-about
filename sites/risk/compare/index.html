@@ -175,6 +175,18 @@ main.wrap{padding-top:0}
 .nav nav a{white-space:nowrap}
 header .wrap.nav{max-width:1180px}@media(max-width:1057px){header .nav>nav{display:none}header .nav .btn.line{display:none}}.nav nav{gap:18px}.nav .btn{white-space:nowrap;flex:none}
 @media(min-width:1100px){.tablebox table:not(.cap){min-width:0;table-layout:fixed;font-size:13px}.tablebox table:not(.cap) th,.tablebox table:not(.cap) td{padding:10px 9px}.tablebox table:not(.cap) tbody th{width:112px;min-width:0}.tablebox table:not(.cap) .chip{white-space:normal;font-size:11.5px;padding:4px 8px}}
+.tilehead{margin:8px 0 10px}
+.grid.three{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+@media(min-width:900px){.grid.three{grid-template-columns:repeat(3,1fr)}}
+.life{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;max-width:none}
+.life li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:4px;margin:0;position:relative}
+.life li:last-child{background:var(--us-t);border-color:var(--ink)}
+.life .n{font:500 12px/1 var(--mono);color:var(--accent)}
+.life b{font:700 16px/1.25 var(--display);color:var(--ink)}
+.life li span:last-child{font-size:14px;line-height:1.45}
+@media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
+.hero{grid-template-columns:1fr!important;padding-block:40px 28px}.hero .herotext{max-width:780px}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -184,22 +196,14 @@ header .wrap.nav{max-width:1180px}@media(max-width:1057px){header .nav>nav{displ
 <svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
 <main class="wrap">
 
-
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Risk vs Archer, Optro (formerly AuditBoard), LogicGate and Ncontracts</div>
-    <h1>Risk management that runs in everyday operations.</h1>
-    <p class="lede">The established platforms are mostly run by specialist teams. Pulsus Risk puts the risk team and the owners in every branch, site and department in one live register.</p>
+    <h1>Risk exposure. Independent assurance. One live register.</h1>
+    <p class="lede">See where each risk sits against the appetite the board set, which findings are open or overdue, and who owns each one. Pulsus Risk puts the risk team and the owners in every branch, site and department in one live register, and starts from the spreadsheets you keep today.</p>
     <div class="cta"><a class="btn primary" href="https://risk.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=risk&amp;next=https%3A%2F%2Fdemo-risk.pulsus.tech%2F">Try the demo</a></div>
   </div>
-  <figure class="heroshot"><img src="/sites/risk/assets/p-inbox.webp" fetchpriority="high" alt="Pulsus Risk My work screen: twelve items waiting for the chief risk officer" width="1280" height="783"><figcaption>My work in the Pulsus Risk demo. Fictional organisation.</figcaption></figure>
 </section>
-
-<div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13h5l1.5 3h5L16 13h5M5 5h14l2 8v6H3v-6z"/></svg><b>Owners work from an inbox</b><span>Findings, evidence, self-assessments and tests, waiting for each person.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><b>Nothing closes on one word</b><span>Independent validation and a tamper-evident history of every change.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg><b>Start without a project</b><span>Self-service set-up, a live demo and a 14-day free trial with no card.</span></div>
-</div>
 
 <section>
   <h2>Side by side</h2>
@@ -246,7 +250,7 @@ header .wrap.nav{max-width:1180px}@media(max-width:1057px){header .nav>nav{displ
           <td class="us"><span class="chip">Live demo</span><span class="chip">14-day free trial</span><span class="chip">No card</span></td>
           <td><span class="chip">Demo on request</span></td>
           <td><span class="chip">Demo on request</span></td>
-          <td><span class="chip">Demo on request</span><span class="note">Ask about trials</span></td>
+          <td><span class="chip">Demo on request</span></td>
           <td><span class="chip">Demo on request</span><span class="chip">Product tours</span></td>
         </tr>
         <tr>
@@ -258,32 +262,20 @@ header .wrap.nav{max-width:1180px}@media(max-width:1057px){header .nav>nav{displ
           <td><span class="chip">Vendor onboarding</span></td>
         </tr>
         <tr>
+          <th scope="row">How it's delivered</th>
+          <td class="us"><span class="chip">Cloud</span><span class="chip">In the browser</span><span class="chip">Desk or phone</span></td>
+          <td><span class="chip">On-premises</span><span class="chip">Private hosted</span><span class="chip">SaaS</span></td>
+          <td><span class="chip">Cloud SaaS</span><span class="chip">In the browser</span></td>
+          <td><span class="chip">Cloud platform</span></td>
+          <td><span class="chip">Cloud-based software</span><span class="chip">Expert services</span></td>
+        </tr>
+        <tr>
           <th scope="row">What's covered</th>
           <td class="us"><span class="chip">Risk register</span><span class="chip">Risk appetite</span><span class="chip">Findings</span><span class="chip">KRIs</span><span class="chip">Controls</span><span class="chip">Control testing</span><span class="chip">Self-assessment</span><span class="chip">Incidents &amp; losses</span><span class="chip">Scenarios</span><span class="chip">Risk acceptances</span><span class="chip">Policies</span><span class="chip">Compliance</span><span class="chip">Suppliers</span><span class="chip">Business services</span></td>
           <td><span class="chip">Enterprise &amp; operational risk</span><span class="chip">Issues</span><span class="chip">IT &amp; security risk</span><span class="chip">Policy programme</span><span class="chip">Resilience</span></td>
           <td><span class="chip">OpsAudit</span><span class="chip">Controls Management</span><span class="chip">RiskOversight</span><span class="chip">CrossComply</span><span class="chip">Third-party risk</span><span class="chip">Cyber risk</span><span class="chip">Business continuity</span></td>
           <td><span class="chip">Enterprise risk</span><span class="chip">Third-party risk</span><span class="chip">Controls compliance</span><span class="chip">Business continuity</span><span class="chip">Audit</span><span class="chip">Issues &amp; exceptions</span></td>
           <td><span class="chip">Nrisk</span><span class="chip">Ncomply</span><span class="chip">Nvendor</span><span class="chip">Venminder</span><span class="chip">Ncontinuity</span><span class="chip">Nfindings</span></td>
-        </tr>
-        <tr>
-          <th scope="row">Across the suite</th>
-          <td class="us"><span class="chip">Pulsus Tech · vendor &amp; tech risk</span><span class="chip">Pulsus Quality · inspections</span><span class="chip">Pulsus Accord · service levels</span><span class="chip">Platform · Operational Health</span></td>
-          <td colspan="4" class="span">Each sells further modules or applications, listed under What's covered.</td>
-        </tr>
-        <tr>
-          <th scope="row">Closing a finding</th>
-          <td class="us">Only the person who raised it, or its named validator. Never the owner.</td>
-          <td colspan="4" class="span">All four support findings workflows. Validation depends on how each is configured.</td>
-        </tr>
-        <tr>
-          <th scope="row">Record of changes</th>
-          <td class="us">Tamper-evident: each entry sealed to the one before</td>
-          <td colspan="4" class="span">All four keep audit trails. Ask each vendor how theirs is protected.</td>
-        </tr>
-        <tr>
-          <th scope="row">On a phone</th>
-          <td class="us">Owners answer and add photo evidence in the browser. No app to install.</td>
-          <td colspan="4" class="span">Varies by setup. Ask each vendor to show the owner's view on a phone.</td>
         </tr>
       </tbody>
     </table>
@@ -292,10 +284,21 @@ header .wrap.nav{max-width:1180px}@media(max-width:1057px){header .nav>nav{displ
 </section>
 
 <section>
+  <h2>Risk, findings and assurance in one register</h2>
+  <p>Other platforms also keep risks, controls and findings. What sets Pulsus Risk apart is that the owners work in it too, and that every rating, test and closure is checked by someone other than the person who made it.</p>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Risk approach</th></tr></thead><tbody><tr><th scope="row">Risk register</th><td>Inherent and residual ratings on your own matrix, from 3×3 to 5×5, against appetite</td></tr><tr><th scope="row">Findings</th><td>From internal and external audit, regulators and compliance reviews, closed only when the person who raised it, or its named validator, accepts the fix. Never the owner.</td></tr><tr><th scope="row">Key risk indicators</th><td>Each with its own target, tolerance and limit, carried up to the appetite the board set</td></tr><tr><th scope="row">Control testing</th><td>Design and operating effectiveness earned from concluded tests, with a suggested sample size and an independent reviewer's sign-off</td></tr><tr><th scope="row">Self-assessment</th><td>Owners re-rate their risks and controls on a phone; the second line approves or challenges each response</td></tr><tr><th scope="row">Incidents and losses</th><td>Gross loss, recoveries and net loss, closed by an independent risk officer</td></tr><tr><th scope="row">Record of changes</th><td>Tamper-evident: each entry sealed to the one before</td></tr><tr><th scope="row">Your sector</th><td>Packs for banking, government, healthcare, higher education and general use, all editable</td></tr><tr><th scope="row">Executive oversight</th><td>Committee pack in PDF and Excel, and Operational Health in Pulsus Platform</td></tr><tr><th scope="row">Getting started</th><td>Self-service set-up, Excel or CSV import, and a 14-day free trial</td></tr><tr><th scope="row">Part of a suite, if you want it</th><td>Pulsus Risk works on its own. Connected to Pulsus Platform, it feeds your organisation's Operational Health alongside Pulsus Tech, Quality and Accord.</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>From risk to the board</h2>
+  <ol class="life"><li><span class="n">01</span><b>Rate</b><span>Each risk on your own matrix, with an owner</span></li><li><span class="n">02</span><b>Monitor</b><span>KRIs against target, tolerance and limit</span></li><li><span class="n">03</span><b>Test</b><span>Control effectiveness earned from concluded tests</span></li><li><span class="n">04</span><b>Find</b><span>Findings from audit, regulators and tests, each owned and dated</span></li><li><span class="n">05</span><b>Validate</b><span>The person who raised a finding checks the fix</span></li><li><span class="n">06</span><b>Report</b><span>The committee pack, and Operational Health in Pulsus Platform</span></li></ol>
+</section>
+
+<section>
   <div class="owners">
     <h2>Built for owners, not only the risk team.</h2>
     <p><b>Each person has an inbox.</b>Owners open Pulsus Risk to what is waiting for them: findings to answer, evidence to add, self-assessments to complete and tests to review.</p>
-    <p><b>Work from the floor.</b>A branch manager can answer a finding and add a photo of the fix from their phone, in a few taps.</p>
+    <p><b>Work from the floor.</b>A branch manager can answer a finding and add a photo of the fix from their phone, in a few taps, in the browser with no app to install.</p>
     <p><b>The risk team keeps control.</b>Reminders and escalations run on their own, and nothing closes without someone independent checking the evidence.</p>
   </div>
   <div class="shots">
@@ -337,18 +340,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1057px){header .nav>nav{displ
 </section>
 
 <section>
-  <h2>What makes Pulsus Risk different</h2>
-  <ul>
-    <li><strong>One register, every lens.</strong> Risks, findings from every source, KRIs, controls and their tests are linked, so a failed test or a breached indicator shows up against its risk and its appetite.</li>
-    <li><strong>Nobody closes their own finding.</strong> Validation by someone other than the owner is built in, and every change is kept in a tamper-evident history.</li>
-    <li><strong>Structured control testing.</strong> Design and operating tests, with a suggested sample size from each control's frequency, exceptions recorded, and a reviewer's sign-off.</li>
-    <li><strong>Your sector's words.</strong> Sector packs for banking, government, healthcare, higher education and general use set the matrix, the sources of findings, the event types and starter controls tagged to COSO, ISO 31000 and the Basel principles. You can edit all of them.</li>
-    <li><strong>Committee-ready.</strong> The committee pack comes out in PDF and Excel, judged the same way every month.</li>
-    <li><strong>Part of a suite, if you want it.</strong> Pulsus Risk works on its own. Connected to Pulsus Platform, it feeds your organisation's Operational Health alongside Pulsus Tech, Quality and Accord.</li>
-  </ul>
-</section>
-
-<section>
   <h2>Demo, trial and pricing</h2>
   <p>Explore a fictional organisation in the live demo, then run your own 14-day trial with no card. Prices are published on the Plans page.</p>
   <div class="cta">
@@ -361,15 +352,15 @@ header .wrap.nav{max-width:1180px}@media(max-width:1057px){header .nav>nav{displ
 <section>
   <h2>Sources and disclosures</h2>
   <ol class="sources">
-    <li id="s1">Archer: <a href="https://www.archerirm.com/resilience-management">Resilience Management</a>; <a href="https://community.archerirm.com/hc/en-us/articles/52147690103571-Why-Archer-is-combining-Business-Resiliency-and-Operational-Resilience-Solutions">why Archer combined Business Resiliency and Operational Resilience</a>; <a href="https://community.archerirm.com/hc/en-us/sections/50843540591123-Archer-Use-Case-Demonstrations">use case demonstrations</a>; product website <a href="https://www.archerirm.com/">archerirm.com</a></li>
+    <li id="s1">Archer: <a href="https://www.archerirm.com/products">products and deployment options</a>; <a href="https://www.archerirm.com/resilience-management">Resilience Management</a>; <a href="https://community.archerirm.com/hc/en-us/articles/52147690103571-Why-Archer-is-combining-Business-Resiliency-and-Operational-Resilience-Solutions">why Archer combined Business Resiliency and Operational Resilience</a>; <a href="https://community.archerirm.com/hc/en-us/sections/50843540591123-Archer-Use-Case-Demonstrations">use case demonstrations</a>; product website <a href="https://www.archerirm.com/">archerirm.com</a></li>
     <li id="s2">Archer pricing, G2: <a href="https://www.g2.com/products/archer-technologies-archer/pricing">g2.com/products/archer-technologies-archer/pricing</a></li>
-    <li id="s3">Optro (formerly AuditBoard): <a href="https://www.prnewswire.com/apac/news-releases/meet-optro-auditboard-unveils-new-identity-as-ai-transforms-grc-302707354.html">“Meet Optro: AuditBoard Unveils New Identity”, 9 March 2026</a>; <a href="https://optro.ai/ai-info-for-llms">Optro product information</a>; product website <a href="https://optro.ai/">optro.ai</a></li>
+    <li id="s3">Optro (formerly AuditBoard): <a href="https://www.prnewswire.com/apac/news-releases/meet-optro-auditboard-unveils-new-identity-as-ai-transforms-grc-302707354.html">“Meet Optro: AuditBoard Unveils New Identity”, 9 March 2026</a>; <a href="https://optro.ai/ai-info-for-llms">Optro product information</a>; <a href="https://optro.ai/faqs">Optro FAQs (cloud delivery)</a>; product website <a href="https://optro.ai/">optro.ai</a></li>
     <li id="s4">Optro pricing, Capterra (listed as AuditBoard): <a href="https://www.capterra.com/p/148230/SOXHUB/pricing/">capterra.com/p/148230/SOXHUB/pricing</a></li>
     <li id="s5">LogicGate pricing and implementation packages: <a href="https://www.logicgate.com/pricing">logicgate.com/pricing</a></li>
     <li id="s6">LogicGate Risk Cloud pricing, Capterra: <a href="https://www.capterra.com/p/148648/LogicGate/pricing/">capterra.com/p/148648/LogicGate/pricing</a></li>
-    <li id="s7">Ncontracts: <a href="https://www.ncontracts.com/ai-info">official product information</a>; <a href="https://www.ncontracts.com/nfindings">Nfindings</a></li>
+    <li id="s7">Ncontracts: <a href="https://www.ncontracts.com/ai-info">official product information</a>; <a href="https://www.ncontracts.com/nfindings">Nfindings</a>; <a href="https://www.ncontracts.com/fintech-solutions">cloud-based software and expert services</a>; <a href="https://www.ncontracts.com/products/enterprise-risk-management-software">Nrisk enterprise risk management software</a></li>
     <li id="s8">Ncontracts pricing, G2: <a href="https://www.g2.com/products/ncontracts-ncontracts/pricing">g2.com/products/ncontracts-ncontracts/pricing</a></li>
-    <li id="s9">LogicGate solutions: <a href="https://www.logicgate.com/solutions/team/risk-management/">risk management</a>, <a href="https://logicgate.com/solutions/third-party-risk-management/">third-party risk management</a>, <a href="https://logicgate.com/ai">GRC agents (business continuity)</a></li>
+    <li id="s9">LogicGate: <a href="https://www.logicgate.com/platform">the Risk Cloud platform</a>; solutions: <a href="https://www.logicgate.com/solutions/team/risk-management/">risk management</a>, <a href="https://logicgate.com/solutions/third-party-risk-management/">third-party risk management</a>, <a href="https://logicgate.com/ai">GRC agents (business continuity)</a></li>
   </ol>
 </section>
 

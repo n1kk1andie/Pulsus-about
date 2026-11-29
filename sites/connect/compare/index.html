@@ -177,6 +177,15 @@ main.wrap{padding-top:0}
 .nav nav a{white-space:nowrap}
 header .wrap.nav{max-width:1233px}@media(max-width:1233px){header .nav>nav{display:none}header .nav .btn.line{display:none}}.nav nav{gap:18px}.nav .btn{white-space:nowrap;flex:none}
 @media(min-width:1100px){.tablebox table:not(.cap){min-width:0;table-layout:fixed;font-size:13px}.tablebox table:not(.cap) th,.tablebox table:not(.cap) td{padding:10px 9px}.tablebox table:not(.cap) tbody th{width:112px;min-width:0}.tablebox table:not(.cap) .chip{white-space:normal;font-size:11.5px;padding:4px 8px}}
+.life{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;max-width:none}
+.life li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:4px;margin:0;position:relative}
+.life li:last-child{background:var(--us-t);border-color:var(--ink)}
+.life .n{font:500 12px/1 var(--mono);color:var(--accent)}
+.life b{font:700 16px/1.25 var(--display);color:var(--ink)}
+.life li span:last-child{font-size:14px;line-height:1.45}
+@media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
+.hero{grid-template-columns:1fr!important;padding-block:40px 28px}.hero .herotext{max-width:780px}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -186,22 +195,14 @@ header .wrap.nav{max-width:1233px}@media(max-width:1233px){header .nav>nav{displ
 <svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
 <main class="wrap">
 
-
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Connect vs Volante, Finastra, ACI Worldwide and Bottomline</div>
-    <h1>Every payment raised, checked, authorised, routed and tracked.</h1>
-    <p class="lede">Pulsus Connect is enterprise payment orchestration for banks, credit unions and treasury teams: one controlled journey from the request at the counter to the money in the beneficiary's account, alongside the channels you already use.</p>
+    <h1>Payment requests. Enforced approvals. One traceable journey.</h1>
+    <p class="lede">Pulsus Connect is enterprise payment orchestration for banks, credit unions and treasury teams: each payment raised with its documents, checked and authorised by different people, routed under your rules and followed to the beneficiary. It works alongside the payment channels and core platform you already use.</p>
     <div class="cta"><a class="btn primary" href="https://demo-connect.pulsus.tech/">Try the demo</a><a class="btn ghost" href="https://about.pulsus.tech/walkthrough/?app=Connect">Book a walkthrough</a></div>
   </div>
-  <figure class="heroshot"><img src="/sites/connect/assets/cmp-payment.webp" fetchpriority="high" alt="A wire in Pulsus Connect: the request details beside its value chain from raised to settled, with who did each step and when" width="1080" height="556"><figcaption>One payment in the Pulsus Connect demo, raised through to settled. Fictional organisation.</figcaption></figure>
 </section>
-
-<div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M10.2 10.2L20 20M16 16l2-2M18.5 18.5l1.5-1.5"/></svg><b>Three keys, three people</b><span>Raise, check and authorise by different people, enforced on the server.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>Followed with one reference</b><span>Staff and customers see where the payment is, each with what they should see.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg><b>Start without an integration</b><span>Imports and exports from day one. Connections to your channels are optional.</span></div>
-</div>
 
 <section>
   <h2>Side by side</h2>
@@ -267,31 +268,21 @@ header .wrap.nav{max-width:1233px}@media(max-width:1233px){header .nav>nav{displ
           <td><span class="chip">Real-time</span><span class="chip">ACH</span><span class="chip">High-value</span><span class="chip">Cross-border</span><span class="chip">Cards</span><span class="chip">Fraud prevention</span></td>
           <td><span class="chip">Multi-bank connectivity</span><span class="chip">Approval workflows</span><span class="chip">Sanctions screening</span><span class="chip">Financial messaging</span></td>
         </tr>
-        <tr>
-          <th scope="row">Connections</th>
-          <td class="us"><span class="chip">RTGS, ACH, SWIFT or wire gateway</span><span class="chip">Core banking</span><span class="chip">SWIFT gpi tracking</span><span class="note" style="color:var(--ink)">Optional, set up and tested with you.</span></td>
-          <td colspan="4" class="span">Each connects to payment schemes, networks or banks. See each vendor's own list.</td>
-        </tr>
-        <tr>
-          <th scope="row">Who approves</th>
-          <td class="us">Three different people raise, check and authorise. Nobody approves their own request.</td>
-          <td colspan="3" class="span">Ask each vendor where staff approval and mandate checks sit in its set-up.</td>
-          <td>Approval workflows with segregation of duties, across every bank</td>
-        </tr>
-        <tr>
-          <th scope="row">Following a payment</th>
-          <td class="us">One reference for branch, contact centre and customer. The customer's page shows no names, accounts or amounts.</td>
-          <td colspan="4" class="span">Depends on each set-up. Ask each vendor what staff and paying customers can see.</td>
-        </tr>
-        <tr>
-          <th scope="row">Across the suite</th>
-          <td class="us"><span class="chip">Pulsus Cash</span><span class="chip">Pulsus Recon</span><span class="chip">Platform · Operational Health</span></td>
-          <td colspan="4" class="span">Each sells further products, some listed under What's covered.</td>
-        </tr>
       </tbody>
     </table>
   </div>
   <p class="meta scrollhint">Swipe the table sideways to see every product.</p>
+</section>
+
+<section>
+  <h2>Payments, governed</h2>
+  <p>Pulsus Connect is built to account for each payment's journey, not only to send it.</p>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Connect approach</th></tr></thead><tbody><tr><th scope="row">Separation of duties</th><td>Raise, check and authorise by three different people; the server refuses anything else</td></tr><tr><th scope="row">Mandate evidence</th><td>The signed mandate attached to the request and checked against it</td></tr><tr><th scope="row">Routing</th><td>A proposed route from destination, currency, amount and urgency, with a plain reason; an override needs a reason and is recorded</td></tr><tr><th scope="row">Payment controls</th><td>With Professional: a second authorisation above an amount, personal and daily limits, cut-off times, duplicate and new-beneficiary checks, and your own hold rules</td></tr><tr><th scope="row">Service levels</th><td>Every step and what waits at it, against your same-day service level</td></tr><tr><th scope="row">Customer tracking</th><td>Text and email notices, and a tracking page that never shows names, accounts or amounts</td></tr><tr><th scope="row">Without an integration</th><td>Export payments as CSV or Excel, and import the bank's status files to close the loop</td></tr><tr><th scope="row">Connections</th><td>RTGS, ACH, SWIFT or wire gateway, core banking and SWIFT gpi tracking: optional, set up and tested with you</td></tr><tr><th scope="row">Audit trail</th><td>Each step, who took it and when</td></tr><tr><th scope="row">Executive oversight</th><td>Feeds Operational Health in Pulsus Platform; full reconciliation is available separately through Pulsus Recon</td></tr><tr><th scope="row">Part of a suite, if you want it</th><td>Pulsus Connect works on its own. Connected to Pulsus Platform, what is in flight, where requests wait and missed service times feed your organisation's Operational Health.</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>From the request to the beneficiary</h2>
+  <ol class="life"><li><span class="n">01</span><b>Raise</b><span>Branch staff raise the request with the signed mandate attached</span></li><li><span class="n">02</span><b>Check</b><span>A different person checks it against the mandate</span></li><li><span class="n">03</span><b>Authorise</b><span>A third person authorises; nobody approves their own request</span></li><li><span class="n">04</span><b>Route</b><span>Within the institution, RTGS, ACH, SWIFT or wire, with a plain reason</span></li><li><span class="n">05</span><b>Track</b><span>Text and email updates, and one link for the customer to follow</span></li><li><span class="n">06</span><b>Operational Health</b><span>What is in flight, where requests wait and missed service times</span></li></ol>
 </section>
 
 <section>
@@ -337,18 +328,6 @@ header .wrap.nav{max-width:1233px}@media(max-width:1233px){header .nav>nav{displ
       <p>You send a handful of payments a week from one office. Once branches, approvers and customer calls multiply, it becomes hard to show who approved what, and where each payment is.</p>
     </div>
   </div>
-</section>
-
-<section>
-  <h2>What makes Pulsus Connect different</h2>
-  <ul>
-    <li><strong>Separation of duties, enforced.</strong> The checker is never the person who raised a request, and the authoriser is neither of them. The server refuses it, not just the screen.</li>
-    <li><strong>Routing you can explain.</strong> Connect proposes the route (a transfer within the institution, RTGS, ACH, SWIFT or wire) from the destination, currency, amount and urgency, with a plain reason. An override needs a reason and is recorded.</li>
-    <li><strong>Controls for larger payments.</strong> With Professional: a second authorisation above an amount, personal and daily limits, cut-off times, duplicate and new-beneficiary checks, and your own hold rules.</li>
-    <li><strong>Complete without an integration.</strong> Export payments as CSV or Excel to key or upload at your bank, and import the bank's status files to close the loop. Connections to your payment channels and core platform can follow.</li>
-    <li><strong>Customers follow it themselves.</strong> Text and email notices as the payment moves, with one link to a tracking page that never shows names, accounts or amounts.</li>
-    <li><strong>Part of a suite, if you want it.</strong> Pulsus Connect works on its own. Connected to Pulsus Platform, what is in flight, where requests wait and missed service times feed your organisation's Operational Health.</li>
-  </ul>
 </section>
 
 <section>

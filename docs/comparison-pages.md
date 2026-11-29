@@ -16,26 +16,27 @@ disclosures sit just above that footer.
 
 ## Structure, in this order
 
+Keep the top light: the reader should reach the table within one screen.
+
 1. **Positioning (hero).** An eyebrow naming the comparison ("Product vs A, B, C
    and D"), one headline stating the product's position (not price, not size),
-   one short sentence, Start free trial and Try the demo, and a real product
-   screenshot beside it.
-2. **Three tiles,** each with a simple line icon: the three things that set the
-   product apart.
-3. **Side by side.** One table. The product's column has the navy tint and
+   one short sentence, Start free trial and Try the demo. No screenshot and no
+   tiles above the table.
+2. **Side by side.** One table. The product's column has the navy tint and
    navy labels, with its emblem in the header. Competitor columns stay neutral.
-   Short labels (chips), not sentences. No ticks or crosses. Where a feature
-   depends on each competitor's set-up, one muted line across their columns
-   says so instead of a verdict.
+   Short labels (chips), not sentences. No ticks or crosses. Only rows where
+   every competitor cell is a public, sourced fact.
+3. **What the product does.** A compact capability table for Pulsus strengths
+   that can't be compared row by row (including how it works with the rest of
+   the suite), plus the lifecycle strip where the product has one.
 4. **Built for…** A dark band naming the operational differentiator, with
    real screenshots from the demo, labelled as demo data with a fictional
    organisation.
-5. **Which to choose, and when.** Six compact cards: the product, each
+5. **Which to choose, and when.** Compact cards: the product, each
    competitor, and the do-nothing option (spreadsheets, the status quo). Each
    competitor card says honestly when it is the better choice.
-6. **What makes the product different.** Up to six points.
-7. **Demo, trial and pricing.** Links only. Prices stay on the Plans page.
-8. **Sources and disclosures.** Numbered sources. Each competitor's source
+6. **Demo, trial and pricing.** Links only. Prices stay on the Plans page.
+7. **Sources and disclosures.** Numbered sources. Each competitor's source
    numbers sit under its name in the table header, not in the cells. Then the
    trademark notice ("not affiliated with, endorsed by or sponsored by").
 
@@ -47,8 +48,12 @@ disclosures sit just above that footer.
   shown on the page. Use the competitor's current names (for example Optro,
   formerly AuditBoard) and keep the former name where people still search for
   it.
+- **Only compare what you can evidence.** Every competitor cell states what
+  that vendor says publicly, with a numbered source. If a fact can't be cited
+  for every competitor in a row, the row comes out. Never write "ask the
+  vendor", "ask each vendor", "depends on configuration" or similar.
 - **Never claim a competitor lacks something** unless their own material says
-  so. Write "Demo on request from the vendor", not "No free trial".
+  so, and cite it.
 - **Our own claims must match the product.** Check the code or the live app
   before writing them.
 - **Logos:** our product emblems only. Competitors are named in plain text,

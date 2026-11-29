@@ -179,6 +179,15 @@ main.wrap{padding-top:0}
 .nav nav a{white-space:nowrap}
 header .wrap.nav{max-width:1180px}@media(max-width:981px){header .nav>nav{display:none}header .nav .btn.line{display:none}}.nav nav{gap:18px}.nav .btn{white-space:nowrap;flex:none}
 @media(min-width:1100px){.tablebox table:not(.cap){min-width:0;table-layout:fixed;font-size:13px}.tablebox table:not(.cap) th,.tablebox table:not(.cap) td{padding:10px 9px}.tablebox table:not(.cap) tbody th{width:112px;min-width:0}.tablebox table:not(.cap) .chip{white-space:normal;font-size:11.5px;padding:4px 8px}}
+.life{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;max-width:none}
+.life li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:4px;margin:0;position:relative}
+.life li:last-child{background:var(--us-t);border-color:var(--ink)}
+.life .n{font:500 12px/1 var(--mono);color:var(--accent)}
+.life b{font:700 16px/1.25 var(--display);color:var(--ink)}
+.life li span:last-child{font-size:14px;line-height:1.45}
+@media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
+.hero{grid-template-columns:1fr!important;padding-block:40px 28px}.hero .herotext{max-width:780px}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -188,22 +197,14 @@ header .wrap.nav{max-width:1180px}@media(max-width:981px){header .nav>nav{displa
 <svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
 <main class="wrap">
 
-
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Recon vs Frontier, BlackLine, SmartStream and Duco</div>
-    <h1>Reconciliation that proves every file before it matches a line.</h1>
-    <p class="lede">The established platforms are mostly long implementations for large teams. Pulsus Recon reads the statements you already get, refuses a file that doesn't add up, and gives every break an owner, a reason and a second person's sign-off.</p>
+    <h1>Every file proved. Every break owned. Every close signed off.</h1>
+    <p class="lede">Prove each statement before it is matched, give every break an owner and a due date, and sign off the day only when a second person has approved every reconciliation due. Pulsus Recon reads the statement files and ledger exports you already receive, alongside the systems that produce them.</p>
     <div class="cta"><a class="btn primary" href="https://recon.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=recon&amp;next=https%3A%2F%2Fdemo-recon.pulsus.tech%2F">Try the demo</a></div>
   </div>
-  <figure class="heroshot"><img src="/sites/recon/assets/pulse-desk.webp" fetchpriority="high" alt="Pulsus Recon Pulse screen: money at risk, unresolved breaks, the oldest unexplained break and what needs attention today" width="960" height="500"><figcaption>Pulse in the Pulsus Recon demo. Fictional organisation.</figcaption></figure>
 </section>
-
-<div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h6"/></svg><b>Proved before it's used</b><span>Every file is checked against its own totals. One that doesn't add up is refused, with the reason.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><path d="M15 11.5l2 2 4-4.5"/></svg><b>Every break has an owner</b><span>A treatment, an owner and a due date, and a second person approves. Never the preparer.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg><b>Start without a project</b><span>Self-service set-up, a live demo and a 14-day free trial with no card.</span></div>
-</div>
 
 <section>
   <h2>Side by side</h2>
@@ -248,7 +249,7 @@ header .wrap.nav{max-width:1180px}@media(max-width:981px){header .nav>nav{displa
         <tr>
           <th scope="row">Try before you buy</th>
           <td class="us"><span class="chip">Live demo</span><span class="chip">14-day free trial</span><span class="chip">No card</span></td>
-          <td><span class="chip">Demo on request</span><span class="note">Ask about trials</span></td>
+          <td><span class="chip">Demo on request</span></td>
           <td><span class="chip">Demo on request</span></td>
           <td><span class="chip">Demo on request</span></td>
           <td><span class="chip">Demo on request</span><span class="chip">With your own data</span></td>
@@ -270,29 +271,28 @@ header .wrap.nav{max-width:1180px}@media(max-width:981px){header .nav>nav{displa
           <td><span class="chip">Reconciliation</span><span class="chip">Derivatives</span><span class="chip">OTC confirmations</span><span class="chip">Crypto holdings</span><span class="chip">Regulatory reporting</span><span class="chip">Agentic operations</span></td>
         </tr>
         <tr>
-          <th scope="row">Statement files</th>
-          <td class="us"><span class="chip">MT940</span><span class="chip">MT942</span><span class="chip">MT950</span><span class="chip">camt.052</span><span class="chip">camt.053</span><span class="chip">camt.054</span><span class="chip">BAI2</span><span class="chip">Excel &amp; CSV</span></td>
-          <td colspan="4" class="span">All four take bank and ledger data. Ask each vendor which statement formats are read as standard.</td>
-        </tr>
-        <tr>
-          <th scope="row">A file that doesn't add up</th>
-          <td class="us">Refused, with the reason. An amount that can't be read is flagged, never taken as zero.</td>
-          <td colspan="4" class="span">Depends on how each is set up. Ask each vendor how a damaged or incomplete file is caught.</td>
-        </tr>
-        <tr>
-          <th scope="row">Approving the work</th>
-          <td class="us">Never the preparer. The day signs off only when every reconciliation due is approved.</td>
-          <td colspan="4" class="span">All four support review and approval. Separation of duties depends on how each is configured.</td>
-        </tr>
-        <tr>
-          <th scope="row">Record of changes</th>
-          <td class="us">Tamper-evident: each entry sealed to the one before, with an audit pack in one ZIP</td>
-          <td colspan="4" class="span">All four keep audit trails. Ask each vendor how theirs is protected.</td>
+          <th scope="row">Review and audit trail</th>
+          <td class="us">Never the preparer: the day signs off only when every reconciliation due is approved. Tamper-evident trail, each entry sealed to the one before, with an audit pack in one ZIP.</td>
+          <td>Certification approval workflow that shows who has signed off; a detailed audit trail of changes to each certification</td>
+          <td>Won't let you prepare and approve your own reconciliation; records who prepared, reviewed and approved, with date and time</td>
+          <td>Maker/checker controls and complete action trails; certifications and sign-offs captured in the platform</td>
+          <td>Runs marked ready for review or reviewed, each action logged with a timestamp in the audit log</td>
         </tr>
       </tbody>
     </table>
   </div>
   <p class="meta scrollhint">Swipe the table sideways to see every product.</p>
+</section>
+
+<section>
+  <h2>Reconciliation, governed</h2>
+  <p>Pulsus Recon is built to account for every reconciliation, not only to match lines.</p>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Recon approach</th></tr></thead><tbody><tr><th scope="row">Statement formats</th><td>MT940, MT942, MT950, camt.052, camt.053, camt.054 and BAI2, recognised from the file itself</td></tr><tr><th scope="row">Your own layouts</th><td>Excel and CSV files from processors, custodians and your ledger, taught once</td></tr><tr><th scope="row">File integrity</th><td>A file that doesn't prove is refused with the reason; an amount that can't be read is flagged, never taken as zero</td></tr><tr><th scope="row">Matching</th><td>Key columns you choose, within the tolerance you allow, two-way or three-way</td></tr><tr><th scope="row">Break management</th><td>A treatment, an owner and a due date; open items carry into the next period</td></tr><tr><th scope="row">Separation of duties</th><td>The preparer can't approve their own reconciliation</td></tr><tr><th scope="row">Close control</th><td>Each reconciliation names the sources it is waiting for; the day signs off only when every reconciliation due is approved</td></tr><tr><th scope="row">Money still owed</th><td>Obligations link bank payments to the card settlements, remittances and invoices they pay</td></tr><tr><th scope="row">Audit evidence</th><td>A tamper-evident trail, each entry sealed to the one before, and an audit pack in one ZIP</td></tr><tr><th scope="row">Coverage</th><td>Bank accounts, ATM cash, securities positions, card and processor files, watched in the Recon Monitor</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>From statement file to signed-off close</h2>
+  <ol class="life"><li><span class="n">01</span><b>Import</b><span>Bank statements, processor files and ledger exports, in standard or your own layouts</span></li><li><span class="n">02</span><b>Prove</b><span>Each file added up against its own totals; one that doesn't prove is refused</span></li><li><span class="n">03</span><b>Match</b><span>On the key columns you choose, within your tolerance, two-way or three-way</span></li><li><span class="n">04</span><b>Treat</b><span>Every break gets a treatment, an owner and a due date</span></li><li><span class="n">05</span><b>Approve</b><span>A second person approves each reconciliation, never the preparer</span></li><li><span class="n">06</span><b>Sign off</b><span>The day signs off, with every decision in a tamper-evident audit pack</span></li></ol>
 </section>
 
 <section>
@@ -341,18 +341,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:981px){header .nav>nav{displa
 </section>
 
 <section>
-  <h2>What makes Pulsus Recon different</h2>
-  <ul>
-    <li><strong>Proved before it's used.</strong> MT940, MT942, MT950, camt.052, camt.053, camt.054 and BAI2 are recognised from the file itself and added up against their own totals. A file that doesn't prove is refused with the reason, so a wrong reconciliation is never produced quietly.</li>
-    <li><strong>Your own layouts, taught once.</strong> Excel and CSV files from processors, custodians and your ledger are taught once. If a sender changes the headings, Pulsus stops and asks you to teach the new layout.</li>
-    <li><strong>Every break gets a name.</strong> Matching on the key columns you choose, within the tolerance you allow, two-way or three-way. What's left gets a treatment, an owner and a due date, and open items carry into the next period.</li>
-    <li><strong>Maker and checker, enforced.</strong> The preparer can't approve their own reconciliation, and the day can only be signed off when every reconciliation due is approved.</li>
-    <li><strong>Money you are still owed.</strong> Obligations link bank payments to the card settlements, remittances and invoices they pay, showing what arrived, what is short and what the counterparty still holds.</li>
-    <li><strong>An audit pack in one ZIP.</strong> The tamper-evident trail, every period with its preparer and approver, the breaks, the matching decisions, the original files and the sign-offs, for any dates.</li>
-  </ul>
-</section>
-
-<section>
   <h2>Demo, trial and pricing</h2>
   <p>Explore a fictional group's reconciliations in the live demo, then run your own 14-day trial with no card. Prices are published on the Plans page.</p>
   <div class="cta">
@@ -368,11 +356,11 @@ header .wrap.nav{max-width:1180px}@media(max-width:981px){header .nav>nav{displa
     <li id="s1">Frontier Reconciliation by Trintech: <a href="https://www.trintech.com/frontier-reconciliation/">Frontier Reconciliation and Certification</a>; <a href="https://www.trintech.com/industry/financial-services/">Trintech for financial services</a>; <a href="https://www.trintech.com/case-study/first-federal-bank-achieves-an-efficient-accurate-financial-close-greater-employee-satisfaction/">First Federal Bank case study</a></li>
     <li id="s2">Frontier, formerly Fiserv: <a href="https://finextra.com/pressarticle/97577/trintech-acquires-financial-reconciliation-business-from-fiserv">“Trintech acquires financial reconciliation business from Fiserv”, July 2023</a>; <a href="https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/brochures/frontier-trintech-brochure-1023.pdf">Frontier Reconciliation by Trintech brochure</a>; <a href="https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/brochures/Frontier_Reconciliation_Account_Certification_Brochure_0621.pdf">Account Certification brochure</a></li>
     <li id="s3">Frontier pricing, G2: <a href="https://www.g2.com/products/frontier-by-trintech/pricing">g2.com/products/frontier-by-trintech/pricing</a></li>
-    <li id="s4">BlackLine: <a href="https://www.blackline.com/industries/financial-institutions/">BlackLine for financial institutions</a>; <a href="https://www.blackline.com/products/financial-close/transaction-matching/">Transaction Matching</a>; <a href="https://www.blackline.com/solutions/suspense-and-clearing-accounts/">suspense and clearing accounts</a>; <a href="https://www.blackline.com/solutions/financial-close/account-reconciliations">Account Reconciliations</a></li>
+    <li id="s4">BlackLine: <a href="https://www.blackline.com/industries/financial-institutions/">BlackLine for financial institutions</a>; <a href="https://www.blackline.com/products/financial-close/transaction-matching/">Transaction Matching</a>; <a href="https://www.blackline.com/solutions/suspense-and-clearing-accounts/">suspense and clearing accounts</a>; <a href="https://www.blackline.com/solutions/financial-close/account-reconciliations">Account Reconciliations</a>; <a href="https://www.blackline.com/blog/3-audit-benefits/">audit trail and preparer–approver separation</a></li>
     <li id="s5">BlackLine pricing: Capterra <a href="https://www.capterra.com/p/114268/Finance-Controls-Automation/">capterra.com/p/114268/Finance-Controls-Automation</a>; G2 <a href="https://www.g2.com/products/blackline/pricing">g2.com/products/blackline/pricing</a></li>
-    <li id="s6">SmartStream: <a href="https://www.smartstream-stp.com/resources/tlm-reconciliations-premium/">Smart Reconciliations Premium</a>; <a href="https://www.assetservicingtimes.com/assetservicesnews/industryarticle.php?article_id=18357">“Smartstream to release new version of Smart Reconciliations Premium”, September 2026</a>; <a href="https://www.celent.com/en/directory/companies/smart-stream/solutions/502190011">Celent solution profile (SaaS or on-premises)</a></li>
+    <li id="s6">SmartStream: <a href="https://www.smartstream-stp.com/resources/tlm-reconciliations-premium/">Smart Reconciliations Premium</a>; <a href="https://www.assetservicingtimes.com/assetservicesnews/industryarticle.php?article_id=18357">“Smartstream to release new version of Smart Reconciliations Premium”, September 2026</a>; <a href="https://www.celent.com/en/directory/companies/smart-stream/solutions/502190011">Celent solution profile (SaaS or on-premises)</a>; <a href="https://smart.stream/resources/smart-reconciliations-cash-accounts/">cash and nostro reconciliation (maker/checker controls, action trails)</a>; <a href="https://smart.stream/resources/smart-reconciliations-finance-gl-substantiation/">GL substantiation (certifications and sign-offs)</a></li>
     <li id="s7">SmartStream pricing, G2: <a href="https://www.g2.com/products/smartstream/pricing">g2.com/products/smartstream/pricing</a></li>
-    <li id="s8">Duco: <a href="https://du.co/product/reconciliation/">reconciliation software for financial markets</a> (including demos with your own data); <a href="https://du.co/">Agentic Operations for financial services</a>; solutions for <a href="https://du.co/solutions/derivatives/">derivatives</a>, <a href="https://du.co/solutions/otc-confirmations/">OTC confirmations</a>, <a href="https://du.co/solutions/crypto-holdings/">crypto holdings</a> and <a href="https://du.co/solutions/emir/">EMIR reporting</a></li>
+    <li id="s8">Duco: <a href="https://du.co/product/reconciliation/">reconciliation software for financial markets</a> (including demos with your own data); <a href="https://du.co/">Agentic Operations for financial services</a>; solutions for <a href="https://du.co/solutions/derivatives/">derivatives</a>, <a href="https://du.co/solutions/otc-confirmations/">OTC confirmations</a>, <a href="https://du.co/solutions/crypto-holdings/">crypto holdings</a> and <a href="https://du.co/solutions/emir/">EMIR reporting</a>; <a href="https://support.du.co/hc/en-us/articles/21365075961885-September-2024-Zip-file-support-faster-exception-management-improved-audit-capabilities-and-additional-usability-enhancements">reconciliation sign-off and audit log (release notes, September 2024)</a></li>
     <li id="s9">Duco pricing: G2 <a href="https://www.g2.com/products/duco/pricing">g2.com/products/duco/pricing</a>; TrustRadius <a href="https://www.trustradius.com/products/duco/pricing">trustradius.com/products/duco/pricing</a></li>
   </ol>
 </section>

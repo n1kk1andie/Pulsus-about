@@ -68,3 +68,14 @@ test("no root compare/ folder; suite hub routed on about.pulsus.tech", () => {
     assert.equal(r?.destination, "/suite/compare/index.html");
   }
 });
+
+// Evidence only: no "ask the vendor" placeholders on any comparison page.
+test("comparison pages carry no ask-the-vendor placeholders", () => {
+  const pages = ["risk", "tech", "quality", "accord", "cash", "recon", "connect", "communique", "cx", "panorama", "talent"].map((k) => `sites/${k}/compare/index.html`)
+    .concat(["cx", "talent", "panorama"].map((k) => `sites/${k}/es/compare/index.html`));
+  for (const p of pages) {
+    const text = read(p).replace(/<a [^>]*>[\s\S]*?<\/a>/g, "").replace(/<[^>]+>/g, " ");
+    assert.ok(!/\bask (each|the|about|for|whether|how)\b|depends on how|\bpregunt|\bconsult[ae] (al|a cada|por)|pide a cada/i.test(text), p);
+    assert.ok(!read(p).includes('class="span"'), `${p}: no spanning placeholder rows`);
+  }
+});

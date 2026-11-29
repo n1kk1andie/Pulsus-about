@@ -181,7 +181,16 @@ footer p{max-width:none}
 main.wrap{padding-top:0}
 .nav nav a{white-space:nowrap}
 header .wrap.nav{max-width:1208px}@media(max-width:1208px){header .nav>nav{display:none}header .nav .btn.line{display:none}}.nav nav{gap:18px}.nav .btn{white-space:nowrap;flex:none}
+.life{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;max-width:none}
+.life li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:4px;margin:0;position:relative}
+.life li:last-child{background:var(--us-t);border-color:var(--ink)}
+.life .n{font:500 12px/1 var(--mono);color:var(--accent)}
+.life b{font:700 16px/1.25 var(--display);color:var(--ink)}
+.life li span:last-child{font-size:14px;line-height:1.45}
+@media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
 @media(min-width:1100px){.tablebox table:not(.cap){min-width:0;table-layout:fixed;font-size:13px}.tablebox table:not(.cap) th,.tablebox table:not(.cap) td{padding:10px 9px}.tablebox table:not(.cap) tbody th{width:112px;min-width:0}.tablebox table:not(.cap) .chip{white-space:normal;font-size:11.5px;padding:4px 8px}}
+.hero{grid-template-columns:1fr!important;padding-block:40px 28px}.hero .herotext{max-width:780px}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Parte de <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -195,18 +204,11 @@ header .wrap.nav{max-width:1208px}@media(max-width:1208px){header .nav>nav{displ
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus CX vs QuestionPro, Qualtrics, Medallia y SurveyMonkey</div>
-    <h1>La experiencia del cliente, medida donde ocurre y con seguimiento hasta el final.</h1>
-    <p class="lede">Pulsus CX muestra dónde empeora la experiencia, por sucursal y por canal, y se asegura de que otra persona verifique cada seguimiento antes de cerrarlo.</p>
+    <h1>Experiencia del cliente. Responsabilidad operativa. Mejora medible.</h1>
+    <p class="lede">Mide la experiencia del cliente en cada ubicación y cada canal, ve dónde baja el desempeño, asigna un responsable a cada seguimiento y haz que otra persona verifique la corrección antes de cerrarlo.</p>
     <div class="cta"><a class="btn primary" href="https://cx.pulsus.tech/signup">Comenzar prueba gratuita</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=cx&amp;next=https%3A%2F%2Fdemo-cx.pulsus.tech%2F">Probar demo</a></div>
   </div>
-  <figure class="heroshot"><img src="/sites/cx/assets/p-pulse-es.webp" fetchpriority="high" alt="La pantalla Pulso de Pulsus CX en la demo: NPS de la organización +40, Saludable, con CSAT, bajo esfuerzo y respuestas" width="1120" height="682"><figcaption>Pulso en la demo de Pulsus CX. Organización ficticia.</figcaption></figure>
 </section>
-
-<div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>Cada sucursal y cada canal</b><span>NPS, CSAT y CES por ubicación y por canal, frente a objetivos con fecha de vigencia.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><b>Lo cierra otra persona</b><span>Quien creó un seguimiento y su responsable no pueden cerrarlo.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 3v18"/></svg><b>Empieza con una hoja de cálculo</b><span>Todo su valor desde una importación de Excel o CSV. Sin integraciones, sin proyecto, sin tarjeta.</span></div>
-</div>
 
 <section>
   <h2>Lado a lado</h2>
@@ -251,7 +253,7 @@ header .wrap.nav{max-width:1208px}@media(max-width:1208px){header .nav>nav{displ
         <tr>
           <th scope="row">Probar antes de comprar</th>
           <td class="us"><span class="chip">Demo en vivo</span><span class="chip">Prueba gratuita de 14 días</span><span class="chip">Sin tarjeta</span></td>
-          <td><span class="chip">Demo a solicitud</span><span class="note">Consulta si hay prueba de CX; QuestionPro ofrece una licencia gratuita de encuestas</span></td>
+          <td><span class="chip">Demo a solicitud</span><span class="chip">Plan gratuito de encuestas</span></td>
           <td><span class="chip">Cuenta gratuita</span><span class="chip">Demo a solicitud</span><span class="note">Las funciones de la suite de CX están restringidas en la cuenta gratuita</span></td>
           <td><span class="chip">Demo a solicitud</span></td>
           <td><span class="chip">Plan gratuito</span><span class="chip">Demo a solicitud</span></td>
@@ -275,41 +277,35 @@ header .wrap.nav{max-width:1208px}@media(max-width:1208px){header .nav>nav{displ
         <tr>
           <th scope="row">Cómo llegan las opiniones</th>
           <td class="us"><span class="chip">Enlace</span><span class="chip">Código QR</span><span class="chip">Formulario insertado</span><span class="chip">Captura manual</span><span class="chip">Importación de Excel o CSV</span></td>
-          <td colspan="4" class="span">Los cuatro recopilan por varios canales, que varían según el proveedor y el plan. Pregunta a cada uno cómo incorpora una hoja de cálculo con respuestas que ya tienes.</td>
+          <td><span class="chip">Correo</span><span class="chip">Enlace web</span><span class="chip">SMS</span><span class="chip">Código QR</span></td>
+          <td><span class="chip">Enlace anónimo</span><span class="chip">Correo</span><span class="chip">SMS</span><span class="chip">Código QR</span><span class="chip">App sin conexión</span></td>
+          <td><span class="chip">Correo</span><span class="chip">Web y apps</span><span class="chip">SMS</span><span class="chip">WhatsApp</span><span class="chip">IVR</span></td>
+          <td><span class="chip">Enlace web</span><span class="chip">Código QR</span><span class="chip">Correo</span><span class="chip">SMS</span><span class="chip">Quiosco</span></td>
         </tr>
         <tr>
           <th scope="row">Lectura de resultados</th>
-          <td class="us">Reglas fijas que se pueden leer. Temas clasificados a mano o por regla. Sin IA.</td>
+          <td class="us">Analítica transparente basada en reglas, con cálculos trazables. Temas clasificados a mano o por regla.</td>
           <td><span class="chip">Análisis de texto</span><span class="chip">QuestionPro AI</span></td>
           <td><span class="chip">Qualtrics AI</span></td>
           <td><span class="chip">Frontline-Ready AI</span><span class="chip">Insights Assistant</span></td>
           <td><span class="chip">Plataforma de opiniones con IA</span></td>
-        </tr>
-        <tr>
-          <th scope="row">NPS entre ubicaciones</th>
-          <td class="us">Se calcula con la suma de promotores y detractores, nunca promediando las puntuaciones de las ubicaciones. Las muestras pequeñas se marcan.</td>
-          <td colspan="4" class="span">Pregunta a cada proveedor cómo consolida el NPS de la organización entre ubicaciones y cómo muestra las muestras pequeñas.</td>
-        </tr>
-        <tr>
-          <th scope="row">Cierre de un seguimiento</th>
-          <td class="us">Quien lo creó y su responsable nunca pueden cerrarlo. Se aplica en el servidor, activado por defecto.</td>
-          <td colspan="4" class="span">Los cuatro permiten cerrar el ciclo con los clientes. Quién puede cerrar un caso depende de cómo se configure cada uno.</td>
-        </tr>
-        <tr>
-          <th scope="row">Historial de cambios</th>
-          <td class="us">A prueba de manipulaciones: cada entrada lleva un hash de la anterior</td>
-          <td colspan="4" class="span">Pregunta a cada proveedor qué historial guarda de los cambios en casos y ajustes, y cómo lo protege.</td>
-        </tr>
-        <tr>
-          <th scope="row">En la suite</th>
-          <td class="us"><span class="chip">Pulsus Platform · Salud operativa</span><span class="chip">Otras aplicaciones de Pulsus</span></td>
-          <td colspan="4" class="span">Cada uno vende otros productos o módulos, algunos de ellos listados en Qué cubre.</td>
         </tr>
       </tbody>
     </table>
   </div>
   <p class="meta scrollhint">Desliza la tabla hacia los lados para ver todos los productos.</p>
   <p class="meta">¿Vienes de Delighted? Qualtrics retiró Delighted; el producto dejó de operar el 30 de junio de 2026 <sup><a href="#s9">9</a></sup>.</p>
+</section>
+
+<section>
+  <h2>Gestión del desempeño de la experiencia del cliente</h2>
+  <p>Pulsus CX está hecho para gestionar el desempeño de la experiencia del cliente, no solo para recopilar opiniones.</p>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capacidad</th><th scope="col" class="us">El enfoque de Pulsus CX</th></tr></thead><tbody><tr><th scope="row">Inteligencia por ubicación</th><td>Desempeño de sucursales y canales frente a objetivos</td></tr><tr><th scope="row">Medición del desempeño</th><td>NPS, CSAT y CES</td></tr><tr><th scope="row">Integridad estadística</th><td>NPS de la organización calculado con los conteos, con avisos de muestra pequeña</td></tr><tr><th scope="row">Responsabilidad</th><td>Responsables con nombre, fechas de vencimiento y escalamiento</td></tr><tr><th scope="row">Validación independiente</th><td>Quien creó un seguimiento, y su responsable, no pueden cerrarlo</td></tr><tr><th scope="row">Análisis de causa raíz</th><td>Quejas recurrentes agrupadas, con la causa registrada</td></tr><tr><th scope="row">Eficacia de la acción correctiva</th><td>La puntuación antes y después de la corrección</td></tr><tr><th scope="row">Desempeño histórico</th><td>Objetivos que cambian en la fecha que tú definas</td></tr><tr><th scope="row">Acceso a los datos</th><td>Importación de hojas de cálculo y recopilación directa por enlace, código QR o formulario insertado</td></tr><tr><th scope="row">Supervisión ejecutiva</th><td>Alimenta la salud operativa en Pulsus Platform</td></tr><tr><th scope="row">Parte de una suite, si lo deseas</th><td>Pulsus CX funciona por sí solo. Conectado a Pulsus Platform, el NPS, el CSAT, el CES, las quejas recurrentes y el seguimiento alimentan la salud operativa de tu organización.</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>De la opinión a la mejora medible</h2>
+  <ol class="life"><li><span class="n">01</span><b>Medir</b><span>Captura NPS, CSAT y CES</span></li><li><span class="n">02</span><b>Identificar</b><span>Ve dónde baja el desempeño, por ubicación y canal</span></li><li><span class="n">03</span><b>Asignar</b><span>Da a cada seguimiento un responsable y una fecha de vencimiento</span></li><li><span class="n">04</span><b>Resolver</b><span>Atiende la causa raíz y agrega evidencia</span></li><li><span class="n">05</span><b>Validar</b><span>Otra persona verifica la corrección antes de cerrarla</span></li><li><span class="n">06</span><b>Medir de nuevo</b><span>Ve la puntuación antes y después</span></li></ol>
 </section>
 
 <section>
@@ -357,18 +353,6 @@ header .wrap.nav{max-width:1208px}@media(max-width:1208px){header .nav>nav{displ
 </section>
 
 <section>
-  <h2>Qué hace diferente a Pulsus CX</h2>
-  <ul>
-    <li><strong>Dónde, no solo cuánto.</strong> NPS, CSAT y la proporción de bajo esfuerzo de cada canal y cada ubicación, en las seis bandas de Pulsus y frente a objetivos que cambian en la fecha que tú definas.</li>
-    <li><strong>Cifras honestas.</strong> El NPS de la organización se calcula con los conteos, nunca promediando las puntuaciones de las ubicaciones, y las muestras pequeñas se marcan antes de que alguien vea una tendencia donde no la hay.</li>
-    <li><strong>Nadie cierra su propio seguimiento.</strong> Quien lo creó y su responsable no pueden cerrarlo. La evidencia se guarda con hash y de forma privada, y cada cambio queda en un historial a prueba de manipulaciones.</li>
-    <li><strong>La causa, no solo el caso.</strong> Las quejas repetidas se agrupan en un solo seguimiento que necesita una causa raíz antes de cerrarse, con la puntuación antes y después.</li>
-    <li><strong>Sin integraciones.</strong> Recopila por enlace, código QR, formulario insertado o captura manual, o importa una exportación de Excel o CSV con vista previa validada. Los resultados salen en Excel o se imprimen en PDF.</li>
-    <li><strong>Parte de una suite, si lo deseas.</strong> Pulsus CX funciona por sí solo. Conectado a Pulsus Platform, el NPS, el CSAT, el CES, las quejas recurrentes y el seguimiento alimentan la salud operativa de tu organización.</li>
-  </ul>
-</section>
-
-<section>
   <h2>Demo, prueba y precios</h2>
   <p>Recorre una organización ficticia en la demo en vivo y luego haz tu propia prueba de 14 días, sin tarjeta. Los precios están publicados en la página de planes.</p>
   <div class="cta">
@@ -382,13 +366,13 @@ header .wrap.nav{max-width:1208px}@media(max-width:1208px){header .nav>nav{displ
   <h2>Fuentes y avisos</h2>
   <p class="meta">Fuentes públicas, revisado en noviembre de 2026. Donde el proveedor publica una página en español, se cita esa.</p>
   <ol class="sources">
-    <li id="s1">QuestionPro CX: <a href="https://www.questionpro.com/es/cx/">Software de Customer Experience Management</a>; <a href="https://www.questionpro.com/es/cx/software-de-experiencia-del-cliente.html">Software de experiencia del cliente</a>; <a href="https://www.questionpro.com/es/help/customer-experience/closed-loop.html">Tickets de CX (circuito cerrado)</a>; <a href="https://www.questionpro.com/es/help/customer-experience/tickets-and-details.html">tickets y detalles</a>; <a href="https://www.questionpro.com/blog/es/questionpro-cx-estudios-de-satisfaccion-en-latinoamerica/">QuestionPro CX en Latinoamérica</a>; <a href="https://www.questionpro.com/blog/es/analisis-de-texto-con-ia/">análisis de texto con IA</a></li>
+    <li id="s1">QuestionPro CX: <a href="https://www.questionpro.com/es/cx/">Software de Customer Experience Management</a>; <a href="https://www.questionpro.com/es/cx/software-de-experiencia-del-cliente.html">Software de experiencia del cliente</a>; <a href="https://www.questionpro.com/es/help/customer-experience/closed-loop.html">Tickets de CX (circuito cerrado)</a>; <a href="https://www.questionpro.com/es/help/customer-experience/tickets-and-details.html">tickets y detalles</a>; <a href="https://www.questionpro.com/blog/es/questionpro-cx-estudios-de-satisfaccion-en-latinoamerica/">QuestionPro CX en Latinoamérica</a>; <a href="https://www.questionpro.com/blog/es/analisis-de-texto-con-ia/">análisis de texto con IA</a>; <a href="https://www.questionpro.com/help/29.html">formas de enviar una encuesta</a>; <a href="https://www.questionpro.com/blog/send-cx-surveys-through-sms/">encuestas de CX por SMS</a></li>
     <li id="s2">QuestionPro, demo y precios: <a href="https://www.questionpro.com/es/ppc/cx-latam-v3.html">Customer Experience: solicite una demo</a>; <a href="https://www.questionpro.com/es/pricing/">planes de encuestas y licencia gratuita</a>; <a href="https://www.g2.com/products/questionpro-cx/pricing">QuestionPro CX en G2 (precios)</a></li>
-    <li id="s3">Qualtrics XM para la experiencia del cliente: <a href="https://www.qualtrics.com/es/experiencia-del-cliente/">Software de experiencia del cliente</a>; <a href="https://www.qualtrics.com/es-la/lp/pide-una-demo/">pida una demo</a>; <a href="https://www.qualtrics.com/watch-demo/customer-experience/frontline-locations-assist/">Frontline Locations Assist</a>; <a href="https://www.qualtrics.com/watch-demo/frontlines/omnichannel-cx/">programa de CX omnicanal</a>; <a href="https://www.qualtrics.com/news/new-cx-capabilities-x4-2026/">funciones de CX anunciadas en X4 2026</a></li>
+    <li id="s3">Qualtrics XM para la experiencia del cliente: <a href="https://www.qualtrics.com/es/experiencia-del-cliente/">Software de experiencia del cliente</a>; <a href="https://www.qualtrics.com/es-la/lp/pide-una-demo/">pida una demo</a>; <a href="https://www.qualtrics.com/watch-demo/customer-experience/frontline-locations-assist/">Frontline Locations Assist</a>; <a href="https://www.qualtrics.com/watch-demo/frontlines/omnichannel-cx/">programa de CX omnicanal</a>; <a href="https://www.qualtrics.com/news/new-cx-capabilities-x4-2026/">funciones de CX anunciadas en X4 2026</a>; <a href="https://www.qualtrics.com/support/survey-platform/distributions-module/distributions-overview/">canales de distribución</a></li>
     <li id="s4">Qualtrics, precios y cuenta gratuita: <a href="https://www.qualtrics.com/news/qualtrics-pricing-packaging/">“Qualtrics Launches Simplified Pricing and Packaging with New AI-Powered Suites”</a>; <a href="https://www.qualtrics.com/support/survey-platform/managing-your-account/trial-accounts/">cuentas gratuitas</a>; <a href="https://www.qualtrics.com/free-account/">qualtrics.com/free-account</a></li>
-    <li id="s5">Medallia: <a href="https://www.medallia.com/suite/customer-experience/">Medallia Customer Experience</a>; <a href="https://www.medallia.com/es/customers/walmart-mx/">caso de Walmart México</a>; <a href="https://www.medallia.com/blog/2026-h2-product-release/">versión de producto del segundo semestre de 2026</a>; <a href="https://www.medallia.com/xchange/retail-banking-branch-experience/">Retail Banking Branch Experience</a>; <a href="https://www.medallia.com/products/contact-center-tour/">Contact Center Suite</a></li>
+    <li id="s5">Medallia: <a href="https://www.medallia.com/suite/customer-experience/">Medallia Customer Experience</a>; <a href="https://www.medallia.com/es/customers/walmart-mx/">caso de Walmart México</a>; <a href="https://www.medallia.com/blog/2026-h2-product-release/">versión de producto del segundo semestre de 2026</a>; <a href="https://www.medallia.com/xchange/retail-banking-branch-experience/">Retail Banking Branch Experience</a>; <a href="https://www.medallia.com/products/contact-center-tour/">Contact Center Suite</a>; <a href="https://www.medallia.com/platform/feedback-management/">gestión de opiniones</a></li>
     <li id="s6">Medallia, modelo de precios: <a href="https://www.medallia.com/pricing/">medallia.com/pricing</a></li>
-    <li id="s7">SurveyMonkey: <a href="https://help.surveymonkey.com/es-la/surveymonkey/create/net-promoter-score/">Net Promoter Score (ayuda en español)</a>; <a href="https://www.surveymonkey.com/mp/customer-feedback/">opiniones de clientes</a>; <a href="https://www.surveymonkey.com/events/premium-enterprise-demo/">gestión de opiniones Enterprise y demo</a>; <a href="https://www.surveymonkey.com/use-cases/customer-effort-score/">CES</a>; <a href="https://www.surveymonkey.com/product/features/dashboards/">tableros</a></li>
+    <li id="s7">SurveyMonkey: <a href="https://help.surveymonkey.com/es-la/surveymonkey/create/net-promoter-score/">Net Promoter Score (ayuda en español)</a>; <a href="https://www.surveymonkey.com/mp/customer-feedback/">opiniones de clientes</a>; <a href="https://www.surveymonkey.com/events/premium-enterprise-demo/">gestión de opiniones Enterprise y demo</a>; <a href="https://www.surveymonkey.com/use-cases/customer-effort-score/">CES</a>; <a href="https://www.surveymonkey.com/product/features/dashboards/">tableros</a>; <a href="https://www.surveymonkey.com/product/features/collectors/">recopiladores</a></li>
     <li id="s8">SurveyMonkey, planes: <a href="https://www.surveymonkey.com/pricing/individual/details/">surveymonkey.com/pricing</a>; <a href="https://help.surveymonkey.com/es-la/surveymonkey/billing/">pagos y facturación (ayuda en español)</a></li>
     <li id="s9">Delighted: <a href="https://help.delighted.com/article/840-delighted-sunset-faq">preguntas frecuentes sobre el cierre de Delighted</a>; <a href="https://delighted.com/?p=25877">“Delighted Product sunset on June 30, 2026”</a></li>
   </ol>

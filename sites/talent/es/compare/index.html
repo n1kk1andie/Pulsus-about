@@ -82,6 +82,14 @@ header.has-m .nav{gap:12px}
 @media(max-width:760px){header .langs{display:none}}
 header .btn,.nav nav a{white-space:nowrap}
 header .wrap.nav{max-width:1339px}@media(max-width:1339px){header .nav>nav{display:none}header .nav .btn.line{display:none}}.nav nav{gap:18px}.nav .btn{white-space:nowrap;flex:none}
+.life{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;max-width:none}
+.life li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:4px;margin:0}
+.life li:first-child,.life li:last-child{background:var(--us-t);border-color:var(--ink)}
+.life .n{font:500 12px/1 var(--mono);color:var(--accent)}
+.life b{font:700 16px/1.25 var(--display);color:var(--ink)}
+.life li span:last-child{font-size:14px;line-height:1.45}
+@media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
 @media(max-width:1180px){header nav a:not([href*="plans"]){display:none}}
 @media(max-width:940px){header nav,header .btn.line{display:none}}
 header nav a[href="#feedback"]{display:none}
@@ -181,6 +189,7 @@ footer p{max-width:none}
 .disclose p{max-width:none}
 main.wrap{padding-top:0}
 @media(min-width:1100px){.tablebox table:not(.cap){min-width:0;table-layout:fixed;font-size:13px}.tablebox table:not(.cap) th,.tablebox table:not(.cap) td{padding:10px 9px}.tablebox table:not(.cap) tbody th{width:112px;min-width:0}.tablebox table:not(.cap) .chip{white-space:normal;font-size:11.5px;padding:4px 8px}}
+.hero{grid-template-columns:1fr!important;padding-block:40px 28px}.hero .herotext{max-width:780px}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Parte de <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -191,22 +200,14 @@ main.wrap{padding-top:0}
 <svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
 <main class="wrap">
 
-
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Talent vs Buk, Rankmi, Evaluar y SAP SuccessFactors</div>
-    <h1>El especialista en desempeño, sucesión y desarrollo.</h1>
-    <p class="lede">Varias de las plataformas de personas más usadas en la región reúnen nómina, administración de personal y talento. Pulsus Talent se dedica a la evaluación del desempeño, la calibración, la matriz 9-box, la retroalimentación 360 anónima, la sucesión y los planes de desarrollo, y trabaja junto al sistema de nómina o de RR. HH. que ya tienes.</p>
+    <h1>Desempeño. Desarrollo. Sucesión. Una vista conectada.</h1>
+    <p class="lede">Gestiona el desempeño de tu gente desde la definición de metas hasta la evaluación, la calibración, el desarrollo y la sucesión, sin reemplazar tu sistema de nómina o de RR. HH. Las metas pueden vincularse a tu tablero de Pulsus Panorama, para que el desempeño individual se conecte con el de la organización.</p>
     <div class="cta"><a class="btn primary" href="https://talent.pulsus.tech/signup">Comenzar prueba gratuita</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=talent&amp;next=https%3A%2F%2Fdemo-talent.pulsus.tech%2F">Probar demo</a></div>
   </div>
-  <figure class="heroshot"><img src="/sites/talent/assets/p-ninebox.webp" fetchpriority="high" alt="Matriz 9-box de Pulsus Talent: dos personas como Star, una como High performer y dos como Inconsistent player, con un sucesor sugerido debajo" width="1024" height="614"><figcaption>La matriz 9-box en la demo de Pulsus Talent (pantalla en inglés). Organización ficticia.</figcaption></figure>
 </section>
-
-<div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 20h14M6 8h12M6 8l-3 6h6zM18 8l-3 6h6z"/></svg><b>Calificaciones que puedes defender</b><span>Calibración con un motivo para cada cambio. Nadie aprueba ni calibra su propia calificación.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5M11 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5"/></svg><b>360 sin exponer a nadie</b><span>Las respuestas de un grupo solo aparecen cuando han respondido al menos tres de sus integrantes.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg><b>Junto a tu nómina, sin un proyecto</b><span>Funciona al lado de tu sistema de RR. HH. Configuración por tu cuenta, demo en vivo y prueba gratuita de 14 días sin tarjeta.</span></div>
-</div>
 
 <section>
   <h2>Lado a lado</h2>
@@ -244,7 +245,7 @@ main.wrap{padding-top:0}
           <th scope="row">Precios</th>
           <td class="us"><span class="chip">Planes publicados</span><a class="mini" href="/es/plans/">Ver planes</a></td>
           <td><span class="chip">Cotización</span><span class="note">Según colaboradores y módulos</span></td>
-          <td><span class="chip">Consultar al proveedor</span></td>
+          <td><span class="chip">Sin lista de precios pública</span></td>
           <td><span class="chip">Cotización</span><span class="note">Paquetes según volumen</span></td>
           <td><span class="chip">Cotización</span></td>
         </tr>
@@ -252,8 +253,8 @@ main.wrap{padding-top:0}
           <th scope="row">Probar antes de comprar</th>
           <td class="us"><span class="chip">Demo en vivo</span><span class="chip">Prueba gratuita de 14 días</span><span class="chip">Sin tarjeta</span></td>
           <td><span class="chip">Demo sin costo</span><span class="note">Previa llamada con el proveedor</span></td>
-          <td><span class="chip">Demo personalizada</span><span class="note">Consulta por pruebas</span></td>
-          <td><span class="chip">Demo gratuita</span><span class="note">Consulta por pruebas</span></td>
+          <td><span class="chip">Demo personalizada</span></td>
+          <td><span class="chip">Demo gratuita</span></td>
           <td><span class="chip">Demo a solicitud</span><span class="chip">Prueba gratuita con datos de ejemplo</span><span class="note">Prueba de SuccessFactors HCM, con parte de las funciones</span></td>
         </tr>
         <tr>
@@ -272,40 +273,21 @@ main.wrap{padding-top:0}
           <td><span class="chip">Desempeño 90° a 360°</span><span class="chip">OKR</span><span class="chip">Plan de desarrollo individual</span><span class="chip">Nine Box</span><span class="chip">Potencial y sucesión</span><span class="chip">Pruebas psicométricas</span><span class="chip">Selección</span></td>
           <td><span class="chip">Gestión de metas</span><span class="chip">Gestión del desempeño</span><span class="chip">Evaluaciones 360</span><span class="chip">Calibración</span><span class="chip">Matriz</span><span class="chip">Desarrollo de carrera y talento</span></td>
         </tr>
-        <tr>
-          <th scope="row">Además de desempeño</th>
-          <td class="us"><span class="chip">Pulsus Panorama · metas ligadas a la estrategia</span><span class="chip">Pulsus Platform · salud operativa</span><span class="chip">Inicio de sesión con Microsoft</span></td>
-          <td colspan="4" class="span">Cada uno ofrece otros módulos o productos, listados en Qué cubre.</td>
-        </tr>
-        <tr>
-          <th scope="row">Calibración</th>
-          <td class="us">Un motivo para cada cambio, nadie calibra su propia calificación, frente a una distribución guía que tú defines, estricta u orientativa</td>
-          <td colspan="4" class="span">Cómo se registran los cambios y sus motivos depende de cada producto y de su configuración. Pregunta a cada proveedor.</td>
-        </tr>
-        <tr>
-          <th scope="row">Anonimato en el 360</th>
-          <td class="us">Un grupo solo se muestra con tres o más respuestas; los grupos más pequeños se agrupan o permanecen ocultos</td>
-          <td colspan="4" class="span">Las evaluaciones de varias fuentes se ofrecen de distintas formas. Pregunta a cada proveedor cómo protege a los grupos pequeños de evaluadores.</td>
-        </tr>
-        <tr>
-          <th scope="row">Historial de cambios</th>
-          <td class="us">A prueba de manipulación: cada cambio de calificación guarda quién, qué, cuándo y por qué</td>
-          <td colspan="4" class="span">Pregunta a cada proveedor cómo guarda y protege el historial de cambios.</td>
-        </tr>
-        <tr>
-          <th scope="row">Protección de datos</th>
-          <td class="us">Los registros de cada organización se guardan cifrados, con claves propias de esa organización, en almacenamiento privado</td>
-          <td colspan="4" class="span">Pregunta a cada proveedor cómo cifra los datos y dónde se guardan.</td>
-        </tr>
-        <tr>
-          <th scope="row">Tu marco</th>
-          <td class="us">Tus propios objetivos y comportamientos, calificados de 1 a 5 frente a un estándar de 3,50, con secciones de conducta y riesgo donde tu sector las necesite</td>
-          <td colspan="4" class="span">Todos permiten configurar formularios, competencias u objetivos. Qué se puede cambiar, y quién lo cambia, depende de la configuración.</td>
-        </tr>
       </tbody>
     </table>
   </div>
   <p class="meta scrollhint">Desliza la tabla hacia un lado para ver todos los productos.</p>
+</section>
+
+<section>
+  <h2>Gobierno del desempeño, desarrollo y sucesión</h2>
+  <p>Pulsus Talent conecta el desempeño individual con el desempeño de la organización, a través de Pulsus Panorama y Pulsus Platform.</p>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capacidad</th><th scope="col" class="us">El enfoque de Pulsus Talent</th></tr></thead><tbody><tr><th scope="row">Alineación estratégica</th><td>Metas vinculadas a los objetivos de Pulsus Panorama</td></tr><tr><th scope="row">Gobierno del desempeño</th><td>Aprobación independiente y un motivo registrado para cada cambio de calificación</td></tr><tr><th scope="row">Calibración</th><td>Distribuciones guía, aplicadas de forma estricta u orientativa</td></tr><tr><th scope="row">Confidencialidad</th><td>Umbrales mínimos de respuestas para la retroalimentación 360</td></tr><tr><th scope="row">Inteligencia del talento</th><td>La matriz 9-box y la planificación de la sucesión</td></tr><tr><th scope="row">Resiliencia organizacional</th><td>Cobertura de emergencia para roles críticos</td></tr><tr><th scope="row">Alineación regulatoria</th><td>Secciones de conducta y riesgo que pueden condicionar la calificación global</td></tr><tr><th scope="row">Supervisión ejecutiva</th><td>El avance de las evaluaciones, las calificaciones, las metas y la cobertura de sucesión alimentan la salud operativa</td></tr><tr><th scope="row">Idiomas</th><td>Español e inglés</td></tr><tr><th scope="row">Compatibilidad con sistemas de RR. HH.</th><td>Importación de hojas de cálculo, sincronización diaria con tu sistema de RR. HH., claves de API y webhooks</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>De la estrategia de la organización a la preparación de su gente</h2>
+  <ol class="life"><li><span class="n">01</span><b>Estrategia</b><span>Objetivos de Panorama</span></li><li><span class="n">02</span><b>Metas</b><span>Vinculadas a esos objetivos</span></li><li><span class="n">03</span><b>Evaluaciones</b><span>Persona, responsable y aprobador</span></li><li><span class="n">04</span><b>Calibración</b><span>Un motivo para cada cambio</span></li><li><span class="n">05</span><b>Desarrollo</b><span>Retroalimentación 360 y planes</span></li><li><span class="n">06</span><b>Sucesión</b><span>Sucesores y cobertura de emergencia</span></li><li><span class="n">07</span><b>Preparación</b><span>Alimenta la salud operativa</span></li></ol>
 </section>
 
 <section>
@@ -328,7 +310,7 @@ main.wrap{padding-top:0}
   <div class="grid">
     <div class="card us">
       <div class="when">Elige Pulsus Talent si</div>
-      <p>Quieres evaluaciones, calibración, 360 anónimo, sucesión y planes de desarrollo para toda la organización, con tus propios objetivos y comportamientos, sin cambiar tu sistema de nómina o de RR. HH. Y quieres probarlo tú mismo y empezar sin un proyecto.</p>
+      <p>Quieres evaluaciones, calibración, 360 confidencial, sucesión y planes de desarrollo para toda la organización, con tus propios objetivos y comportamientos, sin cambiar tu sistema de nómina o de RR. HH. Y quieres probarlo tú mismo y empezar sin un proyecto.</p>
     </div>
     <div class="card">
       <div class="when">Elige Buk si</div>
@@ -354,18 +336,6 @@ main.wrap{padding-top:0}
 </section>
 
 <section>
-  <h2>Qué hace diferente a Pulsus Talent</h2>
-  <ul>
-    <li><strong>Un especialista que convive con tu nómina.</strong> Pulsus Talent no hace nómina ni administración de personal. Incorpora a tu gente desde una hoja de cálculo o con una sincronización diaria con tu sistema de RR. HH., el personal inicia sesión con Microsoft, y las claves de API y los webhooks conectan tus propios sistemas.</li>
-    <li><strong>Una evaluación, de principio a fin.</strong> Metas, autoevaluación, revisión del responsable, calibración, aprobación y confirmación, en orden, con una fecha y un nombre en cada paso. Confirmar acusa recibo, no expresa conformidad.</li>
-    <li><strong>Calificaciones justas, motivos registrados.</strong> Quienes calibran comparan las calificaciones de un grupo frente a una distribución guía, de forma estricta u orientativa. Cada cambio necesita un motivo, y el historial de calificaciones muestra si ha sido alterado.</li>
-    <li><strong>Anonimato desde el diseño.</strong> Los grupos 360 solo aparecen cuando han respondido al menos tres personas, y las encuestas de pulso solo cuando han respondido suficientes. Nadie, ni la persona, ni su responsable, ni RR. HH., ve las respuestas de un evaluador concreto.</li>
-    <li><strong>Tus palabras, tu sector, tu idioma.</strong> Parte de un marco neutral y cambia cada palabra, o añade secciones de conducta y riesgo donde tu regulador las espere. La aplicación se puede usar en español, y los informes salen en español o en inglés.</li>
-    <li><strong>Datos de personas, cifrados.</strong> Los registros de cada organización se guardan cifrados, con claves de datos propias de esa organización, en almacenamiento privado. Conectado a Pulsus Platform, solo comparte cifras y porcentajes, nunca un nombre ni una puntuación.</li>
-  </ul>
-</section>
-
-<section>
   <h2>Demo, prueba y precios</h2>
   <p>Explora una organización ficticia en la demo en vivo y después haz tu propia prueba de 14 días, sin tarjeta. Los precios están publicados en la página de planes.</p>
   <div class="cta">
@@ -382,7 +352,7 @@ main.wrap{padding-top:0}
     <li id="s1">Buk: <a href="https://www.buk.cl/productos">plataforma integral de RR. HH. (productos)</a>; <a href="https://www.buk.cl/sistema-evaluacion-de-desempeno">gestión de desempeño</a>; <a href="https://supportcenter.buk.cl/hc/en-us/articles/42901292392987-Performance-Management-Module">módulo de gestión de desempeño (centro de ayuda)</a>; <a href="https://supportcenter.buk.cl/hc/es-419/articles/48773030397083--Qu%C3%A9-es-la-Calibraci%C3%B3n">¿Qué es la calibración?</a>; <a href="https://supportcenter.buk.cl/hc/es-419/articles/48772145934747--Qu%C3%A9-es-el-Ninebox">¿Qué es el Ninebox?</a>; <a href="https://www.buk.cl/planes-de-accion">planes de acción</a></li>
     <li id="s2">Buk, países, demo y precios: <a href="https://www.buk.cl/preguntas-frecuentes-buk">preguntas frecuentes (Chile)</a>; <a href="https://www.buk.mx/preguntas-frecuentes-buk">preguntas frecuentes (México): demo sin costo, cotización e implementación</a></li>
     <li id="s3">Rankmi: <a href="https://www.rankmi.com/talento-y-desarrollo/desempeno">evaluación de desempeño</a>; <a href="https://www.rankmi.com/es/productos/matriz-de-talento-9box">matriz 9Box</a>; <a href="https://www.rankmi.com/es-co/talento-y-desarrollo/9box-y-sucesion">9Box y planes de sucesión</a>; <a href="https://www.rankmi.com/administracion-y-nomina">administración de personas y nómina</a></li>
-    <li id="s4">Rankmi, empresa y demo: <a href="https://www.rankmi.com/">rankmi.com (solicitar demo)</a>; <a href="https://www.rankmi.com/nosotros/sobre-rankmi">sobre Rankmi</a></li>
+    <li id="s4">Rankmi, empresa y demo: <a href="https://www.rankmi.com/">rankmi.com (solicitar demo)</a>; <a href="https://www.rankmi.com/nosotros/sobre-rankmi">sobre Rankmi</a>; G2: <a href="https://www.g2.com/products/rankmi/pricing">g2.com/products/rankmi/pricing</a></li>
     <li id="s5">Evaluar: <a href="https://www.evaluar.com/">software de selección, evaluación y desarrollo de talento</a>; <a href="https://evaluar.com/evaluaciones-talento-humano/evaluaciones-de-desempeno-360">evaluación de desempeño 360°</a>; <a href="https://www.evaluar.com/software-seleccion-personal-ia/nine-box/">matriz Nine Box</a>; <a href="https://www.evaluar.com/software-seleccion-personal-ia/potencial/">potencial y sucesión</a></li>
     <li id="s6">Evaluar, precios y demo: <a href="https://www.evaluar.com/software-seleccion-personal-ia/evaluaciones-psicometricas/">pruebas psicométricas (paquetes y demo gratuita)</a>; <a href="https://www.evaluar.com/pymes/">planes para pymes</a></li>
     <li id="s7">SAP SuccessFactors: <a href="https://www.sap.com/latinamerica/products/hcm/performance-goals.html">Performance and Goals (Latinoamérica)</a>; <a href="https://www.sap.com/latinamerica/products/hcm/performance-goals/features.html">funciones</a>; <a href="https://assets.cdn.sap.com/agreements/product-policy/css/service-specifications/feature-scope-description-for-sap-successfactors-performance-and-goals-english-v10-2025.pdf">descripción del alcance de Performance and Goals (2025, en inglés)</a>; <a href="https://help.sap.com/docs/successfactors-career-and-talent-development/implementing-and-managing-succession/enabling-matrix-grid-reports?locale=en-US">Career and Talent Development: informes de matriz (en inglés)</a></li>
