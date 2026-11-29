@@ -232,7 +232,7 @@ for (const [key, host] of SITEMAPS) {
     if (app === "connect") {
       assert.ok(llms.includes("> Enterprise payment orchestration\n"));
       assert.ok(/no free trial/i.test(llms) && !/14-day/.test(llms));
-      assert.ok(llms.includes("US$15,000 a year") && plans.includes("US$15,000 a year"));
+      assert.ok(llms.includes("US$33,000 a year") && plans.includes("US$33,000 a year"));
       return;
     }
     const shown = Number(offer.price).toLocaleString("en-US");

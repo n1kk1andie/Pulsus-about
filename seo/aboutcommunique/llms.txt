@@ -18,7 +18,7 @@ Pulsus Communiqué is customer correspondence management software. It creates, p
 
 ## Price
 
-- $500 a month, including 5 users, 1,000 letters a month and 3 custom templates. Extra users are $50 each a month; extra letters are $20 for each block of 1,000; extra custom templates are $15 each a month. More than 50 users is Enterprise: talk to us.
+- $750 a month, including 5 users, 1,000 letters a month and 3 custom templates. Extra users are $50 each a month; extra letters are $20 for each block of 1,000; extra custom templates are $15 each a month. More than 50 users is Enterprise: talk to us.
 - Prices in US dollars, as shown on the plans page: https://aboutcommunique.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 

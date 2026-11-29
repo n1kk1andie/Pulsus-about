@@ -19,7 +19,7 @@ Pulsus Accord is SLA and service level tracking software. It keeps the service l
 
 ## Price
 
-- $500 a month, including 5 users; extra users are $50 each a month. For a larger organisation, talk to us.
+- $750 a month, including 5 users; extra users are $50 each a month. For a larger organisation, talk to us.
 - Prices in US dollars, as shown on the plans page: https://aboutaccord.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 
