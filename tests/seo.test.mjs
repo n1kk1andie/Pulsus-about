@@ -139,7 +139,7 @@ function checkRobots(robots, host) {
 }
 
 // Connect's pages were published after the 2026-11-16 refresh of the others.
-const LASTMOD = { aboutconnect: "2026-11-19" };
+const LASTMOD = { aboutconnect: "2026-11-19", aboutrisk: "2026-11-29" };
 const SITEMAPS = [["about", "about.pulsus.tech"], ...APPS.map((a) => [`about${a}`, `about${a}.pulsus.tech`])];
 test("no robots.txt or sitemap.xml at the root, where it would answer for every host", () => {
   assert.ok(!existsSync(new URL("robots.txt", ROOT)) && !existsSync(new URL("sitemap.xml", ROOT)));

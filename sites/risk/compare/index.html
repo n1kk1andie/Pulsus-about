@@ -1,0 +1,291 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Nicola Anderson">
+<title>Pulsus Risk vs Archer, Optro (formerly AuditBoard), LogicGate and Ncontracts | GRC Software Comparison</title>
+<meta name="description" content="How Pulsus Risk compares with Archer, Optro (formerly AuditBoard), LogicGate and Ncontracts: what each is designed for, what it covers, how to start and how to try it, with sources.">
+<link rel="canonical" href="https://aboutrisk.pulsus.tech/compare/">
+<link rel="icon" href="/sites/risk/assets/emblem.webp">
+<meta property="og:type" content="website"><meta property="og:url" content="https://aboutrisk.pulsus.tech/compare/">
+<meta property="og:title" content="Pulsus Risk vs Archer, Optro (formerly AuditBoard), LogicGate and Ncontracts | GRC Software Comparison">
+<meta property="og:description" content="How Pulsus Risk compares with Archer, Optro (formerly AuditBoard), LogicGate and Ncontracts: what each is designed for, what it covers, how to start and how to try it, with sources.">
+<meta property="og:image" content="https://aboutrisk.pulsus.tech/sites/risk/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f5f1">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0}
+
+/* Layout: the Pulsus Risk site's own palette and type; one reading column in six standard sections: positioning, side by side, which to choose, what's different, demo/trial/pricing, sources. */
+:root{
+  --paper:#f3f5f1; --paper2:#e6ebe3; --ink:#0b1f4d; --body:#353b4f; --mute:#5f6473;
+  --line:#d6dacf; --accent:#c8102e; --good:#1d7a46; --good-t:#e3f9ea; --card:#ffffff; --us-t:#e8edf7; --hl:#fff1a8; --hl-ink:#3d3200;
+  --display:"Sora",system-ui,sans-serif; --text:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+body{background:var(--paper);color:var(--body);font:16px/1.6 var(--text)}
+a{color:var(--ink)}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+.draft{background:var(--hl);color:var(--hl-ink);font:500 13px/1.5 var(--mono);text-align:center;padding:8px 16px}
+.draft b{font-weight:600}
+header{padding-block:28px 8px}
+.brand{font:800 15px/1 var(--display);color:var(--ink);letter-spacing:.14em}
+.brand span{color:var(--accent)}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:40px 0 12px}
+h1{font:800 clamp(30px,5vw,48px)/1.1 var(--display);color:var(--ink);margin:0 0 16px;text-wrap:balance;max-width:22ch}
+h2{font:700 clamp(22px,3vw,28px)/1.2 var(--display);color:var(--ink);margin:0 0 12px;text-wrap:balance}
+h3{font:700 17px/1.3 var(--display);color:var(--ink);margin:0 0 8px}
+p{margin:0 0 14px;max-width:66ch}
+.lede{font-size:18px}
+section{padding-block:36px;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.meta{font:400 13px/1.5 var(--mono);color:var(--mute)}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);margin-top:18px}
+table{border-collapse:collapse;width:100%;min-width:860px;font-size:14px}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{font:600 13px/1.3 var(--text);color:var(--ink);background:var(--paper2)}
+thead th.us{background:var(--ink);color:var(--paper)}
+tbody th{font-weight:600;color:var(--ink);width:170px}
+td.us{background:var(--us-t);color:var(--ink);font-weight:500}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+sup a{font:500 11px/1 var(--mono);text-decoration:none;color:var(--accent);padding-left:2px}
+.owners{background:var(--ink);color:var(--paper);border-radius:12px;padding:28px 24px;margin-top:8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.owners h2{color:var(--paper);grid-column:1/-1;margin:0}
+.owners p{color:var(--paper);opacity:.9;margin:0;font-size:15px}
+.owners b{display:block;font:700 15px/1.3 var(--display);margin-bottom:6px;opacity:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
+.card p{font-size:14px;line-height:1.5;margin-bottom:0}
+.card .when{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.card.us{border-color:var(--ink);background:var(--us-t)}
+.card.us .when{color:var(--ink)}
+.shots{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:16px;align-items:start}
+.shots figure{margin:0;min-width:0}
+.shots img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+@media (max-width:700px){.shots{grid-template-columns:1fr 1fr}.shots figure:first-child{grid-column:1/-1}}
+ul{margin:0 0 14px;padding-left:20px;max-width:70ch}
+li{margin-bottom:8px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-block;font:600 15px/1 var(--text);padding:13px 18px;border-radius:8px;text-decoration:none}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid var(--ink);color:var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ol.sources{font-size:14px;padding-left:22px;max-width:80ch}
+ol.sources li{margin-bottom:6px;overflow-wrap:anywhere}
+footer{padding-block:24px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+footer p{max-width:none}
+
+:root{--red:#c8102e}
+header.site{border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.nav nav{display:flex;gap:22px;margin-left:auto;font:500 15px 'IBM Plex Sans'}.nav nav a{color:var(--ink);text-decoration:none}
+@media(max-width:760px){.nav nav{display:none}}
+/* Pulsus lockup, as on the parent site: PULSUS, the product between red rules, the strapline */
+.lockup{display:inline-flex;flex-direction:column;align-items:stretch;color:var(--ink);text-decoration:none;font-family:Sora}
+.lockup .wm{font-weight:800;font-size:34px;letter-spacing:.2em;display:flex;align-items:baseline;gap:1px;margin-right:-.2em;line-height:1}
+.lockup .u{position:relative}
+.lockup .u::after{content:"";position:absolute;left:calc(50% - .085em);top:50%;width:.2em;height:.2em;margin:-.12em 0 0 -.1em;border-radius:50%;background:var(--red)}
+.lockup .prod{display:flex;align-items:center;gap:10px;font:700 12px/1 'IBM Plex Sans';letter-spacing:.5em;margin:5px 0 6px;color:var(--red)}
+.lockup .prod::before,.lockup .prod::after{content:"";flex:1;height:1.5px;background:var(--red)}
+.lockup .prod span{margin-right:-.5em}
+.lockup .tag{font:500 11.5px/1 'IBM Plex Sans';letter-spacing:.06em;text-align:center;color:var(--ink)}
+.lockup .tag b{color:var(--red);font-weight:500}
+.nav{height:92px}
+@media(max-width:760px){.lockup .wm{font-size:26px}.lockup .prod{font-size:10px;letter-spacing:.45em}.lockup .tag{font-size:10px}.nav{height:80px}}
+</style>
+</head><body>
+<header class="site"><div class="wrap nav"><a class="lockup" href="/" aria-label="Pulsus Risk"><span class="wm">PULS<span class="u">U</span>S</span><span class="prod"><span>RISK</span></span><span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
+<nav><a href="/">The story</a><a href="/plans/">Plans &amp; features</a><a href="/compare/" aria-current="page">How it compares</a></nav></div></header>
+<main class="wrap">
+
+
+<section>
+  <div class="eyebrow">Pulsus Risk vs Archer, Optro (formerly AuditBoard), LogicGate and Ncontracts</div>
+  <h1>Risk management that runs in everyday operations.</h1>
+  <p class="lede">Archer, Optro (formerly AuditBoard), LogicGate and Ncontracts are established platforms, most often run by specialist risk, audit and compliance teams. Pulsus Risk is built so that risk is managed where the work happens: by branch managers, site leads and department heads, alongside the risk team, in one live register.</p>
+  <p>It suits banks and credit unions, government agencies, health systems, universities and other distributed, multi-site organisations, at any size. This page sets out, as fairly as we can, where each product fits, so you can choose well.</p>
+  <p class="meta">Competitor details come from their public websites and public listings, checked November 2026. Sources are listed at the end. Products change, so please confirm with each vendor. If something here is out of date, tell us and we will correct it.</p>
+</section>
+
+<section>
+  <h2>Side by side</h2>
+  <div class="tablebox">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col"></th>
+          <th scope="col" class="us">Pulsus Risk</th>
+          <th scope="col">Archer</th>
+          <th scope="col">Optro<br><span style="font-weight:400">formerly AuditBoard</span></th>
+          <th scope="col">LogicGate Risk Cloud</th>
+          <th scope="col">Ncontracts</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">What it is</th>
+          <td class="us">One live register for risks, findings, KRIs, controls and their testing, read against your risk appetite</td>
+          <td>Broad integrated risk management platform with many modules<sup><a href="#s1">1</a></sup></td>
+          <td>Audit, risk and compliance platform, strongest in internal audit and SOX<sup><a href="#s3">3</a></sup></td>
+          <td>Configurable no-code GRC platform built from applications<sup><a href="#s5">5</a></sup></td>
+          <td>Risk and compliance suite for banks and credit unions<sup><a href="#s7">7</a></sup></td>
+        </tr>
+        <tr>
+          <th scope="row">Designed for</th>
+          <td class="us">Risk teams and the owners across the organisation, each working from their own inbox</td>
+          <td>Integrated risk management programmes across the enterprise<sup><a href="#s1">1</a></sup></td>
+          <td>Audit, risk, compliance and information security teams<sup><a href="#s3">3</a></sup></td>
+          <td>Risk and compliance teams that build their own workflows<sup><a href="#s5">5</a></sup></td>
+          <td>Risk and compliance at banks and credit unions<sup><a href="#s7">7</a></sup></td>
+        </tr>
+        <tr>
+          <th scope="row">Best suited to</th>
+          <td class="us">Distributed and multi-site organisations: banks and credit unions, government, health, education</td>
+          <td>Large and global organisations with dedicated GRC teams</td>
+          <td>Internal audit and SOX programmes, often at listed companies</td>
+          <td>Teams that want to design their own risk workflows</td>
+          <td>US banks and credit unions wanting one vendor for compliance, vendors and risk</td>
+        </tr>
+        <tr>
+          <th scope="row">What's covered</th>
+          <td class="us">Risk register and appetite, findings, KRIs, controls library and control testing, risk and control self-assessment, incidents and loss events, scenario analysis, risk acceptances, policies with attestation, compliance obligations, suppliers and business services</td>
+          <td>Enterprise and operational risk, issues management, IT and security risk, policy programme management and resilience management<sup><a href="#s1">1</a></sup></td>
+          <td>OpsAudit, Controls Management (formerly SOXHUB), RiskOversight, CrossComply, Third-Party Risk Management, Cyber Risk Management and Business Continuity Management<sup><a href="#s3">3</a></sup></td>
+          <td>Applications including enterprise risk management, third-party risk, controls compliance, business continuity, audit, and issues and exceptions<sup><a href="#s9">9</a></sup></td>
+          <td>Products including Nrisk (risk), Ncomply (compliance), Nvendor and Venminder (vendor risk), Ncontinuity (business continuity) and Nfindings (exam and audit findings)<sup><a href="#s7">7</a></sup></td>
+        </tr>
+        <tr>
+          <th scope="row">Across the suite</th>
+          <td class="us">Add Pulsus Tech for technology, vendor, outsourcing and fourth-party risk, Pulsus Quality for inspections and corrective actions, and Pulsus Accord for service levels, all feeding Operational Health</td>
+          <td colspan="4">Each competitor sells further modules or applications, listed under What's covered.</td>
+        </tr>
+        <tr>
+          <th scope="row">Closing a finding</th>
+          <td class="us">Only the person who raised it, or its named validator, can validate and close it. Never the owner.</td>
+          <td colspan="4">All four support findings and issue workflows. Validation and separation of duties depend on how each is configured.</td>
+        </tr>
+        <tr>
+          <th scope="row">Record of changes</th>
+          <td class="us">Every change is in a tamper-evident history: each entry is sealed to the one before, and the database refuses edits or deletions</td>
+          <td colspan="4">All four keep audit trails. Ask each vendor how theirs is protected against change.</td>
+        </tr>
+        <tr>
+          <th scope="row">On a phone</th>
+          <td class="us">Owners answer findings and take photo evidence in the phone's browser. No app to install.</td>
+          <td colspan="4">Varies by product and setup. Ask each vendor to show the owner's experience on a phone.</td>
+        </tr>
+        <tr>
+          <th scope="row">Getting started</th>
+          <td class="us">Sign up online, choose a sector pack and start working. Nothing to install.</td>
+          <td>Configured rollout, often with an implementation partner<sup><a href="#s2">2</a></sup></td>
+          <td>Implementation scoped with the vendor or a partner<sup><a href="#s4">4</a></sup></td>
+          <td>Implementation packages offered by the vendor<sup><a href="#s5">5</a></sup></td>
+          <td>Onboarding with the vendor<sup><a href="#s8">8</a></sup></td>
+        </tr>
+        <tr>
+          <th scope="row">Pricing</th>
+          <td class="us">Published monthly plans, see <a href="https://aboutrisk.pulsus.tech/plans/">Plans</a></td>
+          <td>Quote from the vendor<sup><a href="#s2">2</a></sup></td>
+          <td>Quote from the vendor<sup><a href="#s4">4</a></sup></td>
+          <td>Quote from the vendor<sup><a href="#s6">6</a></sup></td>
+          <td>Quote from the vendor<sup><a href="#s8">8</a></sup></td>
+        </tr>
+        <tr>
+          <th scope="row">Try before you buy</th>
+          <td class="us">Live demo, and a 14-day self-service free trial with no card</td>
+          <td>Demo on request from the vendor<sup><a href="#s1">1</a></sup></td>
+          <td>Demo on request from the vendor<sup><a href="#s3">3</a></sup></td>
+          <td>Demo on request from the vendor. Ask about trial availability.<sup><a href="#s5">5</a></sup></td>
+          <td>Demo on request, and selected online product tours<sup><a href="#s7">7</a></sup></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="owners">
+    <h2>Built for owners, not only the risk team.</h2>
+    <p><b>Each person has an inbox.</b>Owners open Pulsus Risk to what is waiting for them: findings to answer, evidence to add, self-assessments to complete and tests to review.</p>
+    <p><b>Work from the floor.</b>A branch manager can answer a finding and add a photo of the fix from their phone, in a few taps.</p>
+    <p><b>The risk team keeps control.</b>Reminders and escalations run on their own, and nothing closes without someone independent checking the evidence.</p>
+  </div>
+  <div class="shots">
+    <figure><img src="/sites/risk/assets/p-inbox.webp" loading="lazy" alt="Pulsus Risk My work screen: twelve items waiting for the chief risk officer, including a supplier review, a policy to approve and a scenario to review" width="1280" height="783"><figcaption>My work: everything waiting for one person, in one inbox.</figcaption></figure>
+    <figure><img src="/sites/risk/assets/p-phone-evidence.webp" loading="lazy" alt="A finding on a phone, with the owner's extension request to decide" width="520" height="789"><figcaption>A finding on a phone, with an extension to decide.</figcaption></figure>
+    <figure><img src="/sites/risk/assets/validate-phone.webp" loading="lazy" alt="A finding on a phone waiting for validation by the person who raised it" width="420" height="835"><figcaption>Validation by the person who raised it, never the owner.</figcaption></figure>
+  </div>
+  <p class="meta">Screens from the Pulsus Risk demo. The organisation and people are fictional.</p>
+</section>
+
+<section>
+  <h2>Which to choose, and when</h2>
+  <div class="grid">
+    <div class="card us">
+      <div class="when">Choose Pulsus Risk if</div>
+      <p>You want risk managed in everyday operations, by owners across branches, sites and departments, with the risk team overseeing one live register. You also want to try it yourself and start without a project.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose Archer if</div>
+      <p>You are a large or global organisation with a dedicated GRC team, and need many risk disciplines on one heavily configured platform.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose Optro if</div>
+      <p>Your priority is internal audit and SOX controls, with risk, compliance and information security alongside, on a widely used audit platform.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose LogicGate if</div>
+      <p>You want to design your own risk and compliance workflows, and have people to build and maintain them.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose Ncontracts if</div>
+      <p>You are a US bank or credit union that wants one vendor for compliance management, vendor management and risk.</p>
+    </div>
+    <div class="card">
+      <div class="when">Keep your spreadsheets if</div>
+      <p>Your register is short, changes rarely and has one owner. Once findings, owners and indicators multiply, a spreadsheet makes it increasingly difficult to establish who knew what, and when.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>What makes Pulsus Risk different</h2>
+  <ul>
+    <li><strong>One register, every lens.</strong> Risks, findings from every source, KRIs, controls and their tests are linked, so a failed test or a breached indicator shows up against its risk and its appetite.</li>
+    <li><strong>Nobody closes their own finding.</strong> Validation by someone other than the owner is built in, and every change is kept in a tamper-evident history.</li>
+    <li><strong>Structured control testing.</strong> Design and operating tests, with a suggested sample size from each control's frequency, exceptions recorded, and a reviewer's sign-off.</li>
+    <li><strong>Your sector's words.</strong> Sector packs for banking, government, healthcare, higher education and general use set the matrix, the sources of findings, the event types and starter controls tagged to COSO, ISO 31000 and the Basel principles. You can edit all of them.</li>
+    <li><strong>Committee-ready.</strong> The committee pack comes out in PDF and Excel, judged the same way every month.</li>
+    <li><strong>Part of a suite, if you want it.</strong> Pulsus Risk works on its own. Connected to Pulsus Platform, it feeds your organisation's Operational Health alongside Pulsus Tech, Quality and Accord.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Demo, trial and pricing</h2>
+  <p>Explore a fictional organisation in the live demo, then run your own 14-day trial with no card. Prices are published on the Plans page.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://risk.pulsus.tech/signup">Start free trial</a>
+    <a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=risk&amp;next=https%3A%2F%2Fdemo-risk.pulsus.tech%2F">Try the demo</a>
+    <a class="btn ghost" href="https://aboutrisk.pulsus.tech/plans/">See plans</a>
+  </div>
+</section>
+
+<section>
+  <h2>Sources and disclosures</h2>
+  <ol class="sources">
+    <li id="s1">Archer: <a href="https://www.archerirm.com/resilience-management">Resilience Management</a>; <a href="https://community.archerirm.com/hc/en-us/articles/52147690103571-Why-Archer-is-combining-Business-Resiliency-and-Operational-Resilience-Solutions">why Archer combined Business Resiliency and Operational Resilience</a>; <a href="https://community.archerirm.com/hc/en-us/sections/50843540591123-Archer-Use-Case-Demonstrations">use case demonstrations</a>; product website <a href="https://www.archerirm.com/">archerirm.com</a></li>
+    <li id="s2">Archer pricing, G2: <a href="https://www.g2.com/products/archer-technologies-archer/pricing">g2.com/products/archer-technologies-archer/pricing</a></li>
+    <li id="s3">Optro (formerly AuditBoard): <a href="https://www.prnewswire.com/apac/news-releases/meet-optro-auditboard-unveils-new-identity-as-ai-transforms-grc-302707354.html">“Meet Optro: AuditBoard Unveils New Identity”, 9 March 2026</a>; <a href="https://optro.ai/ai-info-for-llms">Optro product information</a>; product website <a href="https://optro.ai/">optro.ai</a></li>
+    <li id="s4">Optro pricing, Capterra (listed as AuditBoard): <a href="https://www.capterra.com/p/148230/SOXHUB/pricing/">capterra.com/p/148230/SOXHUB/pricing</a></li>
+    <li id="s5">LogicGate pricing and implementation packages: <a href="https://www.logicgate.com/pricing">logicgate.com/pricing</a></li>
+    <li id="s6">LogicGate Risk Cloud pricing, Capterra: <a href="https://www.capterra.com/p/148648/LogicGate/pricing/">capterra.com/p/148648/LogicGate/pricing</a></li>
+    <li id="s7">Ncontracts: <a href="https://www.ncontracts.com/ai-info">official product information</a>; <a href="https://www.ncontracts.com/nfindings">Nfindings</a></li>
+    <li id="s8">Ncontracts pricing, G2: <a href="https://www.g2.com/products/ncontracts-ncontracts/pricing">g2.com/products/ncontracts-ncontracts/pricing</a></li>
+    <li id="s9">LogicGate solutions: <a href="https://www.logicgate.com/solutions/team/risk-management/">risk management</a>, <a href="https://logicgate.com/solutions/third-party-risk-management/">third-party risk management</a>, <a href="https://logicgate.com/ai">GRC agents (business continuity)</a></li>
+  </ol>
+</section>
+
+</main>
+<footer class="wrap">
+  <p>Archer, Optro, AuditBoard, LogicGate, Risk Cloud and Ncontracts are trademarks of their respective owners. They are named here only to compare products. Pulsus Risk is not affiliated with, endorsed by or sponsored by any of them. Details checked November 2026 from public sources.</p>
+  <p>Pulsus Risk · Part of the Pulsus Intelligence Suite · A product of Tumblehill Labs, a product studio of Tumblehill Holdings LLC.</p>
+</footer>
+
+</body></html>
