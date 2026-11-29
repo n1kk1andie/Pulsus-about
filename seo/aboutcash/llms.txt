@@ -32,7 +32,7 @@ Branch cash control, from the till count to Treasury. The comparison with its co
 
 - [Pulsus Cash overview](https://aboutcash.pulsus.tech/)
 - [Plans, pricing and features](https://aboutcash.pulsus.tech/plans/)
-- [Pulsus Cash vs Diebold Nixdorf Vynamic, NCR Atleos, Fiserv and Glory: how it compares](https://aboutcash.pulsus.tech/compare/)
+- [Pulsus Cash vs Diebold Nixdorf Vynamic, Fiserv, Logicpath and NamSys: how it compares](https://aboutcash.pulsus.tech/compare/)
 - [Try the demo](https://executive.pulsus.tech/demo/register?app=cash&next=https%3A%2F%2Fdemo-cash.pulsus.tech%2F)
 - [Start a free trial](https://cash.pulsus.tech/signup)
 - [Sign in to Pulsus Cash](https://cash.pulsus.tech/login) (the app, for customers)
