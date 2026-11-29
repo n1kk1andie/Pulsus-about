@@ -20,7 +20,7 @@ Pulsus CX is customer experience and NPS survey software. It measures what your 
 
 ## Price
 
-- US$149 a month includes your first survey point and 5 users; each extra point, whether a branch or a channel such as the mobile app or contact centre, is US$49 a month, and each extra user US$15. View-only users are free. With more than 25 survey points or 50 users, talk to us for an Enterprise quotation.
+- US$249 a month includes your first survey point and 5 users; each extra point, whether a branch or a channel such as the mobile app or contact centre, is US$49 a month, and each extra user US$15. View-only users are free. With more than 25 survey points or 50 users, talk to us for an Enterprise quotation.
 - Prices in US dollars, as shown on the plans page: https://aboutcx.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 
