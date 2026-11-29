@@ -17,7 +17,7 @@ Pulsus Connect is enterprise payment orchestration software: it handles payment 
 - Imports and exports: bring payments and bank status files in, take payment files and reports out; no integration needed
 - Customer tracking: your customers follow their payment with one reference, at no charge and without an account
 - Audit trail: every step recorded: who, what and when
-- Optional integrations: payment (RTGS, ACH, SWIFT or an international wire gateway), core banking, and tracking (SWIFT gpi or a bank acknowledgement feed)
+- Custom integrations, with Professional and Enterprise (none on Essential): payment (RTGS, ACH, SWIFT or an international wire gateway), core banking, or your bank's acknowledgement feed. SWIFT gpi tracking is included in every edition
 - Professional and Enterprise: advanced controls, reporting and routing; Enterprise adds custom workflows and a dedicated deployment if you need one
 
 ## Price
@@ -26,7 +26,7 @@ Pulsus Connect is enterprise payment orchestration software: it handles payment 
   - Essential: US$33,000 a year (US$2,750 a month). 5 users included, then US$50 per extra user a month. 500 payments a month included as a minimum volume (US$500 a month), then US$1 per payment.
   - Professional: US$50,000 a year (US$4,166.67 a month). 10 users included, then US$40 per extra user a month. 1,000 payments a month included as a minimum volume (US$1,000 a month), then US$0.90 per payment.
   - Enterprise: custom quote, for 25 or more users.
-- Optional integrations: US$12,000 one-time setup for the first 3, then US$5,000 each for the 4th to 6th and US$4,500 each from the 7th.
+- Custom integrations on Professional: US$12,000 one-time setup for the first 3, then US$5,000 each for the 4th to 6th and US$4,500 each from the 7th.
 - No per-branch charges. Customers never pay to track their payments.
 - Pulsus Connect has no free trial. Open the live demo instead: the real product with example data.
 - Prices in US dollars, as shown on the plans page: https://aboutconnect.pulsus.tech/plans/
