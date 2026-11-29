@@ -29,3 +29,31 @@ for (const key of ["risk", "tech", "quality", "accord", "communique", "cx", "tal
     for (const [, p] of html.matchAll(/src="(\/[^"]+)"/g)) assert.ok(existsSync(new URL(`..${p}`, import.meta.url)), p);
   });
 }
+
+// Spanish comparison pages for Latin America (CX, Talent, Panorama).
+for (const key of ["cx", "talent", "panorama"]) {
+  const host = `about${key}.pulsus.tech`;
+  const html = read(`sites/${key}/es/compare/index.html`);
+  const en = read(`sites/${key}/compare/index.html`);
+  test(`${key}/es/compare: routed, canonical, paired with English, in sitemap and llms.txt`, () => {
+    for (const src of ["/es/compare", "/es/compare/"]) {
+      const r = vercel.rewrites.find((x) => x.source === src && x.has?.[0]?.value === host);
+      assert.equal(r?.destination, `/sites/${key}/es/compare/index.html`);
+    }
+    assert.ok(html.includes('<html lang="es"'));
+    assert.ok(html.includes(`<link rel="canonical" href="https://${host}/es/compare/">`));
+    for (const page of [html, en]) {
+      assert.ok(page.includes(`hreflang="es" href="https://${host}/es/compare/"`));
+      assert.ok(page.includes(`hreflang="en" href="https://${host}/compare/"`));
+    }
+    assert.ok(read(`seo/about${key}/sitemap.xml`).includes(`https://${host}/es/compare/`));
+    assert.ok(read(`seo/about${key}/llms.txt`).includes(`https://${host}/es/compare/`));
+  });
+  test(`${key}/es/compare: no prices, one h1, sources and trademark notice`, () => {
+    assert.ok(!/\$\s?\d|US\$/.test(html), "no prices on a comparison page");
+    assert.equal(html.match(/<h1\b/g).length, 1);
+    assert.ok(/Fuentes y avisos/.test(html));
+    assert.ok(/afiliad/.test(html));
+    for (const [, p] of html.matchAll(/src="(\/[^"]+)"/g)) assert.ok(existsSync(new URL(`..${p}`, import.meta.url)), p);
+  });
+}

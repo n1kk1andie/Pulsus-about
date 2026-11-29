@@ -35,6 +35,7 @@ Performance appraisal for the whole organisation. The comparison with its compet
 - [Pulsus Talent overview](https://abouttalent.pulsus.tech/)
 - [Plans, pricing and features](https://abouttalent.pulsus.tech/plans/)
 - [Pulsus Talent vs Workday, SAP SuccessFactors, Lattice and Culture Amp: how it compares](https://abouttalent.pulsus.tech/compare/)
+- [Comparación en español, para América Latina](https://abouttalent.pulsus.tech/es/compare/)
 - [Pulsus Talent en español](https://abouttalent.pulsus.tech/es/)
 - [Precios y planes](https://abouttalent.pulsus.tech/es/plans/)
 - [Try the demo](https://executive.pulsus.tech/demo/register?app=talent&next=https%3A%2F%2Fdemo-talent.pulsus.tech%2F)

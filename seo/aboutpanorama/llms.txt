@@ -34,6 +34,7 @@ One scorecard, from the board to every branch. The comparison with its competito
 - [Pulsus Panorama overview](https://aboutpanorama.pulsus.tech/)
 - [Plans, pricing and features](https://aboutpanorama.pulsus.tech/plans/)
 - [Pulsus Panorama vs ClearPoint Strategy, Spider Impact (formerly QuickScore), Envisio and Cascade: how it compares](https://aboutpanorama.pulsus.tech/compare/)
+- [Comparación en español, para América Latina](https://aboutpanorama.pulsus.tech/es/compare/)
 - [Pulsus Panorama en español](https://aboutpanorama.pulsus.tech/es/)
 - [Precios y planes](https://aboutpanorama.pulsus.tech/es/plans/)
 - [Try the demo](https://executive.pulsus.tech/demo/register?app=panorama&next=https%3A%2F%2Fdemo-panorama.pulsus.tech%2F)
