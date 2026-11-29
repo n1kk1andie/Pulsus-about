@@ -179,6 +179,14 @@ main.wrap{padding-top:0}
 .nav nav a{white-space:nowrap}
 header .wrap.nav{max-width:1180px}@media(max-width:981px){header .nav>nav{display:none}header .nav .btn.line{display:none}}.nav nav{gap:18px}.nav .btn{white-space:nowrap;flex:none}
 @media(min-width:1100px){.tablebox table:not(.cap){min-width:0;table-layout:fixed;font-size:13px}.tablebox table:not(.cap) th,.tablebox table:not(.cap) td{padding:10px 9px}.tablebox table:not(.cap) tbody th{width:112px;min-width:0}.tablebox table:not(.cap) .chip{white-space:normal;font-size:11.5px;padding:4px 8px}}
+.life{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;max-width:none}
+.life li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:4px;margin:0;position:relative}
+.life li:last-child{background:var(--us-t);border-color:var(--ink)}
+.life .n{font:500 12px/1 var(--mono);color:var(--accent)}
+.life b{font:700 16px/1.25 var(--display);color:var(--ink)}
+.life li span:last-child{font-size:14px;line-height:1.45}
+@media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -192,8 +200,8 @@ header .wrap.nav{max-width:1180px}@media(max-width:981px){header .nav>nav{displa
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Recon vs Frontier, BlackLine, SmartStream and Duco</div>
-    <h1>Reconciliation that proves every file before it matches a line.</h1>
-    <p class="lede">The established platforms are mostly long implementations for large teams. Pulsus Recon reads the statements you already get, refuses a file that doesn't add up, and gives every break an owner, a reason and a second person's sign-off.</p>
+    <h1>Every file proved. Every break owned. Every close signed off.</h1>
+    <p class="lede">Prove each statement before it is matched, give every break an owner and a due date, and sign off the day only when a second person has approved every reconciliation due. Pulsus Recon reads the statement files and ledger exports you already receive, alongside the systems that produce them.</p>
     <div class="cta"><a class="btn primary" href="https://recon.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=recon&amp;next=https%3A%2F%2Fdemo-recon.pulsus.tech%2F">Try the demo</a></div>
   </div>
   <figure class="heroshot"><img src="/sites/recon/assets/pulse-desk.webp" fetchpriority="high" alt="Pulsus Recon Pulse screen: money at risk, unresolved breaks, the oldest unexplained break and what needs attention today" width="960" height="500"><figcaption>Pulse in the Pulsus Recon demo. Fictional organisation.</figcaption></figure>
@@ -201,9 +209,19 @@ header .wrap.nav{max-width:1180px}@media(max-width:981px){header .nav>nav{displa
 
 <div class="tiles">
   <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h6"/></svg><b>Proved before it's used</b><span>Every file is checked against its own totals. One that doesn't add up is refused, with the reason.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><path d="M15 11.5l2 2 4-4.5"/></svg><b>Every break has an owner</b><span>A treatment, an owner and a due date, and a second person approves. Never the preparer.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg><b>Start without a project</b><span>Self-service set-up, a live demo and a 14-day free trial with no card.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><path d="M15 11.5l2 2 4-4.5"/></svg><b>Every break has an owner</b><span>A treatment, an owner and a due date for what's left, carried into the next period until it is cleared.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><b>A second person signs off</b><span>The preparer can't approve their own reconciliation, and the day closes only when every one due is approved.</span></div>
 </div>
+
+<section>
+  <h2>From statement file to signed-off close</h2>
+  <ol class="life"><li><span class="n">01</span><b>Import</b><span>Bank statements, processor files and ledger exports, in standard or your own layouts</span></li><li><span class="n">02</span><b>Prove</b><span>Each file added up against its own totals; one that doesn't prove is refused</span></li><li><span class="n">03</span><b>Match</b><span>On the key columns you choose, within your tolerance, two-way or three-way</span></li><li><span class="n">04</span><b>Treat</b><span>Every break gets a treatment, an owner and a due date</span></li><li><span class="n">05</span><b>Approve</b><span>A second person approves each reconciliation, never the preparer</span></li><li><span class="n">06</span><b>Sign off</b><span>The day signs off, with every decision in a tamper-evident audit pack</span></li></ol>
+</section>
+
+<section>
+  <h2>Different platforms, different approaches</h2>
+  <div class="grid"><div class="card us"><div class="when">Pulsus Recon</div><p>Daily reconciliation control: proved files, owned breaks, maker–checker approval and a signed-off close, with the audit evidence to show for it.</p></div><div class="card"><div class="when">Frontier, by Trintech</div><p>Reconciliation and account certification at financial institutions, implemented with the vendor.</p></div><div class="card"><div class="when">BlackLine</div><p>The financial close, with account reconciliations and transaction matching beside other close and accounting modules.</p></div><div class="card"><div class="when">SmartStream</div><p>High-volume reconciliation in bank operations, across cash, securities, treasury and derivatives.</p></div><div class="card"><div class="when">Duco</div><p>Reconciliation and data control in financial markets, including trade, position and regulatory data.</p></div></div>
+</section>
 
 <section>
   <h2>Side by side</h2>
@@ -281,6 +299,12 @@ header .wrap.nav{max-width:1180px}@media(max-width:981px){header .nav>nav{displa
     </table>
   </div>
   <p class="meta scrollhint">Swipe the table sideways to see every product.</p>
+</section>
+
+<section>
+  <h2>Reconciliation, governed</h2>
+  <p>Pulsus Recon is built to account for every reconciliation, not only to match lines.</p>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Recon approach</th></tr></thead><tbody><tr><th scope="row">Statement formats</th><td>MT940, MT942, MT950, camt.052, camt.053, camt.054 and BAI2, recognised from the file itself</td></tr><tr><th scope="row">Your own layouts</th><td>Excel and CSV files from processors, custodians and your ledger, taught once</td></tr><tr><th scope="row">File integrity</th><td>A file that doesn't prove is refused with the reason; an amount that can't be read is flagged, never taken as zero</td></tr><tr><th scope="row">Matching</th><td>Key columns you choose, within the tolerance you allow, two-way or three-way</td></tr><tr><th scope="row">Break management</th><td>A treatment, an owner and a due date; open items carry into the next period</td></tr><tr><th scope="row">Separation of duties</th><td>The preparer can't approve their own reconciliation</td></tr><tr><th scope="row">Close control</th><td>Each reconciliation names the sources it is waiting for; the day signs off only when every reconciliation due is approved</td></tr><tr><th scope="row">Money still owed</th><td>Obligations link bank payments to the card settlements, remittances and invoices they pay</td></tr><tr><th scope="row">Audit evidence</th><td>A tamper-evident trail, each entry sealed to the one before, and an audit pack in one ZIP</td></tr><tr><th scope="row">Coverage</th><td>Bank accounts, ATM cash, securities positions, card and processor files, watched in the Recon Monitor</td></tr></tbody></table></div>
 </section>
 
 <section>

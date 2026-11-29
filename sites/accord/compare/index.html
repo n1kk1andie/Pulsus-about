@@ -175,6 +175,17 @@ main.wrap{padding-top:0}
 .nav nav a{white-space:nowrap}
 header .wrap.nav{max-width:1180px}@media(max-width:1125px){header .nav>nav{display:none}header .nav .btn.line{display:none}}.nav nav{gap:18px}.nav .btn{white-space:nowrap;flex:none}
 @media(min-width:1100px){.tablebox table:not(.cap){min-width:0;table-layout:fixed;font-size:13px}.tablebox table:not(.cap) th,.tablebox table:not(.cap) td{padding:10px 9px}.tablebox table:not(.cap) tbody th{width:112px;min-width:0}.tablebox table:not(.cap) .chip{white-space:normal;font-size:11.5px;padding:4px 8px}}
+.tilehead{margin:8px 0 10px}
+.grid.three{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+(min-width:900px){.grid.three{grid-template-columns:repeat(3,1fr)}}
+.life{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;max-width:none}
+.life li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:4px;margin:0;position:relative}
+.life li:last-child{background:var(--us-t);border-color:var(--ink)}
+.life .n{font:500 12px/1 var(--mono);color:var(--accent)}
+.life b{font:700 16px/1.25 var(--display);color:var(--ink)}
+.life li span:last-child{font-size:14px;line-height:1.45}
+(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -188,8 +199,8 @@ header .wrap.nav{max-width:1180px}@media(max-width:1125px){header .nav>nav{displ
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Accord vs ServiceNow, Freshservice, Sirion (formerly SirionLabs) and Gatekeeper</div>
-    <h1>Service levels kept month by month, with a name on every result.</h1>
-    <p class="lede">Service-desk tools time the tickets that run through them, and contract platforms track what suppliers owe. Pulsus Accord keeps every promise your departments make, to each other, to customers and from suppliers, with one approved result a month.</p>
+    <h1>Service levels. Approved results. One monthly reading.</h1>
+    <p class="lede">See, month by month, which promises your departments kept, to each other, to customers and from suppliers, and which keep breaking. Each result has an owner and someone else approves it, and Pulsus Accord starts from the spreadsheet you keep today.</p>
     <div class="cta"><a class="btn primary" href="https://stats.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=accord&amp;next=https%3A%2F%2Fdemo-stats.pulsus.tech%2F">Try the demo</a></div>
   </div>
   <figure class="heroshot"><img src="/sites/accord/assets/pulse-jul-desk.webp" fetchpriority="high" alt="Pulsus Accord Pulse for July 2026: 11 of 19 standards met, attainment 57.9%, department scores and the needs-attention list" width="1100" height="774"><figcaption>Pulse in the Pulsus Accord demo. Fictional organisation.</figcaption></figure>
@@ -198,9 +209,22 @@ header .wrap.nav{max-width:1180px}@media(max-width:1125px){header .nav>nav{displ
 <div class="tiles">
   <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M8.5 15l2.5 2 4.5-4"/></svg><b>One result a month</b><span>Met or not met, "X of Y on time", or a single figure. No ticket timers needed.</span></div>
   <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 19c0-3 2.2-5 5-5s5 2 5 5M13.5 17.5l2 2 4-4"/></svg><b>Someone else approves it</b><span>Nobody approves a result they entered or submitted, and every change is kept.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg><b>Start without a project</b><span>Self-service set-up, a live demo and a 14-day free trial with no card.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/><path d="M12 8v4l2.5 2"/></svg><b>What keeps breaking</b><span>Standards below target several months running, found for you and reported.</span></div>
 </div>
-
+<section>
+  <h2>From promise to Operational Health</h2>
+  <ol class="life"><li><span class="n">01</span><b>Promise</b><span>A standard in your own words, with an owner, a provider and a recipient</span></li><li><span class="n">02</span><b>Target</b><span>Dated, so each month keeps the target it had</span></li><li><span class="n">03</span><b>Enter</b><span>The owner enters the month's result, on a desk or a phone</span></li><li><span class="n">04</span><b>Approve</b><span>Someone else approves it, or returns it with a note</span></li><li><span class="n">05</span><b>Judge</b><span>Attainment from approved results only</span></li><li><span class="n">06</span><b>Report</b><span>Recurring shortfalls, three reports, and Operational Health in Pulsus Platform</span></li></ol>
+</section>
+<section>
+  <h2>Different platforms, different approaches</h2>
+  <div class="grid three">
+    <div class="card us"><div class="when">Pulsus Accord</div><p>Service-level governance: every promise between departments, to customers and from suppliers, with one approved result a month.</p></div>
+    <div class="card"><div class="when">ServiceNow</div><p>Service level management within IT service management, with timers on tasks and warnings before a breach.</p></div>
+    <div class="card"><div class="when">Freshservice</div><p>A service desk with SLA and OLA policies on tickets and tasks, and escalations.</p></div>
+    <div class="card"><div class="when">Sirion</div><p>Contract lifecycle management for large contract portfolios, with service levels and credits tracked against the contract.</p></div>
+    <div class="card"><div class="when">Gatekeeper</div><p>Vendor and contract lifecycle management, with supplier scorecards and performance reviews.</p></div>
+  </div>
+</section>
 <section>
   <h2>Side by side</h2>
   <p class="meta">For government bodies, hospitals, banks, universities and any organisation that runs on promises between teams. Competitor details checked November 2026; the sources for each competitor are numbered under its name and listed at the end.</p>
@@ -252,10 +276,18 @@ header .wrap.nav{max-width:1180px}@media(max-width:1125px){header .nav>nav{displ
         <tr>
           <th scope="row">Try before you buy</th>
           <td class="us"><span class="chip">Live demo</span><span class="chip">14-day free trial</span><span class="chip">No card</span></td>
-          <td><span class="chip">Product demo</span><span class="note">Ask about trial availability</span></td>
+          <td><span class="chip">Product demo</span></td>
           <td><span class="chip">Free trial</span></td>
           <td><span class="chip">Demo on request</span></td>
-          <td><span class="chip">Demo on request</span><span class="note">Trials arranged with the vendor</span></td>
+          <td><span class="chip">Demo on request</span><span class="chip">Free trial</span><span class="note">Set up on a call, for your use case</span></td>
+        </tr>
+        <tr>
+          <th scope="row">How it's delivered</th>
+          <td class="us"><span class="chip">Cloud</span><span class="chip">In the browser</span><span class="chip">Desk or phone</span></td>
+          <td><span class="chip">Cloud</span><span class="chip">Self-hosted option</span></td>
+          <td><span class="chip">Public cloud</span></td>
+          <td><span class="chip">Multi-tenant SaaS</span></td>
+          <td><span class="chip">Cloud-based</span></td>
         </tr>
       </tbody>
     </table>
@@ -278,6 +310,11 @@ header .wrap.nav{max-width:1180px}@media(max-width:1125px){header .nav>nav{displ
   <p class="meta">Screens from the Pulsus Accord demo. The organisation and people are fictional.</p>
 </section>
 
+<section>
+  <h2>Service-level governance, month by month</h2>
+  <p>Other platforms also track service levels, on tickets or in contracts. What sets Pulsus Accord apart is that it holds every kind of promise an organisation makes, with a named owner and an approved result each month.</p>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Accord approach</th></tr></thead><tbody><tr><th scope="row">Kinds of promise</th><td>Internal standards, agreements between departments, customer commitments and supplier commitments</td></tr><tr><th scope="row">Monthly result</th><td>Met or not met, "X of Y on time", or a single figure</td></tr><tr><th scope="row">Dated targets</th><td>Each month judged against the target in force that month</td></tr><tr><th scope="row">Approval</th><td>Draft, submitted, then approved or returned with a note. Nobody approves a result they entered or submitted.</td></tr><tr><th scope="row">Results not entered</th><td>Shown as Missing, then Submission overdue. Never counted as a miss.</td></tr><tr><th scope="row">Attainment</th><td>Standards met ÷ standards with an approved result, with coverage beside it</td></tr><tr><th scope="row">Recurring shortfalls</th><td>Standards below target several months running, found for you</td></tr><tr><th scope="row">Record of changes</th><td>Tamper-evident: each entry sealed to the one before</td></tr><tr><th scope="row">Reports</th><td>The monthly service-level report, the standards register and the recurring-shortfall report, in PDF and Excel</td></tr><tr><th scope="row">Executive oversight</th><td>Feeds Operational Health in Pulsus Platform; also available in a bundle with Pulsus Panorama</td></tr></tbody></table></div>
+</section>
 <section>
   <h2>Which to choose, and when</h2>
   <div class="grid">
@@ -334,13 +371,13 @@ header .wrap.nav{max-width:1180px}@media(max-width:1125px){header .nav>nav{displ
 <section>
   <h2>Sources and disclosures</h2>
   <ol class="sources">
-    <li id="s1">ServiceNow Service Level Management: <a href="https://www.servicenow.com/products/it-service-level-management.html">IT Service Level Management</a>; <a href="https://www.servicenow.com/products/service-level-management.html">Service Level Management</a>; <a href="https://www.servicenow.com/docs/bundle/zurich-it-service-management/page/product/service-level-management/concept/service-level-management-concepts.html">Service Level Management concepts (product documentation)</a></li>
+    <li id="s1">ServiceNow Service Level Management: <a href="https://www.servicenow.com/products/it-service-level-management.html">IT Service Level Management</a>; <a href="https://www.servicenow.com/products/service-level-management.html">Service Level Management</a>; <a href="https://www.servicenow.com/docs/bundle/zurich-it-service-management/page/product/service-level-management/concept/service-level-management-concepts.html">Service Level Management concepts (product documentation)</a>; <a href="https://www.servicenow.com/community/product-launch-blogs/self-hosted-offering-deploy-the-full-servicenow-ai-platform-on/ba-p/3524144">self-hosted offering (ServiceNow Community)</a></li>
     <li id="s2">ServiceNow ITSM plans and custom quote: <a href="https://www.servicenow.com/products/itsm/pricing.html">servicenow.com/products/itsm/pricing</a></li>
     <li id="s3">Freshservice: <a href="https://www.freshworks.com/freshservice/service-level-management/">service level management</a>; <a href="https://support.freshservice.com/support/solutions/articles/50000004246-creating-a-task-ola-policy-in-your-service-desk">creating a task OLA policy</a>; <a href="https://support.freshservice.com/support/solutions/articles/156464-manage-ticket-escalations-in-freshservice">managing ticket escalations</a></li>
-    <li id="s4">Freshservice plans: <a href="https://www.freshworks.com/freshservice/pricing/">freshworks.com/freshservice/pricing</a></li>
+    <li id="s4">Freshservice plans: <a href="https://www.freshworks.com/freshservice/pricing/">freshworks.com/freshservice/pricing</a>; deployment: <a href="https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/495914020380839">Freshservice on the UK Digital Marketplace (G-Cloud)</a></li>
     <li id="s5">Sirion (formerly SirionLabs): <a href="https://www.sirion.ai/platform/manage/contract-performance-management">Contract Performance Management</a>; <a href="https://www.businesswire.com/news/home/20240409880408/en/Sirion-Celebrates-a-Year-of-Significant-Growth-With-a-New-Brand-Identity-Reinforcing-Its-Commitment-to-Revolutionizing-Contract-Management-with-AI">“Sirion Celebrates a Year of Significant Growth With a New Brand Identity”, 9 April 2024</a></li>
-    <li id="s6">Sirion pricing and demo, G2: <a href="https://www.g2.com/products/sirion-clm/pricing">g2.com/products/sirion-clm/pricing</a></li>
-    <li id="s7">Gatekeeper: <a href="https://www.gatekeeperhq.com/vendor-performance-management-software">vendor performance management</a>; <a href="https://www.gatekeeperhq.com/glossary/vendor-performance-scorecard">vendor performance scorecard</a>; <a href="https://www.gatekeeperhq.com/gatekeeper-contractnow">ContractNow (plans, demo and trial)</a></li>
+    <li id="s6">Sirion pricing and demo, G2: <a href="https://www.g2.com/products/sirion-clm/pricing">g2.com/products/sirion-clm/pricing</a>; deployment: <a href="https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/984413635842220">Sirion Contract Intelligence on the UK Digital Marketplace (G-Cloud)</a></li>
+    <li id="s7">Gatekeeper: <a href="https://www.gatekeeperhq.com/vendor-performance-management-software">vendor performance management</a>; <a href="https://www.gatekeeperhq.com/glossary/vendor-performance-scorecard">vendor performance scorecard</a>; <a href="https://www.gatekeeperhq.com/gatekeeper-contractnow">ContractNow (plans, demo and trial)</a>; <a href="https://chrome.google.com/webstore/detail/gatekeeper-supplier-contr/amfcaplbiokofcdnfkdodaoaffjiieog">Gatekeeper on the Chrome Web Store (cloud-based supplier and contract management)</a></li>
     <li id="s8">Gatekeeper pricing, G2: <a href="https://www.g2.com/products/gatekeeper/pricing">g2.com/products/gatekeeper/pricing</a></li>
   </ol>
 </section>

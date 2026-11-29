@@ -187,6 +187,14 @@ main.wrap{padding-top:0}
 .nav nav a{white-space:nowrap}
 header .wrap.nav{max-width:1180px}@media(max-width:1146px){header .nav>nav{display:none}header .nav .btn.line{display:none}}.nav nav{gap:18px}.nav .btn{white-space:nowrap;flex:none}
 @media(min-width:1100px){.tablebox table:not(.cap){min-width:0;table-layout:fixed;font-size:13px}.tablebox table:not(.cap) th,.tablebox table:not(.cap) td{padding:10px 9px}.tablebox table:not(.cap) tbody th{width:112px;min-width:0}.tablebox table:not(.cap) .chip{white-space:normal;font-size:11.5px;padding:4px 8px}}
+.life{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;max-width:none}
+.life li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:4px;margin:0}
+.life li:first-child,.life li:last-child{background:var(--us-t);border-color:var(--ink)}
+.life .n{font:500 12px/1 var(--mono);color:var(--accent)}
+.life b{font:700 16px/1.25 var(--display);color:var(--ink)}
+.life li span:last-child{font-size:14px;line-height:1.45}
+@media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -201,18 +209,28 @@ header .wrap.nav{max-width:1180px}@media(max-width:1146px){header .nav>nav{displ
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Panorama vs ClearPoint Strategy, Spider Impact, Envisio and Cascade</div>
-    <h1>One scorecard, from the board to every branch.</h1>
-    <p class="lede">Strategy platforms are often run by the strategy office alone. Pulsus Panorama scores the board's strategy map from the figures each department, branch, hospital or campus enters for itself, and shows how every score was reached.</p>
+    <h1>Strategy. Performance. Accountability. One connected view.</h1>
+    <p class="lede">Pulsus Panorama scores the board's strategy map from the figures each department, branch, hospital or campus enters for itself, and shows how every score was reached. It works alongside the spreadsheets and systems you already have: upload your scorecard from Excel, or connect through the REST API.</p>
     <div class="cta"><a class="btn primary" href="https://panorama.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=panorama&amp;next=https%3A%2F%2Fdemo-panorama.pulsus.tech%2F">Try the demo</a></div>
   </div>
   <figure class="heroshot"><img src="/sites/panorama/assets/p-strategy.webp" fetchpriority="high" alt="Pulsus Panorama strategy map: six objectives across Financial, Customer, Process and Learning &amp; Growth, linked by cause and effect, each with its score, measures and initiatives" width="1040" height="640"><figcaption>The strategy map in the Pulsus Panorama demo. Fictional organisation.</figcaption></figure>
 </section>
 
 <div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M12 9H6v4M12 9h6v4M4 13h4v4H4zM10 13h4v4h-4zM16 13h4v4h-4z"/><path d="M12 9v4"/></svg><b>Every unit has its own scorecard</b><span>Branches and departments enter their own figures, and they feed the board's score.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M7 16V10M12 16V6M17 16v-4"/></svg><b>A score that shows its working</b><span>Your perspectives and weights, six bands, and every measure behind the number.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg><b>Start without a project</b><span>Upload your scorecard from Excel, a live demo and a 14-day free trial with no card.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M12 9H6v4M12 9h6v4M4 13h4v4H4zM10 13h4v4h-4zM16 13h4v4h-4z"/><path d="M12 9v4"/></svg><b>Strategy execution</b><span>A strategy map linked by cause and effect, with OKRs and initiatives that show progress, spend and milestones.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/></svg><b>Performance accountability</b><span>Every unit enters its own figures, and with approvals on, a figure counts only once someone else approves it.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M7 16V10M12 16V6M17 16v-4"/></svg><b>Board oversight</b><span>One weighted score in six bands, year-end forecasts and a board pack on the schedule you set.</span></div>
 </div>
+
+<section>
+  <h2>From strategy to the board</h2>
+  <ol class="life"><li><span class="n">01</span><b>Strategy</b><span>Map, objectives and weights</span></li><li><span class="n">02</span><b>Measures</b><span>Owners and targets, by unit</span></li><li><span class="n">03</span><b>Figures</b><span>Entered by each unit, or linked from Quality, Risk and Tech</span></li><li><span class="n">04</span><b>Approval</b><span>By someone other than the maker</span></li><li><span class="n">05</span><b>Score</b><span>Weighted, in six bands, forecast to year end</span></li><li><span class="n">06</span><b>Board</b><span>Locked month and board pack</span></li><li><span class="n">07</span><b>Oversight</b><span>Feeds Operational Health</span></li></ol>
+</section>
+
+<section>
+  <h2>Different platforms, different approaches</h2>
+  <div class="grid"><div class="card us"><div class="when">Pulsus Panorama</div><p>Strategy execution, with figures owned and approved by every unit.</p></div><div class="card"><div class="when">ClearPoint Strategy</div><p>Strategy management and reporting to boards and councils.</p></div><div class="card"><div class="when">Spider Impact</div><p>Balanced scorecard and KPI performance management.</p></div><div class="card"><div class="when">Envisio</div><p>Strategic planning and performance for local government.</p></div><div class="card"><div class="when">Cascade</div><p>Strategy planning and execution across teams and frameworks.</p></div></div>
+</section>
 
 <section>
   <h2>Side by side</h2>
@@ -257,10 +275,10 @@ header .wrap.nav{max-width:1180px}@media(max-width:1146px){header .nav>nav{displ
         <tr>
           <th scope="row">Try before you buy</th>
           <td class="us"><span class="chip">Live demo</span><span class="chip">14-day free trial</span><span class="chip">No card</span></td>
-          <td><span class="chip">Demo on request</span><span class="note">Ask about trials</span></td>
+          <td><span class="chip">Demo on request</span><span class="note">Builds a report or dashboard from your data during the demo</span></td>
           <td><span class="chip">Personal tour</span><span class="chip">30-day free trial</span></td>
-          <td><span class="chip">Demo on request</span><span class="note">Ask about trials</span></td>
-          <td><span class="chip">Free plan</span><span class="note">Ask about demos of paid tiers</span></td>
+          <td><span class="chip">Demo on request</span><span class="chip">Free proof of concept</span><span class="note">Offered on its demo page</span></td>
+          <td><span class="chip">Free plan</span><span class="chip">30-minute demo</span><span class="note">With a product specialist</span></td>
         </tr>
         <tr>
           <th scope="row">Getting started</th>
@@ -278,10 +296,24 @@ header .wrap.nav{max-width:1180px}@media(max-width:1146px){header .nav>nav{displ
           <td><span class="chip">Plans</span><span class="chip">Performance measures</span><span class="chip">Projects</span><span class="chip">Dashboards</span><span class="chip">Community dashboards</span><span class="chip">Planning &amp; budgeting</span></td>
           <td><span class="chip">Plans &amp; projects</span><span class="chip">KPIs &amp; OKRs</span><span class="chip">Maps</span><span class="chip">Dashboards &amp; reports</span><span class="chip">Balanced scorecard</span><span class="chip">Hoshin Kanri</span></td>
         </tr>
+        <tr>
+          <th scope="row">Connections</th>
+          <td class="us"><span class="chip">Excel &amp; CSV upload</span><span class="chip">REST API &amp; webhooks</span><span class="chip">Teams or Slack digest</span><span class="chip">Approved figures from Pulsus Quality, Risk &amp; Tech</span></td>
+          <td><span class="chip">Excel</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Jira</span><span class="chip">API &amp; Zapier</span></td>
+          <td><span class="chip">Excel &amp; CSV</span><span class="chip">Google Sheets</span><span class="chip">SQL databases</span><span class="chip">REST web services</span><span class="chip">Zapier</span></td>
+          <td><span class="chip">Microsoft Teams</span><span class="chip">OpenAPI</span></td>
+          <td><span class="chip">Power BI</span><span class="chip">Excel</span><span class="chip">Jira &amp; Asana via Zapier</span><span class="chip">Custom API</span></td>
+        </tr>
       </tbody>
     </table>
   </div>
   <p class="meta scrollhint">Swipe the table sideways to see every product.</p>
+</section>
+
+<section>
+  <h2>Strategy execution, governance and oversight</h2>
+  <p>Pulsus Panorama connects the board's strategy to the figures behind it, and to the rest of Pulsus through Pulsus Platform.</p>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Panorama approach</th></tr></thead><tbody><tr><th scope="row">Strategic alignment</th><td>A strategy map linked by cause and effect, and key results that can follow a scorecard measure</td></tr><tr><th scope="row">Unit accountability</th><td>Each unit's scorecard feeds the board's. Access is set by unit, so a branch sees and enters only its own figures</td></tr><tr><th scope="row">Figure governance</th><td>With approvals on, a figure counts only once someone other than its maker approves it</td></tr><tr><th scope="row">Month-end control</th><td>A locked month stays locked. Unlocking needs a reason; a correction is a recorded restatement</td></tr><tr><th scope="row">Record of changes</th><td>Tamper-evident: each entry sealed to the one before</td></tr><tr><th scope="row">Forecasting</th><td>Transparent, rules-based year-end projections with an 80% range and what-if targets</td></tr><tr><th scope="row">Risk appetite</th><td>Measures outside appetite escalated by email and to a Teams or Slack channel</td></tr><tr><th scope="row">Board reporting</th><td>A branded board pack as PDF or PowerPoint, emailed on the schedule you set</td></tr><tr><th scope="row">Connected performance</th><td>Figures from Pulsus Quality, Risk and Tech enter after approval; Pulsus Talent goals can link to Panorama objectives</td></tr><tr><th scope="row">Executive oversight</th><td>The pulse feeds Operational Health in Pulsus Platform</td></tr><tr><th scope="row">Languages</th><td>English and Spanish</td></tr></tbody></table></div>
 </section>
 
 <section>
@@ -335,9 +367,9 @@ header .wrap.nav{max-width:1180px}@media(max-width:1146px){header .nav>nav{displ
     <li><strong>Your scorecard, in your words.</strong> Perspectives, objectives and measures come from your own scorecard and are kept exactly as written. You set how much each perspective and measure counts, and the weighted score shows its working.</li>
     <li><strong>The floor feeds the board.</strong> Departments, branches, hospitals and campuses run their own unit scorecards, see and enter only their own figures, and roll up into the company's score.</li>
     <li><strong>Strategy map and OKRs together.</strong> Objectives are linked by cause and effect, initiatives show progress, spend and milestones, and a key result can follow a scorecard measure so its figure updates itself.</li>
-    <li><strong>Figures you can stand behind.</strong> Maker and checker approvals, locked months, recorded restatements and a tamper-evident history of every change. Each company's data is kept apart and encrypted with its own keys.</li>
-    <li><strong>A first read, done for you.</strong> Year-end forecasts with an 80% range and what-if targets, measures outside risk appetite escalated, and a board pack as PDF or PowerPoint on the schedule you set.</li>
-    <li><strong>Part of a suite, if you want it.</strong> Pulsus Panorama works on its own. Connected to Pulsus Platform, its pulse feeds your organisation's Operational Health, and measures can be linked to approved figures from Pulsus Quality, Risk and Tech.</li>
+    <li><strong>Figures you can stand behind.</strong> Maker and checker approvals, locked months that need a reason to unlock, recorded restatements and a tamper-evident history of every change. Each company's data is kept apart and encrypted with its own keys.</li>
+    <li><strong>A first read, done for you.</strong> Year-end forecasts with an 80% range and what-if targets, measures outside risk appetite escalated, and a branded board pack as PDF or PowerPoint, emailed on the schedule you set.</li>
+    <li><strong>Part of a suite, if you want it.</strong> Pulsus Panorama works on its own, or with Pulsus Accord for service levels. Connected to Pulsus Platform, its pulse feeds your organisation's Operational Health, measures can be linked to approved figures from Pulsus Quality, Risk and Tech, and Pulsus Talent goals can be linked to its objectives.</li>
   </ul>
 </section>
 
@@ -354,14 +386,14 @@ header .wrap.nav{max-width:1180px}@media(max-width:1146px){header .nav>nav{displ
 <section>
   <h2>Sources and disclosures</h2>
   <ol class="sources">
-    <li id="s1">ClearPoint Strategy: <a href="https://www.clearpointstrategy.com/features">platform features</a>; <a href="https://www.clearpointstrategy.com/solutions/reporting">board and council reporting</a>; <a href="https://www.clearpointstrategy.com/sectors/local-government">local government</a>; <a href="https://www.clearpointstrategy.com/blog/best-balanced-scorecard-software-2026">“Best balanced scorecard software 2026”</a>; <a href="https://clearpointstrategy.com/get-a-demo">get a demo</a></li>
+    <li id="s1">ClearPoint Strategy: <a href="https://www.clearpointstrategy.com/features">platform features</a>; <a href="https://www.clearpointstrategy.com/solutions/reporting">board and council reporting</a>; <a href="https://www.clearpointstrategy.com/sectors/local-government">local government</a>; <a href="https://www.clearpointstrategy.com/blog/best-balanced-scorecard-software-2026">“Best balanced scorecard software 2026”</a>; <a href="https://clearpointstrategy.com/get-a-demo">get a demo</a>; <a href="https://clearpointstrategy.com/teamsinteg">integrations</a></li>
     <li id="s2">ClearPoint Strategy pricing: <a href="https://clearpointstrategy.com/pricing">clearpointstrategy.com/pricing</a>; G2: <a href="https://www.g2.com/products/clearpoint-strategy/pricing">g2.com/products/clearpoint-strategy/pricing</a></li>
-    <li id="s3">Spider Impact by Spider Strategies: <a href="https://www.spiderstrategies.com/balanced-scorecard-software/">balanced scorecard software</a>; <a href="https://www.spiderstrategies.com/industry/banking-and-finance/">banking and finance</a>; <a href="https://www.spiderstrategies.com/scoreboard-quickscore/">“QuickScore &amp; Scoreboard are now Spider Impact”</a>; <a href="https://support.spiderstrategies.com/hc/en-us/articles/360041175212-Strategy-Maps">strategy maps</a>; product website <a href="https://www.spiderstrategies.com/">spiderstrategies.com</a></li>
+    <li id="s3">Spider Impact by Spider Strategies: <a href="https://www.spiderstrategies.com/balanced-scorecard-software/">balanced scorecard software</a>; <a href="https://www.spiderstrategies.com/industry/banking-and-finance/">banking and finance</a>; <a href="https://www.spiderstrategies.com/scoreboard-quickscore/">“QuickScore &amp; Scoreboard are now Spider Impact”</a>; <a href="https://support.spiderstrategies.com/hc/en-us/articles/360041175212-Strategy-Maps">strategy maps</a>; <a href="https://www.spiderstrategies.com/integrations/">integrations</a>; <a href="https://support.spiderstrategies.com/hc/en-us/articles/360041568531-Managing-Imports-and-Connections">imports and connections</a>; product website <a href="https://www.spiderstrategies.com/">spiderstrategies.com</a></li>
     <li id="s4">Spider Impact pricing, trial and onboarding, from its international reseller Intrafocus: <a href="https://www.intrafocus.com/pricing/">pricing and plans</a>, <a href="https://www.intrafocus.com/free-trial/">free trial</a>; deployment options, Capterra: <a href="https://www.capterra.com/p/113352/SpiderImpact/">capterra.com/p/113352/SpiderImpact</a></li>
-    <li id="s5">Envisio: <a href="https://envisio.com/">product website</a>; <a href="https://envisio.com/industries/government-strategic-planning-software/">government strategic planning software</a>; <a href="https://envisio.com/solutions/community-dashboards/">community dashboards</a>; <a href="https://envisio.com/solutions/planning-and-budgeting-local-government/">planning and budgeting</a></li>
-    <li id="s6">Envisio pricing: <a href="https://envisio.com/pricing-old">Envisio pricing page</a>; G2: <a href="https://www.g2.com/products/envisio/pricing">g2.com/products/envisio/pricing</a></li>
-    <li id="s7">Cascade: <a href="https://www.cascade.app/">product website</a>; <a href="https://www.cascade.app/blog/best-strategy-software-platforms">“Best strategy software” (frameworks and free plan)</a>; <a href="https://www.cascade.app/s/local-government-strategy-software">local government</a></li>
-    <li id="s8">Cascade pricing: <a href="https://www.cascade.app/pricing">cascade.app/pricing</a>; G2: <a href="https://www.g2.com/products/cascade-strategy-cascade/pricing">g2.com/products/cascade-strategy-cascade/pricing</a></li>
+    <li id="s5">Envisio: <a href="https://envisio.com/">product website</a>; <a href="https://envisio.com/industries/government-strategic-planning-software/">government strategic planning software</a>; <a href="https://envisio.com/solutions/community-dashboards/">community dashboards</a>; <a href="https://envisio.com/solutions/planning-and-budgeting-local-government/">planning and budgeting</a>; <a href="https://envisio.com/blog/new-in-envisio-microsoft-teams-integration/">“New in Envisio! Microsoft Teams Integration”</a>; <a href="https://envisio.com/blog/envisio-projects-enhancements-power-up-with-interactive-gantt-charts-openapi-project-summary-reports/">“Envisio Projects Enhancements” (OpenAPI)</a></li>
+    <li id="s6">Envisio pricing: <a href="https://envisio.com/pricing-old">Envisio pricing page</a>; G2: <a href="https://www.g2.com/products/envisio/pricing">g2.com/products/envisio/pricing</a>; demo and free proof of concept: <a href="https://envisio.com/request-a-demo/">envisio.com/request-a-demo</a></li>
+    <li id="s7">Cascade: <a href="https://www.cascade.app/">product website</a>; <a href="https://www.cascade.app/blog/best-strategy-software-platforms">“Best strategy software” (frameworks and free plan)</a>; <a href="https://www.cascade.app/s/local-government-strategy-software">local government</a>; integrations: <a href="https://www.cascade.app/integrations/jira">Jira</a>, <a href="https://www.cascade.app/integrations/asana">Asana</a>, <a href="https://www.cascade.app/integrations/zapier">Zapier</a></li>
+    <li id="s8">Cascade pricing: <a href="https://www.cascade.app/pricing">cascade.app/pricing</a>; G2: <a href="https://www.g2.com/products/cascade-strategy-cascade/pricing">g2.com/products/cascade-strategy-cascade/pricing</a>; <a href="https://www.cascade.app/book-demo">book a demo</a></li>
   </ol>
 </section>
 

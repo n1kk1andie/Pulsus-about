@@ -187,6 +187,14 @@ main.wrap{padding-top:0}
 .nav nav a{white-space:nowrap}
 header .wrap.nav{max-width:1235px}@media(max-width:1235px){header .nav>nav{display:none}header .nav .btn.line{display:none}}.nav nav{gap:18px}.nav .btn{white-space:nowrap;flex:none}
 @media(min-width:1100px){.tablebox table:not(.cap){min-width:0;table-layout:fixed;font-size:13px}.tablebox table:not(.cap) th,.tablebox table:not(.cap) td{padding:10px 9px}.tablebox table:not(.cap) tbody th{width:112px;min-width:0}.tablebox table:not(.cap) .chip{white-space:normal;font-size:11.5px;padding:4px 8px}}
+.life{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;max-width:none}
+.life li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:4px;margin:0}
+.life li:first-child,.life li:last-child{background:var(--us-t);border-color:var(--ink)}
+.life .n{font:500 12px/1 var(--mono);color:var(--accent)}
+.life b{font:700 16px/1.25 var(--display);color:var(--ink)}
+.life li span:last-child{font-size:14px;line-height:1.45}
+@media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Parte de <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -201,18 +209,28 @@ header .wrap.nav{max-width:1235px}@media(max-width:1235px){header .nav>nav{displ
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Panorama vs Pensemos, ClearPoint Strategy, Spider Impact e ISOTools</div>
-    <h1>Un solo cuadro de mando, del consejo a cada sucursal.</h1>
-    <p class="lede">Las plataformas de estrategia suelen quedar en manos de la oficina de estrategia. Pulsus Panorama puntúa el mapa estratégico del consejo con las cifras que cada departamento, sucursal, hospital o campus registra por sí mismo, y muestra cómo se obtuvo cada puntuación. Para bancos, cooperativas, el sector público y cualquier organización con varias sedes.</p>
+    <h1>Estrategia. Desempeño. Responsabilidad. Una sola vista conectada.</h1>
+    <p class="lede">Pulsus Panorama puntúa el mapa estratégico del consejo con las cifras que cada departamento, sucursal, hospital o campus registra por sí mismo, y muestra cómo se obtuvo cada puntuación. Funciona junto a las hojas de cálculo y los sistemas que ya tienes: carga tu cuadro de mando desde Excel o conéctalo mediante la API REST.</p>
     <div class="cta"><a class="btn primary" href="https://panorama.pulsus.tech/signup">Comenzar prueba gratuita</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=panorama&amp;next=https%3A%2F%2Fdemo-panorama.pulsus.tech%2F">Probar demo</a></div>
   </div>
   <figure class="heroshot"><img src="/sites/panorama/assets/p-strategy.webp" fetchpriority="high" alt="Mapa estratégico de Pulsus Panorama: seis objetivos en las perspectivas Financiera, Cliente, Procesos y Aprendizaje y crecimiento, unidos por causa y efecto, cada uno con su puntuación, indicadores e iniciativas" width="1040" height="640"><figcaption>El mapa estratégico en la demo de Pulsus Panorama. Organización ficticia; captura con la interfaz en inglés.</figcaption></figure>
 </section>
 
 <div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M12 9H6v4M12 9h6v4M4 13h4v4H4zM10 13h4v4h-4zM16 13h4v4h-4z"/><path d="M12 9v4"/></svg><b>Cada unidad tiene su cuadro de mando</b><span>Sucursales y departamentos registran sus propias cifras, que alimentan la puntuación del consejo.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M7 16V10M12 16V6M17 16v-4"/></svg><b>Una puntuación que muestra su cálculo</b><span>Tus perspectivas y pesos, seis bandas y cada indicador detrás del número.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg><b>Empieza sin un proyecto</b><span>Carga tu cuadro de mando desde Excel, con una demo en vivo y una prueba gratuita de 14 días sin tarjeta.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M12 9H6v4M12 9h6v4M4 13h4v4H4zM10 13h4v4h-4zM16 13h4v4h-4z"/><path d="M12 9v4"/></svg><b>Ejecución de la estrategia</b><span>Un mapa estratégico unido por causa y efecto, con OKR e iniciativas que muestran su avance, su gasto y sus hitos.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/></svg><b>Responsabilidad sobre el desempeño</b><span>Cada unidad registra sus propias cifras y, con las aprobaciones activadas, una cifra solo cuenta cuando otra persona la aprueba.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M7 16V10M12 16V6M17 16v-4"/></svg><b>Supervisión del consejo</b><span>Una puntuación ponderada en seis bandas, previsiones de cierre de año y un informe al consejo según el calendario que tú definas.</span></div>
 </div>
+
+<section>
+  <h2>De la estrategia al consejo</h2>
+  <ol class="life"><li><span class="n">01</span><b>Estrategia</b><span>Mapa, objetivos y pesos</span></li><li><span class="n">02</span><b>Indicadores</b><span>Responsables y metas, por unidad</span></li><li><span class="n">03</span><b>Cifras</b><span>Registradas por cada unidad, o vinculadas desde Quality, Risk y Tech</span></li><li><span class="n">04</span><b>Aprobación</b><span>Por alguien distinto de quien la registró</span></li><li><span class="n">05</span><b>Puntuación</b><span>Ponderada, en seis bandas, proyectada al cierre del año</span></li><li><span class="n">06</span><b>Consejo</b><span>Mes cerrado e informe al consejo</span></li><li><span class="n">07</span><b>Supervisión</b><span>Alimenta la salud operativa</span></li></ol>
+</section>
+
+<section>
+  <h2>Distintas plataformas, distintos enfoques</h2>
+  <div class="grid"><div class="card us"><div class="when">Pulsus Panorama</div><p>Ejecución de la estrategia, con cifras que cada unidad registra y aprueba.</p></div><div class="card"><div class="when">Pensemos</div><p>Gestión estratégica y del desempeño en una suite modular, con foco en el sector público colombiano.</p></div><div class="card"><div class="when">ClearPoint Strategy</div><p>Gestión de la estrategia e informes a consejos y concejos.</p></div><div class="card"><div class="when">Spider Impact</div><p>Cuadro de mando integral y gestión del desempeño por indicadores.</p></div><div class="card"><div class="when">ISOTools</div><p>Sistemas de gestión ISO, con un módulo de cuadro de mando integral.</p></div></div>
+</section>
 
 <section>
   <h2>Lado a lado</h2>
@@ -249,25 +267,25 @@ header .wrap.nav{max-width:1235px}@media(max-width:1235px){header .nav>nav{displ
         <tr>
           <th scope="row">Precio</th>
           <td class="us"><span class="chip">Planes publicados</span><a class="mini" href="/es/plans/">Ver planes</a></td>
-          <td><span class="chip">Consulta al proveedor</span><span class="note">Tras agendar una demo</span></td>
+          <td><span class="chip">Sin precios publicados</span><span class="note">Licencias por usuarios y módulos, según órdenes de compra del Estado colombiano</span></td>
           <td><span class="chip">Cotización</span><span class="note">Tras una llamada de precios</span></td>
           <td><span class="chip">Paquetes por número de usuarios</span><span class="note">Enterprise por cotización</span></td>
-          <td><span class="chip">Consulta al proveedor</span></td>
+          <td><span class="chip">Según usuarios y módulos contratados</span><span class="note">G2: sin precios publicados</span></td>
         </tr>
         <tr>
           <th scope="row">Pruébalo antes de comprar</th>
           <td class="us"><span class="chip">Demo en vivo</span><span class="chip">Prueba gratuita de 14 días</span><span class="chip">Sin tarjeta</span></td>
-          <td><span class="chip">Demo agendada</span><span class="note">Pregunta por pruebas</span></td>
-          <td><span class="chip">Demo a solicitud</span><span class="note">Pregunta por pruebas</span></td>
+          <td><span class="chip">Demo agendada</span><span class="note">Te contacta un gestor de soluciones</span></td>
+          <td><span class="chip">Demo a solicitud</span><span class="note">Durante la demo arman un informe o tablero con tus datos</span></td>
           <td><span class="chip">Recorrido personalizado</span><span class="chip">Prueba gratuita de 30 días</span></td>
-          <td><span class="chip">Demo en vivo en línea</span><span class="note">Capterra indica prueba gratuita; confírmala con el proveedor</span></td>
+          <td><span class="chip">Demo en vivo en línea</span><span class="note">Capterra indica prueba gratuita</span></td>
         </tr>
         <tr>
           <th scope="row">Cómo se empieza</th>
           <td class="us"><span class="chip">Configuración por cuenta propia</span><span class="chip">Plantilla de Excel</span><span class="chip">Nada que instalar</span></td>
           <td><span class="chip">Asesoría estratégica</span><span class="chip">Capacitación</span></td>
           <td><span class="chip">Capacitación e incorporación incluidas</span></td>
-          <td><span class="chip">Incorporación y capacitación</span><span class="chip">En la nube o en tus servidores</span></td>
+          <td><span class="chip">Incorporación y capacitación</span></td>
           <td><span class="chip">Implementación por módulos</span></td>
         </tr>
         <tr>
@@ -286,10 +304,24 @@ header .wrap.nav{max-width:1235px}@media(max-width:1235px){header .nav>nav{displ
           <td><span class="chip">Interfaz traducida al español</span></td>
           <td><span class="chip">Oficinas en Chile, Colombia, México y Perú</span></td>
         </tr>
+        <tr>
+          <th scope="row">Despliegue</th>
+          <td class="us"><span class="chip">En la nube</span><span class="chip">Nada que instalar</span><span class="chip">Datos de cada empresa cifrados con sus propias claves</span></td>
+          <td><span class="chip">Licencia perpetua</span><span class="chip">En la nube (SaaS)</span></td>
+          <td><span class="chip">En la nube (SaaS), sobre AWS</span><span class="chip">Informe SOC 2 Tipo II</span></td>
+          <td><span class="chip">En la nube o en tus servidores</span></td>
+          <td><span class="chip">En la nube (SaaS)</span><span class="chip">Versión instalada en tus servidores</span></td>
+        </tr>
       </tbody>
     </table>
   </div>
   <p class="meta scrollhint">Desliza la tabla hacia los lados para ver todos los productos.</p>
+</section>
+
+<section>
+  <h2>Ejecución de la estrategia, gobierno y supervisión</h2>
+  <p>Pulsus Panorama conecta la estrategia del consejo con las cifras que la respaldan, y con el resto de Pulsus a través de Pulsus Platform.</p>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capacidad</th><th scope="col" class="us">El enfoque de Pulsus Panorama</th></tr></thead><tbody><tr><th scope="row">Alineación estratégica</th><td>Un mapa estratégico unido por causa y efecto, y resultados clave que pueden seguir un indicador del cuadro de mando</td></tr><tr><th scope="row">Responsabilidad por unidad</th><td>El cuadro de mando de cada unidad alimenta el del consejo. El acceso se define por unidad, así que una sucursal ve y registra solo sus propias cifras</td></tr><tr><th scope="row">Gobierno de las cifras</th><td>Con las aprobaciones activadas, una cifra solo cuenta cuando la aprueba alguien distinto de quien la registró</td></tr><tr><th scope="row">Cierre del mes</th><td>Un mes cerrado sigue cerrado. Desbloquearlo requiere un motivo, y una corrección es una reexpresión registrada</td></tr><tr><th scope="row">Registro de cambios</th><td>A prueba de manipulaciones: cada registro queda sellado al anterior</td></tr><tr><th scope="row">Previsión</th><td>Proyecciones de cierre de año transparentes y basadas en reglas, con un rango del 80 % y objetivos «¿y si…?»</td></tr><tr><th scope="row">Apetito de riesgo</th><td>Los indicadores fuera del apetito de riesgo se escalan por correo y a un canal de Teams o Slack</td></tr><tr><th scope="row">Informes al consejo</th><td>Un informe al consejo con tu marca, en PDF o PowerPoint, enviado por correo según el calendario que tú definas</td></tr><tr><th scope="row">Desempeño conectado</th><td>Las cifras de Pulsus Quality, Risk y Tech entran tras su aprobación, y las metas de Pulsus Talent pueden vincularse a los objetivos de Panorama</td></tr><tr><th scope="row">Supervisión ejecutiva</th><td>El pulso alimenta la salud operativa en Pulsus Platform</td></tr><tr><th scope="row">Conexiones</th><td>Carga desde Excel o CSV, API REST y webhooks, y un resumen diario en Teams o Slack</td></tr><tr><th scope="row">Idiomas</th><td>Español e inglés</td></tr></tbody></table></div>
 </section>
 
 <section>
@@ -343,9 +375,9 @@ header .wrap.nav{max-width:1235px}@media(max-width:1235px){header .nav>nav{displ
     <li><strong>Tu cuadro de mando, con tus palabras.</strong> Las perspectivas, los objetivos y los indicadores salen de tu propio cuadro de mando y se conservan tal como están escritos. Tú defines cuánto cuenta cada perspectiva y cada indicador, y la puntuación ponderada muestra su cálculo.</li>
     <li><strong>El terreno alimenta al consejo.</strong> Departamentos, sucursales, hospitales y campus llevan su propio cuadro de mando de unidad, ven y registran solo sus propias cifras, y suman a la puntuación de la empresa.</li>
     <li><strong>Mapa estratégico y OKR juntos.</strong> Los objetivos se unen por causa y efecto, las iniciativas muestran su avance, su gasto y sus hitos, y un resultado clave puede seguir un indicador del cuadro de mando para que su cifra se actualice sola.</li>
-    <li><strong>Cifras que puedes respaldar.</strong> Doble control con aprobaciones, meses cerrados, reexpresiones registradas y un historial a prueba de manipulaciones de cada cambio. Los datos de cada empresa se guardan por separado y cifrados con sus propias claves.</li>
-    <li><strong>La primera lectura, ya hecha, y en español.</strong> Previsiones de cierre de año con un rango del 80 % y objetivos «¿y si…?», escalado de los indicadores fuera del apetito de riesgo, y un informe al consejo en PDF o PowerPoint. Cada persona puede usar la aplicación en español o en inglés.</li>
-    <li><strong>Parte de una suite, si la quieres.</strong> Pulsus Panorama funciona por sí solo. Conectado a Pulsus Platform, su pulso alimenta la salud operativa de tu organización, y los indicadores pueden vincularse a cifras aprobadas de Pulsus Quality, Risk y Tech.</li>
+    <li><strong>Cifras que puedes respaldar.</strong> Doble control con aprobaciones, meses cerrados que solo se desbloquean con un motivo, reexpresiones registradas y un historial a prueba de manipulaciones de cada cambio. Los datos de cada empresa se guardan por separado y cifrados con sus propias claves.</li>
+    <li><strong>La primera lectura, ya hecha, y en español.</strong> Previsiones de cierre de año con un rango del 80 % y objetivos «¿y si…?», escalado de los indicadores fuera del apetito de riesgo, y un informe al consejo con tu marca, en PDF o PowerPoint, enviado por correo según el calendario que tú definas. Cada persona puede usar la aplicación en español o en inglés.</li>
+    <li><strong>Parte de una suite, si la quieres.</strong> Pulsus Panorama funciona por sí solo, o con Pulsus Accord para los niveles de servicio. Conectado a Pulsus Platform, su pulso alimenta la salud operativa de tu organización, los indicadores pueden vincularse a cifras aprobadas de Pulsus Quality, Risk y Tech, y las metas de Pulsus Talent pueden vincularse a sus objetivos.</li>
   </ul>
 </section>
 
@@ -364,13 +396,13 @@ header .wrap.nav{max-width:1235px}@media(max-width:1235px){header .nav>nav{displ
   <p class="meta">Datos de la competencia revisados en noviembre de 2026, a partir de las fuentes públicas de cada proveedor.</p>
   <ol class="sources">
     <li id="s1">Pensemos, Suite Visión Empresarial: <a href="https://pensemos.com/suite-vision-empresarial/">Suite Visión Empresarial</a>; <a href="https://pensemos.com/bsc-software-balanced-scorecard/">software Balanced Scorecard</a>; <a href="https://pensemos.com/software-gestion-estrategica/">software de gestión estratégica</a>; <a href="https://pensemos.com/software-cpm/">software CPM</a>; <a href="https://pensemos.com/software-gestion-publica/">software de gestión pública</a>; <a href="https://pensemos.com/software-mipg/">software MIPG</a>; <a href="https://pensemos.com/software-erm/">software ERM</a>; <a href="https://pensemos.com/suite-vision-empresarial/mejora-continua/">mejora continua</a>; <a href="https://pensemos.com/suite-vision-empresarial/gestiondocumental/">gestión documental</a>; <a href="https://pensemos.com/suite-vision-empresarial/gestion-de-reuniones/">gestión de reuniones</a>; <a href="https://pensemos.com/business-intelligence/">business intelligence</a></li>
-    <li id="s2">Pensemos, demo y acompañamiento: <a href="https://gestion.pensemos.com/demo">agendar una demo</a>; <a href="https://gestion.pensemos.com/asesoria-estrategica">asesoría estratégica</a>; <a href="https://training.pensemos.com/display/SVE90/Bsc">Pensemos Training, Suite Visión Empresarial 9.0</a></li>
-    <li id="s3">ClearPoint Strategy: <a href="https://www.clearpointstrategy.com/features">funciones de la plataforma</a>; <a href="https://www.clearpointstrategy.com/solutions/reporting">informes a consejos y concejos</a>; <a href="https://www.clearpointstrategy.com/sectors/local-government">gobierno local</a>; <a href="https://www.clearpointstrategy.com/blog/best-balanced-scorecard-software-2026">“Best balanced scorecard software 2026”</a>; <a href="https://clearpointstrategy.com/get-a-demo">solicitar una demo</a>; idiomas: <a href="https://news.clearpointstrategy.com/">notas de versión de ClearPoint</a></li>
+    <li id="s2">Pensemos, demo y acompañamiento: <a href="https://gestion.pensemos.com/demo">agendar una demo</a>; <a href="https://gestion.pensemos.com/asesoria-estrategica">asesoría estratégica</a>; <a href="https://training.pensemos.com/display/SVE90/Bsc">Pensemos Training, Suite Visión Empresarial 9.0</a>; contacto de un gestor de soluciones: <a href="https://pensemos.com/en/">pensemos.com/en</a>; licencias perpetuas y en la nube (SaaS), por usuarios y módulos: <a href="https://operaciones.colombiacompra.gov.co/tienda-virtual-del-estado-colombiano/ordenes-compra/139663">orden de compra 139663, Tienda Virtual del Estado Colombiano</a></li>
+    <li id="s3">ClearPoint Strategy: <a href="https://www.clearpointstrategy.com/features">funciones de la plataforma</a>; <a href="https://www.clearpointstrategy.com/solutions/reporting">informes a consejos y concejos</a>; <a href="https://www.clearpointstrategy.com/sectors/local-government">gobierno local</a>; <a href="https://www.clearpointstrategy.com/blog/best-balanced-scorecard-software-2026">“Best balanced scorecard software 2026”</a>; <a href="https://clearpointstrategy.com/get-a-demo">solicitar una demo</a>; idiomas: <a href="https://news.clearpointstrategy.com/">notas de versión de ClearPoint</a>; despliegue y seguridad: <a href="https://clearpointstrategy.com/security-statement">declaración de seguridad</a>, <a href="https://www.clearpointstrategy.com/security">seguridad</a></li>
     <li id="s4">Precios de ClearPoint Strategy: <a href="https://clearpointstrategy.com/pricing">clearpointstrategy.com/pricing</a>; G2: <a href="https://www.g2.com/products/clearpoint-strategy/pricing">g2.com/products/clearpoint-strategy/pricing</a></li>
     <li id="s5">Spider Impact, de Spider Strategies: <a href="https://www.spiderstrategies.com/balanced-scorecard-software/">software de cuadro de mando integral</a>; <a href="https://www.spiderstrategies.com/industry/banking-and-finance/">banca y finanzas</a>; <a href="https://www.spiderstrategies.com/scoreboard-quickscore/">“QuickScore &amp; Scoreboard are now Spider Impact”</a>; <a href="https://support.spiderstrategies.com/hc/en-us/articles/360041175212-Strategy-Maps">mapas estratégicos</a>; idiomas: <a href="https://www.spiderstrategies.com/faq/">preguntas frecuentes</a>; sitio del producto <a href="https://www.spiderstrategies.com/">spiderstrategies.com</a></li>
     <li id="s6">Precios, prueba e incorporación de Spider Impact, según su distribuidor internacional Intrafocus: <a href="https://www.intrafocus.com/pricing/">precios y planes</a>, <a href="https://www.intrafocus.com/free-trial/">prueba gratuita</a>; opciones de despliegue, Capterra: <a href="https://www.capterra.com/p/113352/SpiderImpact/">capterra.com/p/113352/SpiderImpact</a></li>
-    <li id="s7">ISOTools, de ESG Innova Group: <a href="https://www.isotools.us/soluciones/gobierno-corporativo/balanced-scorecard/">Balanced Scorecard</a>; <a href="https://isotools.us/software/estrategia-balanced-scorecard">software Balanced Scorecard</a>; <a href="https://isotools.org/about-us/">sobre ISOTools y sus oficinas</a>; <a href="https://www.esginnova.com/sala-de-prensa/iso-90012026-llega-a-cdmx-junto-a-isotools/">“ISO 9001:2026 llega a CDMX junto a ISOTools”</a>; <a href="https://www.esginnova.com/sala-de-prensa/nuevo-caso-de-exito-bodegas-norton-en-argentina/">caso de éxito por módulos</a></li>
-    <li id="s8">ISOTools, demo y modelo de precios: <a href="https://co.isotools.org/inscribete-de-forma-gratuita-en-la-demo-en-vivo-de-isotools-excellence/">demo en vivo de ISOTools Excellence</a>; Capterra: <a href="https://www.capterra.es/software/179366/isotools">capterra.es/software/179366/isotools</a></li>
+    <li id="s7">ISOTools, de ESG Innova Group: <a href="https://www.isotools.us/soluciones/gobierno-corporativo/balanced-scorecard/">Balanced Scorecard</a>; <a href="https://isotools.us/software/estrategia-balanced-scorecard">software Balanced Scorecard</a>; <a href="https://isotools.org/about-us/">sobre ISOTools y sus oficinas</a>; <a href="https://www.esginnova.com/sala-de-prensa/iso-90012026-llega-a-cdmx-junto-a-isotools/">“ISO 9001:2026 llega a CDMX junto a ISOTools”</a>; <a href="https://www.esginnova.com/sala-de-prensa/nuevo-caso-de-exito-bodegas-norton-en-argentina/">caso de éxito por módulos</a>; despliegue en la nube o instalado: <a href="https://isotools.org/wp-content/uploads/2023/11/dossier-isotools-excellence.pdf">dossier de ISOTools Excellence</a></li>
+    <li id="s8">ISOTools, demo y modelo de precios: <a href="https://co.isotools.org/inscribete-de-forma-gratuita-en-la-demo-en-vivo-de-isotools-excellence/">demo en vivo de ISOTools Excellence</a>; Capterra: <a href="https://www.capterra.es/software/179366/isotools">capterra.es/software/179366/isotools</a>; precio según usuarios y módulos contratados: <a href="https://www.br.isotools.us/la-plataforma/alta-disponibilidad/isotools-cloud-saas/">ISOTools Cloud SaaS</a>; G2: <a href="https://www.g2.com/products/isotools/pricing">g2.com/products/isotools/pricing</a></li>
   </ol>
 </section>
 
