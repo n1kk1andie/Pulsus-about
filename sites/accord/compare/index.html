@@ -177,14 +177,14 @@ header .wrap.nav{max-width:1180px}@media(max-width:1125px){header .nav>nav{displ
 @media(min-width:1100px){.tablebox table:not(.cap){min-width:0;table-layout:fixed;font-size:13px}.tablebox table:not(.cap) th,.tablebox table:not(.cap) td{padding:10px 9px}.tablebox table:not(.cap) tbody th{width:112px;min-width:0}.tablebox table:not(.cap) .chip{white-space:normal;font-size:11.5px;padding:4px 8px}}
 .tilehead{margin:8px 0 10px}
 .grid.three{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
-(min-width:900px){.grid.three{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:900px){.grid.three{grid-template-columns:repeat(3,1fr)}}
 .life{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;max-width:none}
 .life li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:4px;margin:0;position:relative}
 .life li:last-child{background:var(--us-t);border-color:var(--ink)}
 .life .n{font:500 12px/1 var(--mono);color:var(--accent)}
 .life b{font:700 16px/1.25 var(--display);color:var(--ink)}
 .life li span:last-child{font-size:14px;line-height:1.45}
-(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
 </style>
 </head><body>
