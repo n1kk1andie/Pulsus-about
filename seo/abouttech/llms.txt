@@ -26,7 +26,7 @@ Pulsus Tech is technology risk and third-party risk software. It brings your app
 
 ## Price
 
-- US$750 per company per month, including 5 users. Each further user is US$75 a month, and people who only view are free. Above 50 editors in a company we set you up on an enterprise agreement: talk to us.
+- US$1,000 per company per month, including 5 users. Each further user is US$75 a month, and people who only view are free. Above 50 editors in a company we set you up on an enterprise agreement: talk to us.
 - Prices in US dollars, as shown on the plans page: https://abouttech.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 
