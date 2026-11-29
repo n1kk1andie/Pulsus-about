@@ -90,5 +90,6 @@ for (const page of ["risk", "tech", "quality", "accord", "communique", "cx", "ta
     assert.ok(cap, "capability table present");
     assert.ok((cap[0].match(/<th scope="row">/g) || []).length >= 8, "capability table has at least 8 rows");
     assert.match(html, /<h2>(Which to choose, and when|Cuál elegir[^<]*)<\/h2>/);
+    assert.match(html, /<th scope="row">(Focus|Enfoque)<\/th>/, "Focus row in the side-by-side table");
   });
 }
