@@ -5,6 +5,15 @@ https://aboutrisk.pulsus.tech/compare/). Every comparison page for a Tumblehill
 product copies its structure, design and rules. Only the product, competitors,
 facts and sources change.
 
+## Header and footer
+
+A comparison page is part of its product's site, not a separate page. It
+uses exactly the product's own header (suite bar, lockup, full menu with
+"Compare" marked as the current page, language switch where the site has
+one, Sign in, Try Demo, heartbeat line, mobile menu) and the product's own
+suite footer, with the product site's page width and background. The
+disclosures sit just above that footer.
+
 ## Structure, in this order
 
 1. **Positioning (hero).** An eyebrow naming the comparison ("Product vs A, B, C
