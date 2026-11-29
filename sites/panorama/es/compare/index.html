@@ -195,6 +195,7 @@ header .wrap.nav{max-width:1235px}@media(max-width:1235px){header .nav>nav{displ
 .life li span:last-child{font-size:14px;line-height:1.45}
 @media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
+.hero{grid-template-columns:1fr!important;padding-block:40px 28px}.hero .herotext{max-width:780px}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Parte de <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -205,7 +206,6 @@ header .wrap.nav{max-width:1235px}@media(max-width:1235px){header .nav>nav{displ
 <svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
 <main class="wrap">
 
-
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Panorama vs Pensemos, ClearPoint Strategy, Spider Impact e ISOTools</div>
@@ -213,23 +213,6 @@ header .wrap.nav{max-width:1235px}@media(max-width:1235px){header .nav>nav{displ
     <p class="lede">Pulsus Panorama puntúa el mapa estratégico del consejo con las cifras que cada departamento, sucursal, hospital o campus registra por sí mismo, y muestra cómo se obtuvo cada puntuación. Funciona junto a las hojas de cálculo y los sistemas que ya tienes: carga tu cuadro de mando desde Excel o conéctalo mediante la API REST.</p>
     <div class="cta"><a class="btn primary" href="https://panorama.pulsus.tech/signup">Comenzar prueba gratuita</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=panorama&amp;next=https%3A%2F%2Fdemo-panorama.pulsus.tech%2F">Probar demo</a></div>
   </div>
-  <figure class="heroshot"><img src="/sites/panorama/assets/p-strategy.webp" fetchpriority="high" alt="Mapa estratégico de Pulsus Panorama: seis objetivos en las perspectivas Financiera, Cliente, Procesos y Aprendizaje y crecimiento, unidos por causa y efecto, cada uno con su puntuación, indicadores e iniciativas" width="1040" height="640"><figcaption>El mapa estratégico en la demo de Pulsus Panorama. Organización ficticia; captura con la interfaz en inglés.</figcaption></figure>
-</section>
-
-<div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M12 9H6v4M12 9h6v4M4 13h4v4H4zM10 13h4v4h-4zM16 13h4v4h-4z"/><path d="M12 9v4"/></svg><b>Ejecución de la estrategia</b><span>Un mapa estratégico unido por causa y efecto, con OKR e iniciativas que muestran su avance, su gasto y sus hitos.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/></svg><b>Responsabilidad sobre el desempeño</b><span>Cada unidad registra sus propias cifras y, con las aprobaciones activadas, una cifra solo cuenta cuando otra persona la aprueba.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M7 16V10M12 16V6M17 16v-4"/></svg><b>Supervisión del consejo</b><span>Una puntuación ponderada en seis bandas, previsiones de cierre de año y un informe al consejo según el calendario que tú definas.</span></div>
-</div>
-
-<section>
-  <h2>De la estrategia al consejo</h2>
-  <ol class="life"><li><span class="n">01</span><b>Estrategia</b><span>Mapa, objetivos y pesos</span></li><li><span class="n">02</span><b>Indicadores</b><span>Responsables y metas, por unidad</span></li><li><span class="n">03</span><b>Cifras</b><span>Registradas por cada unidad, o vinculadas desde Quality, Risk y Tech</span></li><li><span class="n">04</span><b>Aprobación</b><span>Por alguien distinto de quien la registró</span></li><li><span class="n">05</span><b>Puntuación</b><span>Ponderada, en seis bandas, proyectada al cierre del año</span></li><li><span class="n">06</span><b>Consejo</b><span>Mes cerrado e informe al consejo</span></li><li><span class="n">07</span><b>Supervisión</b><span>Alimenta la salud operativa</span></li></ol>
-</section>
-
-<section>
-  <h2>Distintas plataformas, distintos enfoques</h2>
-  <div class="grid"><div class="card us"><div class="when">Pulsus Panorama</div><p>Ejecución de la estrategia, con cifras que cada unidad registra y aprueba.</p></div><div class="card"><div class="when">Pensemos</div><p>Gestión estratégica y del desempeño en una suite modular, con foco en el sector público colombiano.</p></div><div class="card"><div class="when">ClearPoint Strategy</div><p>Gestión de la estrategia e informes a consejos y concejos.</p></div><div class="card"><div class="when">Spider Impact</div><p>Cuadro de mando integral y gestión del desempeño por indicadores.</p></div><div class="card"><div class="when">ISOTools</div><p>Sistemas de gestión ISO, con un módulo de cuadro de mando integral.</p></div></div>
 </section>
 
 <section>
@@ -321,7 +304,12 @@ header .wrap.nav{max-width:1235px}@media(max-width:1235px){header .nav>nav{displ
 <section>
   <h2>Ejecución de la estrategia, gobierno y supervisión</h2>
   <p>Pulsus Panorama conecta la estrategia del consejo con las cifras que la respaldan, y con el resto de Pulsus a través de Pulsus Platform.</p>
-  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capacidad</th><th scope="col" class="us">El enfoque de Pulsus Panorama</th></tr></thead><tbody><tr><th scope="row">Alineación estratégica</th><td>Un mapa estratégico unido por causa y efecto, y resultados clave que pueden seguir un indicador del cuadro de mando</td></tr><tr><th scope="row">Responsabilidad por unidad</th><td>El cuadro de mando de cada unidad alimenta el del consejo. El acceso se define por unidad, así que una sucursal ve y registra solo sus propias cifras</td></tr><tr><th scope="row">Gobierno de las cifras</th><td>Con las aprobaciones activadas, una cifra solo cuenta cuando la aprueba alguien distinto de quien la registró</td></tr><tr><th scope="row">Cierre del mes</th><td>Un mes cerrado sigue cerrado. Desbloquearlo requiere un motivo, y una corrección es una reexpresión registrada</td></tr><tr><th scope="row">Registro de cambios</th><td>A prueba de manipulaciones: cada registro queda sellado al anterior</td></tr><tr><th scope="row">Previsión</th><td>Proyecciones de cierre de año transparentes y basadas en reglas, con un rango del 80 % y objetivos «¿y si…?»</td></tr><tr><th scope="row">Apetito de riesgo</th><td>Los indicadores fuera del apetito de riesgo se escalan por correo y a un canal de Teams o Slack</td></tr><tr><th scope="row">Informes al consejo</th><td>Un informe al consejo con tu marca, en PDF o PowerPoint, enviado por correo según el calendario que tú definas</td></tr><tr><th scope="row">Desempeño conectado</th><td>Las cifras de Pulsus Quality, Risk y Tech entran tras su aprobación, y las metas de Pulsus Talent pueden vincularse a los objetivos de Panorama</td></tr><tr><th scope="row">Supervisión ejecutiva</th><td>El pulso alimenta la salud operativa en Pulsus Platform</td></tr><tr><th scope="row">Conexiones</th><td>Carga desde Excel o CSV, API REST y webhooks, y un resumen diario en Teams o Slack</td></tr><tr><th scope="row">Idiomas</th><td>Español e inglés</td></tr></tbody></table></div>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capacidad</th><th scope="col" class="us">El enfoque de Pulsus Panorama</th></tr></thead><tbody><tr><th scope="row">Alineación estratégica</th><td>Un mapa estratégico unido por causa y efecto, y resultados clave que pueden seguir un indicador del cuadro de mando</td></tr><tr><th scope="row">Responsabilidad por unidad</th><td>El cuadro de mando de cada unidad alimenta el del consejo. El acceso se define por unidad, así que una sucursal ve y registra solo sus propias cifras</td></tr><tr><th scope="row">Gobierno de las cifras</th><td>Con las aprobaciones activadas, una cifra solo cuenta cuando la aprueba alguien distinto de quien la registró</td></tr><tr><th scope="row">Cierre del mes</th><td>Un mes cerrado sigue cerrado. Desbloquearlo requiere un motivo, y una corrección es una reexpresión registrada</td></tr><tr><th scope="row">Registro de cambios</th><td>A prueba de manipulaciones: cada registro queda sellado al anterior</td></tr><tr><th scope="row">Previsión</th><td>Proyecciones de cierre de año transparentes y basadas en reglas, con un rango del 80 % y objetivos «¿y si…?»</td></tr><tr><th scope="row">Apetito de riesgo</th><td>Los indicadores fuera del apetito de riesgo se escalan por correo y a un canal de Teams o Slack</td></tr><tr><th scope="row">Informes al consejo</th><td>Un informe al consejo con tu marca, en PDF o PowerPoint, enviado por correo según el calendario que tú definas</td></tr><tr><th scope="row">Desempeño conectado</th><td>Las cifras de Pulsus Quality, Risk y Tech entran tras su aprobación, y las metas de Pulsus Talent pueden vincularse a los objetivos de Panorama</td></tr><tr><th scope="row">Supervisión ejecutiva</th><td>El pulso alimenta la salud operativa en Pulsus Platform</td></tr><tr><th scope="row">Conexiones</th><td>Carga desde Excel o CSV, API REST y webhooks, y un resumen diario en Teams o Slack</td></tr><tr><th scope="row">Idiomas</th><td>Español e inglés</td></tr><tr><th scope="row">Parte de una suite, si la quieres</th><td>Pulsus Panorama funciona por sí solo, o con Pulsus Accord para los niveles de servicio. Conectado a Pulsus Platform, su pulso alimenta la salud operativa de tu organización, los indicadores pueden vincularse a cifras aprobadas de Pulsus Quality, Risk y Tech, y las metas de Pulsus Talent pueden vincularse a sus objetivos.</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>De la estrategia al consejo</h2>
+  <ol class="life"><li><span class="n">01</span><b>Estrategia</b><span>Mapa, objetivos y pesos</span></li><li><span class="n">02</span><b>Indicadores</b><span>Responsables y metas, por unidad</span></li><li><span class="n">03</span><b>Cifras</b><span>Registradas por cada unidad, o vinculadas desde Quality, Risk y Tech</span></li><li><span class="n">04</span><b>Aprobación</b><span>Por alguien distinto de quien la registró</span></li><li><span class="n">05</span><b>Puntuación</b><span>Ponderada, en seis bandas, proyectada al cierre del año</span></li><li><span class="n">06</span><b>Consejo</b><span>Mes cerrado e informe al consejo</span></li><li><span class="n">07</span><b>Supervisión</b><span>Alimenta la salud operativa</span></li></ol>
 </section>
 
 <section>
@@ -367,18 +355,6 @@ header .wrap.nav{max-width:1235px}@media(max-width:1235px){header .nav>nav{displ
       <p>Tu cuadro de mando es corto, tiene un solo responsable y llega al consejo pocas veces al año. Cuando se multiplican las unidades, los responsables y los meses, una hoja de cálculo hace cada vez más difícil mostrar cómo se obtuvo una puntuación y quién cambió qué.</p>
     </div>
   </div>
-</section>
-
-<section>
-  <h2>Qué hace diferente a Pulsus Panorama</h2>
-  <ul>
-    <li><strong>Tu cuadro de mando, con tus palabras.</strong> Las perspectivas, los objetivos y los indicadores salen de tu propio cuadro de mando y se conservan tal como están escritos. Tú defines cuánto cuenta cada perspectiva y cada indicador, y la puntuación ponderada muestra su cálculo.</li>
-    <li><strong>El terreno alimenta al consejo.</strong> Departamentos, sucursales, hospitales y campus llevan su propio cuadro de mando de unidad, ven y registran solo sus propias cifras, y suman a la puntuación de la empresa.</li>
-    <li><strong>Mapa estratégico y OKR juntos.</strong> Los objetivos se unen por causa y efecto, las iniciativas muestran su avance, su gasto y sus hitos, y un resultado clave puede seguir un indicador del cuadro de mando para que su cifra se actualice sola.</li>
-    <li><strong>Cifras que puedes respaldar.</strong> Doble control con aprobaciones, meses cerrados que solo se desbloquean con un motivo, reexpresiones registradas y un historial a prueba de manipulaciones de cada cambio. Los datos de cada empresa se guardan por separado y cifrados con sus propias claves.</li>
-    <li><strong>La primera lectura, ya hecha, y en español.</strong> Previsiones de cierre de año con un rango del 80 % y objetivos «¿y si…?», escalado de los indicadores fuera del apetito de riesgo, y un informe al consejo con tu marca, en PDF o PowerPoint, enviado por correo según el calendario que tú definas. Cada persona puede usar la aplicación en español o en inglés.</li>
-    <li><strong>Parte de una suite, si la quieres.</strong> Pulsus Panorama funciona por sí solo, o con Pulsus Accord para los niveles de servicio. Conectado a Pulsus Platform, su pulso alimenta la salud operativa de tu organización, los indicadores pueden vincularse a cifras aprobadas de Pulsus Quality, Risk y Tech, y las metas de Pulsus Talent pueden vincularse a sus objetivos.</li>
-  </ul>
 </section>
 
 <section>

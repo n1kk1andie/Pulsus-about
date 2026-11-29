@@ -180,6 +180,7 @@ header .wrap.nav{max-width:1180px}@media(max-width:1094px){header .nav>nav{displ
 .life li span:last-child{font-size:14px;line-height:1.45}
 @media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
+.hero{grid-template-columns:1fr!important;padding-block:40px 28px}.hero .herotext{max-width:780px}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -189,7 +190,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1094px){header .nav>nav{displ
 <svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
 <main class="wrap">
 
-
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Communiqué vs Quadient Inspire, OpenText Communications, SmartCOMM and Precisely EngageOne</div>
@@ -197,23 +197,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1094px){header .nav>nav{displ
     <p class="lede">Turn a spreadsheet into approved letters on your letterhead, released only by a second person, with every recipient reconciled and a certificate anyone can check. Pulsus Communiqué works with what you have: your own email, post room or print-and-mail account, file drops and archive.</p>
     <div class="cta"><a class="btn primary" href="https://letters.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://demo-letters.pulsus.tech/">Try the demo</a></div>
   </div>
-  <figure class="heroshot"><img src="/sites/communique/assets/p-pulse.webp" fetchpriority="high" alt="Pulsus Communiqué Pulse screen: a print and post batch of 12 letters, prepared, approved and dispatched, reconciled as 9 dispatched, 1 failed, 1 pending and 1 excluded" width="1280" height="783"><figcaption>Pulse in the Pulsus Communiqué demo. Fictional organisation.</figcaption></figure>
-</section>
-
-<div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 3v18"/></svg><b>From spreadsheet to letter</b><span>A CSV or Excel import checked for blanks, bad emails, dates, amounts and duplicates, then one letter per row.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-3 2.2-5 5-5s5 2 5 5M11 20c0-3 2.2-5 5-5s5 2 5 5"/></svg><b>Two people for every release</b><span>A second person approves each batch, campaign and template version. Self-approval is refused.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 14l2 2 3.5-4"/></svg><b>Proof, not assumptions</b><span>Every recipient reconciled, and a certificate anyone can check at /verify.</span></div>
-</div>
-
-<section>
-  <h2>From spreadsheet to proof of sending</h2>
-  <ol class="life"><li><span class="n">01</span><b>Import</b><span>A CSV or Excel file, checked for blanks, bad emails, dates, amounts and duplicates</span></li><li><span class="n">02</span><b>Compose</b><span>One letter per row on your letterhead, from an approved template, signed by the right person</span></li><li><span class="n">03</span><b>Approve</b><span>A second person sees sample letters before approving; self-approval is refused</span></li><li><span class="n">04</span><b>Send</b><span>By email, or as print-ready PDFs for your post room or your own print-and-mail account</span></li><li><span class="n">05</span><b>Reconcile</b><span>Dispatched, failed, pending and excluded always equal the letters intended</span></li><li><span class="n">06</span><b>Prove</b><span>Signed certificates per letter and per batch, checked at /verify</span></li></ol>
-</section>
-
-<section>
-  <h2>Different platforms, different approaches</h2>
-  <div class="grid"><div class="card us"><div class="when">Pulsus Communiqué</div><p>Controlled customer letters for operations teams: approval by a second person, reconciliation of every recipient and verifiable proof of sending.</p></div><div class="card"><div class="when">Quadient Inspire</div><p>Creating, delivering and governing communications across print and digital channels, as SaaS, hybrid or on-premise.</p></div><div class="card"><div class="when">OpenText Communications</div><p>Personalised, compliant communications across many channels for large enterprises, including insurers on Guidewire.</p></div><div class="card"><div class="when">Smart Communications SmartCOMM</div><p>Enterprise-scale customer communications within its Conversation Cloud, connected to core systems such as Salesforce, Guidewire and Duck Creek.</p></div><div class="card"><div class="when">Precisely EngageOne RapidCX</div><p>Cloud-native customer communications for data-intensive, highly regulated industries.</p></div></div>
 </section>
 
 <section>
@@ -305,7 +288,12 @@ header .wrap.nav{max-width:1180px}@media(max-width:1094px){header .nav>nav{displ
 <section>
   <h2>Customer letters, governed</h2>
   <p>Pulsus Communiqué is built to account for every letter, not only to send it.</p>
-  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Communiqué approach</th></tr></thead><tbody><tr><th scope="row">Data quality</th><td>Imports checked for blanks, bad emails, dates, amounts and duplicates before a letter is made</td></tr><tr><th scope="row">Brand and signers</th><td>Your letterhead, signed by the right person, from an approved template</td></tr><tr><th scope="row">Separation of duties</th><td>Maker–checker approval for batches, email campaigns, template versions and letterhead or signer changes; self-approval is refused and the attempt recorded</td></tr><tr><th scope="row">Reconciliation</th><td>Dispatched, failed, pending and excluded always equal the letters intended</td></tr><tr><th scope="row">Evidence-based status</th><td>Status from evidence: accepted by a mail server is not received, posted is not delivered, and nothing is reported as read</td></tr><tr><th scope="row">Verifiable proof</th><td>Signed certificates per letter and per batch, with SHA-256 fingerprints, checked at /verify without showing customer data</td></tr><tr><th scope="row">Audit trail</th><td>Tamper-evident: each audit entry sealed to the one before</td></tr><tr><th scope="row">Printing and posting</th><td>Print-ready PDFs for your post room, or your own Lob, PostGrid, Stannp or ClickSend account. Postage not included</td></tr><tr><th scope="row">Integrations</th><td>A REST API with signed webhooks, SFTP and S3 file drops, and a Power Automate connector</td></tr><tr><th scope="row">Archive</th><td>Delivered to SharePoint, OneDrive, SFTP or S3</td></tr></tbody></table></div>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Communiqué approach</th></tr></thead><tbody><tr><th scope="row">Data quality</th><td>Imports checked for blanks, bad emails, dates, amounts and duplicates before a letter is made</td></tr><tr><th scope="row">Brand and signers</th><td>Your letterhead, signed by the right person, from an approved template</td></tr><tr><th scope="row">Separation of duties</th><td>Maker–checker approval for batches, email campaigns, template versions and letterhead or signer changes; self-approval is refused and the attempt recorded</td></tr><tr><th scope="row">Reconciliation</th><td>Dispatched, failed, pending and excluded always equal the letters intended</td></tr><tr><th scope="row">Evidence-based status</th><td>Status from evidence: accepted by a mail server is not received, posted is not delivered, and nothing is reported as read</td></tr><tr><th scope="row">Verifiable proof</th><td>Signed certificates per letter and per batch, with SHA-256 fingerprints, checked at /verify without showing customer data</td></tr><tr><th scope="row">Audit trail</th><td>Tamper-evident: each audit entry sealed to the one before</td></tr><tr><th scope="row">Printing and posting</th><td>Print-ready PDFs for your post room, or your own Lob, PostGrid, Stannp or ClickSend account. Postage not included</td></tr><tr><th scope="row">Integrations</th><td>A REST API with signed webhooks, SFTP and S3 file drops, and a Power Automate connector</td></tr><tr><th scope="row">Archive</th><td>Delivered to SharePoint, OneDrive, SFTP or S3</td></tr><tr><th scope="row">Part of a suite, if you want it</th><td>Pulsus Communiqué works on its own. It signs in with your Pulsus account, with your team, roles and plan kept alongside the other Pulsus applications you run.</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>From spreadsheet to proof of sending</h2>
+  <ol class="life"><li><span class="n">01</span><b>Import</b><span>A CSV or Excel file, checked for blanks, bad emails, dates, amounts and duplicates</span></li><li><span class="n">02</span><b>Compose</b><span>One letter per row on your letterhead, from an approved template, signed by the right person</span></li><li><span class="n">03</span><b>Approve</b><span>A second person sees sample letters before approving; self-approval is refused</span></li><li><span class="n">04</span><b>Send</b><span>By email, or as print-ready PDFs for your post room or your own print-and-mail account</span></li><li><span class="n">05</span><b>Reconcile</b><span>Dispatched, failed, pending and excluded always equal the letters intended</span></li><li><span class="n">06</span><b>Prove</b><span>Signed certificates per letter and per batch, checked at /verify</span></li></ol>
 </section>
 
 <section>
@@ -351,18 +339,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1094px){header .nav>nav{displ
       <p>You send a few letters a month and one person writes, checks and posts them. Once volumes, templates and people multiply, a mail merge makes it increasingly difficult to show who approved what, and what was sent.</p>
     </div>
   </div>
-</section>
-
-<section>
-  <h2>What makes Pulsus Communiqué different</h2>
-  <ul>
-    <li><strong>From spreadsheet to letter in one controlled flow.</strong> Import a CSV or Excel file, let the checks catch blanks, bad emails, dates, amounts and duplicates, and produce one letter per row on your letterhead, signed by the right person, from an approved template.</li>
-    <li><strong>Nobody approves their own work.</strong> Maker–checker approval covers batches, email campaigns and template versions. The server refuses self-approval and records the attempt, and every action goes into a tamper-evident audit trail, each entry sealed to the one before.</li>
-    <li><strong>It says only what the evidence shows.</strong> Accepted by a mail server is not received; posted is not delivered. There is no tracking pixel, and no letter is ever reported as read.</li>
-    <li><strong>Certificates anyone can check.</strong> Signed certificates per letter and per batch, with SHA-256 fingerprints, checked at /verify without showing any customer data.</li>
-    <li><strong>Works with what you have.</strong> A REST API with signed webhooks, file drops on your own SFTP server or S3 bucket, a Power Automate connector, print-ready PDFs for your post room or your own Lob, PostGrid, Stannp or ClickSend account (postage not included), and an archive delivered to SharePoint, OneDrive, SFTP or S3.</li>
-    <li><strong>Part of a suite, if you want it.</strong> Pulsus Communiqué works on its own. It signs in with your Pulsus account, with your team, roles and plan kept alongside the other Pulsus applications you run.</li>
-  </ul>
 </section>
 
 <section>

@@ -183,6 +183,7 @@ header .wrap.nav{max-width:1180px}@media(max-width:1030px){header .nav>nav{displ
 .life li span:last-child{font-size:14px;line-height:1.45}
 @media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
+.hero{grid-template-columns:1fr!important;padding-block:40px 28px}.hero .herotext{max-width:780px}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -192,7 +193,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1030px){header .nav>nav{displ
 <svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
 <main class="wrap">
 
-
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Quality vs SafetyCulture, GoAudits, Ideagen Quality Management and Octave Reliance</div>
@@ -200,28 +200,8 @@ header .wrap.nav{max-width:1180px}@media(max-width:1030px){header .nav>nav{displ
     <p class="lede">See what was checked at every site, what fell short, what was fixed and what keeps coming back. Pulsus Quality follows each finding from a review on a phone to an independently verified fix, and imports your sites, people and open actions from Excel or CSV.</p>
     <div class="cta"><a class="btn primary" href="https://quality.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=quality&amp;next=https%3A%2F%2Fdemo-quality.pulsus.tech%2F">Try the demo</a></div>
   </div>
-  <figure class="heroshot"><img src="/sites/quality/assets/q-pulse.webp" fetchpriority="high" alt="Pulsus Quality Pulse screen: defect, resolution and recurring rates across six branches" width="1280" height="768"><figcaption>The Pulse in the Pulsus Quality demo. Fictional organisation.</figcaption></figure>
 </section>
 
-<div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10 6h4M9.5 12l2 2 3.5-4"/></svg><b>Reviews on a phone</b><span>Saved on the device as inspectors type, then approved by someone else.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><b>Fixes are proven, not claimed</b><span>Nobody approves their own review, and someone independent verifies every action.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/><path d="M12 8v4l2.5 2"/></svg><b>Repeat defects surface</b><span>Recurring issues are detected and traced to the process area behind them.</span></div>
-</div>
-<section>
-  <h2>From inspection to measurable improvement</h2>
-  <ol class="life"><li><span class="n">01</span><b>Inspect</b><span>On a phone, against your own checklist</span></li><li><span class="n">02</span><b>Approve</b><span>A supervisor who did not carry it out approves or returns it</span></li><li><span class="n">03</span><b>Act</b><span>A corrective action with a root cause, an owner and a due date</span></li><li><span class="n">04</span><b>Verify</b><span>Someone who did not raise, own or submit it checks the fix</span></li><li><span class="n">05</span><b>Recheck</b><span>A later inspection shows whether the fix held</span></li><li><span class="n">06</span><b>Improve</b><span>Defect, resolution and recurring rates, and Operational Health in Pulsus Platform</span></li></ol>
-</section>
-<section>
-  <h2>Different platforms, different approaches</h2>
-  <div class="grid three">
-    <div class="card us"><div class="when">Pulsus Quality</div><p>Inspections, corrective action and independent verification across every site, with recurring defects in plain view.</p></div>
-    <div class="card"><div class="when">SafetyCulture</div><p>Mobile inspections and frontline operations: checklists, issues, assets and training.</p></div>
-    <div class="card"><div class="when">GoAudits</div><p>Checklist audits and inspections across many locations, with photos, signatures and instant reports.</p></div>
-    <div class="card"><div class="when">Ideagen Quality Management</div><p>A quality management system for regulated industries: document control, CAPA, audits and supplier quality.</p></div>
-    <div class="card"><div class="when">Octave Reliance</div><p>A configurable enterprise quality management system, connected to ERP, PLM and other business systems.</p></div>
-  </div>
-</section>
 <section>
   <h2>Side by side</h2>
   <p class="meta">For government, healthcare, banks and financial services, higher education and other multi-site organisations. Competitor details checked November 2026; the sources for each competitor are numbered under its name and listed at the end.</p>
@@ -301,6 +281,17 @@ header .wrap.nav{max-width:1180px}@media(max-width:1030px){header .nav>nav{displ
 </section>
 
 <section>
+  <h2>Quality governance across every site</h2>
+  <p>Other platforms also run inspections and corrective actions. What sets Pulsus Quality apart is that every review and every fix is checked by someone other than the person who made it, and that what keeps coming back is found for you.</p>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Quality approach</th></tr></thead><tbody><tr><th scope="row">Inspections</th><td>Any published checklist, on a phone, with photos, signatures and a live score</td></tr><tr><th scope="row">Approval</th><td>A supervisor who did not carry out the review approves or returns it before it counts</td></tr><tr><th scope="row">Corrective and preventive action</th><td>An owner, a due date, a root cause (5 whys and fishbone) and evidence</td></tr><tr><th scope="row">Independent verification</th><td>Whoever raised, owns or submitted an action cannot verify it, whatever roles they hold</td></tr><tr><th scope="row">Effectiveness</th><td>The failed question passing on a later inspection; a finding that fails again reopens its action</td></tr><tr><th scope="row">Recurring issues</th><td>Detected and traced to the process area behind them</td></tr><tr><th scope="row">Site risk</th><td>A score per site from weighted drivers, setting how often each site is visited</td></tr><tr><th scope="row">Reported issues</th><td>Anyone reports from a site's QR poster or link, on a phone, with no sign-in or app</td></tr><tr><th scope="row">Record of changes</th><td>Tamper-evident: each entry sealed to the one before</td></tr><tr><th scope="row">Executive oversight</th><td>Executive report printable to PDF, committee report in PDF and Excel, and Operational Health in Pulsus Platform</td></tr><tr><th scope="row">Part of a suite, if you want it</th><td>Pulsus Quality works on its own. With Pulsus Risk it forms Pulsus Assurance, and connected to Pulsus Platform it feeds your organisation's Operational Health.</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>From inspection to measurable improvement</h2>
+  <ol class="life"><li><span class="n">01</span><b>Inspect</b><span>On a phone, against your own checklist</span></li><li><span class="n">02</span><b>Approve</b><span>A supervisor who did not carry it out approves or returns it</span></li><li><span class="n">03</span><b>Act</b><span>A corrective action with a root cause, an owner and a due date</span></li><li><span class="n">04</span><b>Verify</b><span>Someone who did not raise, own or submit it checks the fix</span></li><li><span class="n">05</span><b>Recheck</b><span>A later inspection shows whether the fix held</span></li><li><span class="n">06</span><b>Improve</b><span>Defect, resolution and recurring rates, and Operational Health in Pulsus Platform</span></li></ol>
+</section>
+
+<section>
   <div class="owners">
     <h2>Built for every site, not only the quality team.</h2>
     <p><b>Inspectors work on a phone.</b>A review is saved on the device as they type, then goes to an approval queue. Nothing reaches the dashboards until someone else approves it.</p>
@@ -315,11 +306,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1030px){header .nav>nav{displ
   <p class="meta">Screens from the Pulsus Quality demo. The organisation and people are fictional.</p>
 </section>
 
-<section>
-  <h2>Quality governance across every site</h2>
-  <p>Other platforms also run inspections and corrective actions. What sets Pulsus Quality apart is that every review and every fix is checked by someone other than the person who made it, and that what keeps coming back is found for you.</p>
-  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Quality approach</th></tr></thead><tbody><tr><th scope="row">Inspections</th><td>Any published checklist, on a phone, with photos, signatures and a live score</td></tr><tr><th scope="row">Approval</th><td>A supervisor who did not carry out the review approves or returns it before it counts</td></tr><tr><th scope="row">Corrective and preventive action</th><td>An owner, a due date, a root cause (5 whys and fishbone) and evidence</td></tr><tr><th scope="row">Independent verification</th><td>Whoever raised, owns or submitted an action cannot verify it, whatever roles they hold</td></tr><tr><th scope="row">Effectiveness</th><td>The failed question passing on a later inspection; a finding that fails again reopens its action</td></tr><tr><th scope="row">Recurring issues</th><td>Detected and traced to the process area behind them</td></tr><tr><th scope="row">Site risk</th><td>A score per site from weighted drivers, setting how often each site is visited</td></tr><tr><th scope="row">Reported issues</th><td>Anyone reports from a site's QR poster or link, on a phone, with no sign-in or app</td></tr><tr><th scope="row">Record of changes</th><td>Tamper-evident: each entry sealed to the one before</td></tr><tr><th scope="row">Executive oversight</th><td>Executive report printable to PDF, committee report in PDF and Excel, and Operational Health in Pulsus Platform</td></tr></tbody></table></div>
-</section>
 <section>
   <h2>Which to choose, and when</h2>
   <div class="grid">
@@ -348,18 +334,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1030px){header .nav>nav{displ
       <p>You have a few sites, one reviewer and short checklists. Once findings, owners and sites multiply, a spreadsheet makes it increasingly difficult to establish what was fixed, who checked it and what keeps coming back.</p>
     </div>
   </div>
-</section>
-
-<section>
-  <h2>What makes Pulsus Quality different</h2>
-  <ul>
-    <li><strong>Maker and checker, enforced.</strong> Nobody approves their own review. The person who raised an action, submitted it or owns it cannot verify it, whatever roles they hold.</li>
-    <li><strong>Three rates, one view.</strong> The defect rate, the share of defects resolved and the share that keep recurring, for every site and process area, month by month.</li>
-    <li><strong>The first read, done for you.</strong> A watchlist ranks where to focus, the resolution gap shows what was found against what was fixed, and recurring issues are detected and traced to the process behind them.</li>
-    <li><strong>Your standards, not ours.</strong> Each organisation sets up its own sites, process areas and Operational Standard scorecard, and the wording follows the sector you choose: government, healthcare, banking, higher education or general.</li>
-    <li><strong>A history you can trust.</strong> Every review and action keeps its trail, with who and when, in a tamper-evident history. Staff can sign in with Microsoft.</li>
-    <li><strong>Part of a suite, if you want it.</strong> Pulsus Quality works on its own. With Pulsus Risk it forms Pulsus Assurance, and connected to Pulsus Platform it feeds your organisation's Operational Health.</li>
-  </ul>
 </section>
 
 <section>

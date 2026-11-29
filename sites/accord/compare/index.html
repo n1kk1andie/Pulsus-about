@@ -186,6 +186,7 @@ header .wrap.nav{max-width:1180px}@media(max-width:1125px){header .nav>nav{displ
 .life li span:last-child{font-size:14px;line-height:1.45}
 @media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
+.hero{grid-template-columns:1fr!important;padding-block:40px 28px}.hero .herotext{max-width:780px}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -195,7 +196,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1125px){header .nav>nav{displ
 <svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
 <main class="wrap">
 
-
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Accord vs ServiceNow, Freshservice, Sirion (formerly SirionLabs) and Gatekeeper</div>
@@ -203,28 +203,8 @@ header .wrap.nav{max-width:1180px}@media(max-width:1125px){header .nav>nav{displ
     <p class="lede">See, month by month, which promises your departments kept, to each other, to customers and from suppliers, and which keep breaking. Each result has an owner and someone else approves it, and Pulsus Accord starts from the spreadsheet you keep today.</p>
     <div class="cta"><a class="btn primary" href="https://stats.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=accord&amp;next=https%3A%2F%2Fdemo-stats.pulsus.tech%2F">Try the demo</a></div>
   </div>
-  <figure class="heroshot"><img src="/sites/accord/assets/pulse-jul-desk.webp" fetchpriority="high" alt="Pulsus Accord Pulse for July 2026: 11 of 19 standards met, attainment 57.9%, department scores and the needs-attention list" width="1100" height="774"><figcaption>Pulse in the Pulsus Accord demo. Fictional organisation.</figcaption></figure>
 </section>
 
-<div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M8.5 15l2.5 2 4.5-4"/></svg><b>One result a month</b><span>Met or not met, "X of Y on time", or a single figure. No ticket timers needed.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 19c0-3 2.2-5 5-5s5 2 5 5M13.5 17.5l2 2 4-4"/></svg><b>Someone else approves it</b><span>Nobody approves a result they entered or submitted, and every change is kept.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/><path d="M12 8v4l2.5 2"/></svg><b>What keeps breaking</b><span>Standards below target several months running, found for you and reported.</span></div>
-</div>
-<section>
-  <h2>From promise to Operational Health</h2>
-  <ol class="life"><li><span class="n">01</span><b>Promise</b><span>A standard in your own words, with an owner, a provider and a recipient</span></li><li><span class="n">02</span><b>Target</b><span>Dated, so each month keeps the target it had</span></li><li><span class="n">03</span><b>Enter</b><span>The owner enters the month's result, on a desk or a phone</span></li><li><span class="n">04</span><b>Approve</b><span>Someone else approves it, or returns it with a note</span></li><li><span class="n">05</span><b>Judge</b><span>Attainment from approved results only</span></li><li><span class="n">06</span><b>Report</b><span>Recurring shortfalls, three reports, and Operational Health in Pulsus Platform</span></li></ol>
-</section>
-<section>
-  <h2>Different platforms, different approaches</h2>
-  <div class="grid three">
-    <div class="card us"><div class="when">Pulsus Accord</div><p>Service-level governance: every promise between departments, to customers and from suppliers, with one approved result a month.</p></div>
-    <div class="card"><div class="when">ServiceNow</div><p>Service level management within IT service management, with timers on tasks and warnings before a breach.</p></div>
-    <div class="card"><div class="when">Freshservice</div><p>A service desk with SLA and OLA policies on tickets and tasks, and escalations.</p></div>
-    <div class="card"><div class="when">Sirion</div><p>Contract lifecycle management for large contract portfolios, with service levels and credits tracked against the contract.</p></div>
-    <div class="card"><div class="when">Gatekeeper</div><p>Vendor and contract lifecycle management, with supplier scorecards and performance reviews.</p></div>
-  </div>
-</section>
 <section>
   <h2>Side by side</h2>
   <p class="meta">For government bodies, hospitals, banks, universities and any organisation that runs on promises between teams. Competitor details checked November 2026; the sources for each competitor are numbered under its name and listed at the end.</p>
@@ -296,6 +276,17 @@ header .wrap.nav{max-width:1180px}@media(max-width:1125px){header .nav>nav{displ
 </section>
 
 <section>
+  <h2>Service-level governance, month by month</h2>
+  <p>Other platforms also track service levels, on tickets or in contracts. What sets Pulsus Accord apart is that it holds every kind of promise an organisation makes, with a named owner and an approved result each month.</p>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Accord approach</th></tr></thead><tbody><tr><th scope="row">Kinds of promise</th><td>Internal standards, agreements between departments, customer commitments and supplier commitments</td></tr><tr><th scope="row">Monthly result</th><td>Met or not met, "X of Y on time", or a single figure</td></tr><tr><th scope="row">Dated targets</th><td>Each month judged against the target in force that month</td></tr><tr><th scope="row">Approval</th><td>Draft, submitted, then approved or returned with a note. Nobody approves a result they entered or submitted.</td></tr><tr><th scope="row">Results not entered</th><td>Shown as Missing, then Submission overdue. Never counted as a miss.</td></tr><tr><th scope="row">Attainment</th><td>Standards met ÷ standards with an approved result, with coverage beside it</td></tr><tr><th scope="row">Recurring shortfalls</th><td>Standards below target several months running, found for you</td></tr><tr><th scope="row">Record of changes</th><td>Tamper-evident: each entry sealed to the one before</td></tr><tr><th scope="row">Reports</th><td>The monthly service-level report, the standards register and the recurring-shortfall report, in PDF and Excel</td></tr><tr><th scope="row">Executive oversight</th><td>Feeds Operational Health in Pulsus Platform; also available in a bundle with Pulsus Panorama</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>From promise to Operational Health</h2>
+  <ol class="life"><li><span class="n">01</span><b>Promise</b><span>A standard in your own words, with an owner, a provider and a recipient</span></li><li><span class="n">02</span><b>Target</b><span>Dated, so each month keeps the target it had</span></li><li><span class="n">03</span><b>Enter</b><span>The owner enters the month's result, on a desk or a phone</span></li><li><span class="n">04</span><b>Approve</b><span>Someone else approves it, or returns it with a note</span></li><li><span class="n">05</span><b>Judge</b><span>Attainment from approved results only</span></li><li><span class="n">06</span><b>Report</b><span>Recurring shortfalls, three reports, and Operational Health in Pulsus Platform</span></li></ol>
+</section>
+
+<section>
   <div class="owners">
     <h2>Built for the monthly reading, not the ticket timer.</h2>
     <p><b>Promises in your own words.</b>"Complaints answered within 5 working days." Each standard has an owner, a provider, a recipient and a dated target, so earlier months keep the target they had.</p>
@@ -310,11 +301,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1125px){header .nav>nav{displ
   <p class="meta">Screens from the Pulsus Accord demo. The organisation and people are fictional.</p>
 </section>
 
-<section>
-  <h2>Service-level governance, month by month</h2>
-  <p>Other platforms also track service levels, on tickets or in contracts. What sets Pulsus Accord apart is that it holds every kind of promise an organisation makes, with a named owner and an approved result each month.</p>
-  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Accord approach</th></tr></thead><tbody><tr><th scope="row">Kinds of promise</th><td>Internal standards, agreements between departments, customer commitments and supplier commitments</td></tr><tr><th scope="row">Monthly result</th><td>Met or not met, "X of Y on time", or a single figure</td></tr><tr><th scope="row">Dated targets</th><td>Each month judged against the target in force that month</td></tr><tr><th scope="row">Approval</th><td>Draft, submitted, then approved or returned with a note. Nobody approves a result they entered or submitted.</td></tr><tr><th scope="row">Results not entered</th><td>Shown as Missing, then Submission overdue. Never counted as a miss.</td></tr><tr><th scope="row">Attainment</th><td>Standards met ÷ standards with an approved result, with coverage beside it</td></tr><tr><th scope="row">Recurring shortfalls</th><td>Standards below target several months running, found for you</td></tr><tr><th scope="row">Record of changes</th><td>Tamper-evident: each entry sealed to the one before</td></tr><tr><th scope="row">Reports</th><td>The monthly service-level report, the standards register and the recurring-shortfall report, in PDF and Excel</td></tr><tr><th scope="row">Executive oversight</th><td>Feeds Operational Health in Pulsus Platform; also available in a bundle with Pulsus Panorama</td></tr></tbody></table></div>
-</section>
 <section>
   <h2>Which to choose, and when</h2>
   <div class="grid">
@@ -343,18 +329,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1125px){header .nav>nav{displ
       <p>You keep a handful of standards and one person reports them. Once owners and months multiply, it becomes difficult to show who entered a figure, who checked it, and which promise keeps breaking.</p>
     </div>
   </div>
-</section>
-
-<section>
-  <h2>What makes Pulsus Accord different</h2>
-  <ul>
-    <li><strong>Every kind of promise in one place.</strong> Internal standards, agreements between departments, customer commitments and supplier commitments, each with a provider, a recipient and an owner.</li>
-    <li><strong>Only what you already know.</strong> A month's result is met or not met, "X of Y on time", or a single figure. There is no ticket system to connect and nothing to time.</li>
-    <li><strong>Maker and checker, built in.</strong> Results go from draft to submitted to approved, or are returned with a note. Nobody approves their own, and every change goes into a tamper-evident history.</li>
-    <li><strong>Silence is not success, nor failure.</strong> A result never entered shows as Missing, then Submission overdue. Only approved results count towards attainment, and targets are dated, so each month is judged against the target in force then.</li>
-    <li><strong>The shortfalls that keep coming back.</strong> Accord finds standards below target several months running, shows every department on six bands, and produces three reports in PDF and Excel: the monthly service-level report, the standards register and the recurring-shortfall report.</li>
-    <li><strong>Your sector's starting point.</strong> Starter accords for government, healthcare, banking, higher education and general use, or import the spreadsheet you keep today. Connected to Pulsus Platform, the month's reading feeds your organisation's Operational Health.</li>
-  </ul>
 </section>
 
 <section>

@@ -195,6 +195,7 @@ header .wrap.nav{max-width:1180px}@media(max-width:1146px){header .nav>nav{displ
 .life li span:last-child{font-size:14px;line-height:1.45}
 @media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
+.hero{grid-template-columns:1fr!important;padding-block:40px 28px}.hero .herotext{max-width:780px}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -205,7 +206,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1146px){header .nav>nav{displ
 <svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
 <main class="wrap">
 
-
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Panorama vs ClearPoint Strategy, Spider Impact, Envisio and Cascade</div>
@@ -213,23 +213,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1146px){header .nav>nav{displ
     <p class="lede">Pulsus Panorama scores the board's strategy map from the figures each department, branch, hospital or campus enters for itself, and shows how every score was reached. It works alongside the spreadsheets and systems you already have: upload your scorecard from Excel, or connect through the REST API.</p>
     <div class="cta"><a class="btn primary" href="https://panorama.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=panorama&amp;next=https%3A%2F%2Fdemo-panorama.pulsus.tech%2F">Try the demo</a></div>
   </div>
-  <figure class="heroshot"><img src="/sites/panorama/assets/p-strategy.webp" fetchpriority="high" alt="Pulsus Panorama strategy map: six objectives across Financial, Customer, Process and Learning &amp; Growth, linked by cause and effect, each with its score, measures and initiatives" width="1040" height="640"><figcaption>The strategy map in the Pulsus Panorama demo. Fictional organisation.</figcaption></figure>
-</section>
-
-<div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M12 9H6v4M12 9h6v4M4 13h4v4H4zM10 13h4v4h-4zM16 13h4v4h-4z"/><path d="M12 9v4"/></svg><b>Strategy execution</b><span>A strategy map linked by cause and effect, with OKRs and initiatives that show progress, spend and milestones.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/></svg><b>Performance accountability</b><span>Every unit enters its own figures, and with approvals on, a figure counts only once someone else approves it.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M7 16V10M12 16V6M17 16v-4"/></svg><b>Board oversight</b><span>One weighted score in six bands, year-end forecasts and a board pack on the schedule you set.</span></div>
-</div>
-
-<section>
-  <h2>From strategy to the board</h2>
-  <ol class="life"><li><span class="n">01</span><b>Strategy</b><span>Map, objectives and weights</span></li><li><span class="n">02</span><b>Measures</b><span>Owners and targets, by unit</span></li><li><span class="n">03</span><b>Figures</b><span>Entered by each unit, or linked from Quality, Risk and Tech</span></li><li><span class="n">04</span><b>Approval</b><span>By someone other than the maker</span></li><li><span class="n">05</span><b>Score</b><span>Weighted, in six bands, forecast to year end</span></li><li><span class="n">06</span><b>Board</b><span>Locked month and board pack</span></li><li><span class="n">07</span><b>Oversight</b><span>Feeds Operational Health</span></li></ol>
-</section>
-
-<section>
-  <h2>Different platforms, different approaches</h2>
-  <div class="grid"><div class="card us"><div class="when">Pulsus Panorama</div><p>Strategy execution, with figures owned and approved by every unit.</p></div><div class="card"><div class="when">ClearPoint Strategy</div><p>Strategy management and reporting to boards and councils.</p></div><div class="card"><div class="when">Spider Impact</div><p>Balanced scorecard and KPI performance management.</p></div><div class="card"><div class="when">Envisio</div><p>Strategic planning and performance for local government.</p></div><div class="card"><div class="when">Cascade</div><p>Strategy planning and execution across teams and frameworks.</p></div></div>
 </section>
 
 <section>
@@ -313,7 +296,12 @@ header .wrap.nav{max-width:1180px}@media(max-width:1146px){header .nav>nav{displ
 <section>
   <h2>Strategy execution, governance and oversight</h2>
   <p>Pulsus Panorama connects the board's strategy to the figures behind it, and to the rest of Pulsus through Pulsus Platform.</p>
-  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Panorama approach</th></tr></thead><tbody><tr><th scope="row">Strategic alignment</th><td>A strategy map linked by cause and effect, and key results that can follow a scorecard measure</td></tr><tr><th scope="row">Unit accountability</th><td>Each unit's scorecard feeds the board's. Access is set by unit, so a branch sees and enters only its own figures</td></tr><tr><th scope="row">Figure governance</th><td>With approvals on, a figure counts only once someone other than its maker approves it</td></tr><tr><th scope="row">Month-end control</th><td>A locked month stays locked. Unlocking needs a reason; a correction is a recorded restatement</td></tr><tr><th scope="row">Record of changes</th><td>Tamper-evident: each entry sealed to the one before</td></tr><tr><th scope="row">Forecasting</th><td>Transparent, rules-based year-end projections with an 80% range and what-if targets</td></tr><tr><th scope="row">Risk appetite</th><td>Measures outside appetite escalated by email and to a Teams or Slack channel</td></tr><tr><th scope="row">Board reporting</th><td>A branded board pack as PDF or PowerPoint, emailed on the schedule you set</td></tr><tr><th scope="row">Connected performance</th><td>Figures from Pulsus Quality, Risk and Tech enter after approval; Pulsus Talent goals can link to Panorama objectives</td></tr><tr><th scope="row">Executive oversight</th><td>The pulse feeds Operational Health in Pulsus Platform</td></tr><tr><th scope="row">Languages</th><td>English and Spanish</td></tr></tbody></table></div>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Panorama approach</th></tr></thead><tbody><tr><th scope="row">Strategic alignment</th><td>A strategy map linked by cause and effect, and key results that can follow a scorecard measure</td></tr><tr><th scope="row">Unit accountability</th><td>Each unit's scorecard feeds the board's. Access is set by unit, so a branch sees and enters only its own figures</td></tr><tr><th scope="row">Figure governance</th><td>With approvals on, a figure counts only once someone other than its maker approves it</td></tr><tr><th scope="row">Month-end control</th><td>A locked month stays locked. Unlocking needs a reason; a correction is a recorded restatement</td></tr><tr><th scope="row">Record of changes</th><td>Tamper-evident: each entry sealed to the one before</td></tr><tr><th scope="row">Forecasting</th><td>Transparent, rules-based year-end projections with an 80% range and what-if targets</td></tr><tr><th scope="row">Risk appetite</th><td>Measures outside appetite escalated by email and to a Teams or Slack channel</td></tr><tr><th scope="row">Board reporting</th><td>A branded board pack as PDF or PowerPoint, emailed on the schedule you set</td></tr><tr><th scope="row">Connected performance</th><td>Figures from Pulsus Quality, Risk and Tech enter after approval; Pulsus Talent goals can link to Panorama objectives</td></tr><tr><th scope="row">Executive oversight</th><td>The pulse feeds Operational Health in Pulsus Platform</td></tr><tr><th scope="row">Languages</th><td>English and Spanish</td></tr><tr><th scope="row">Part of a suite, if you want it</th><td>Pulsus Panorama works on its own, or with Pulsus Accord for service levels. Connected to Pulsus Platform, its pulse feeds your organisation's Operational Health, measures can be linked to approved figures from Pulsus Quality, Risk and Tech, and Pulsus Talent goals can be linked to its objectives.</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>From strategy to the board</h2>
+  <ol class="life"><li><span class="n">01</span><b>Strategy</b><span>Map, objectives and weights</span></li><li><span class="n">02</span><b>Measures</b><span>Owners and targets, by unit</span></li><li><span class="n">03</span><b>Figures</b><span>Entered by each unit, or linked from Quality, Risk and Tech</span></li><li><span class="n">04</span><b>Approval</b><span>By someone other than the maker</span></li><li><span class="n">05</span><b>Score</b><span>Weighted, in six bands, forecast to year end</span></li><li><span class="n">06</span><b>Board</b><span>Locked month and board pack</span></li><li><span class="n">07</span><b>Oversight</b><span>Feeds Operational Health</span></li></ol>
 </section>
 
 <section>
@@ -359,18 +347,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1146px){header .nav>nav{displ
       <p>Your scorecard is short, has one owner and goes to the board a few times a year. Once units, owners and months multiply, a spreadsheet makes it increasingly difficult to show how a score was reached, and who changed what.</p>
     </div>
   </div>
-</section>
-
-<section>
-  <h2>What makes Pulsus Panorama different</h2>
-  <ul>
-    <li><strong>Your scorecard, in your words.</strong> Perspectives, objectives and measures come from your own scorecard and are kept exactly as written. You set how much each perspective and measure counts, and the weighted score shows its working.</li>
-    <li><strong>The floor feeds the board.</strong> Departments, branches, hospitals and campuses run their own unit scorecards, see and enter only their own figures, and roll up into the company's score.</li>
-    <li><strong>Strategy map and OKRs together.</strong> Objectives are linked by cause and effect, initiatives show progress, spend and milestones, and a key result can follow a scorecard measure so its figure updates itself.</li>
-    <li><strong>Figures you can stand behind.</strong> Maker and checker approvals, locked months that need a reason to unlock, recorded restatements and a tamper-evident history of every change. Each company's data is kept apart and encrypted with its own keys.</li>
-    <li><strong>A first read, done for you.</strong> Year-end forecasts with an 80% range and what-if targets, measures outside risk appetite escalated, and a branded board pack as PDF or PowerPoint, emailed on the schedule you set.</li>
-    <li><strong>Part of a suite, if you want it.</strong> Pulsus Panorama works on its own, or with Pulsus Accord for service levels. Connected to Pulsus Platform, its pulse feeds your organisation's Operational Health, measures can be linked to approved figures from Pulsus Quality, Risk and Tech, and Pulsus Talent goals can be linked to its objectives.</li>
-  </ul>
 </section>
 
 <section>

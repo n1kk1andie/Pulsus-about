@@ -181,6 +181,7 @@ header .wrap.nav{max-width:1180px}@media(max-width:1084px){header .nav>nav{displ
 .life li span:last-child{font-size:14px;line-height:1.45}
 @media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
+.hero{grid-template-columns:1fr!important;padding-block:40px 28px}.hero .herotext{max-width:780px}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -190,7 +191,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1084px){header .nav>nav{displ
 <svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
 <main class="wrap">
 
-
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Cash vs Diebold Nixdorf, NCR Atleos, Fiserv and Glory</div>
@@ -198,23 +198,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1084px){header .nav>nav{displ
     <p class="lede">See every till, vault, ATM and cash order in one live position, reconcile each count against the books, and give every break an owner and a second person to close it. Pulsus Cash reads the reports your core banking system already produces, rather than replacing it.</p>
     <div class="cta"><a class="btn primary" href="https://cash.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=cash&amp;next=https%3A%2F%2Fdemo-cash.pulsus.tech%2F">Try the demo</a></div>
   </div>
-  <figure class="heroshot"><img src="/sites/cash/assets/p-pulse.webp" fetchpriority="high" alt="Pulsus Cash Pulse screen: cash in hand across six branches and two ATMs, with the reporting status for the business day" width="1280" height="768"><figcaption>Pulse in the Pulsus Cash demo. Fictional institution.</figcaption></figure>
-</section>
-
-<div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><path d="M9 3v18"/></svg><b>Three-way reconciliation</b><span>Counted cash against the teller ledger and the branch control account, so a break can be named, not only found.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-3 2.2-5 5-5s5 2 5 5M11 20c0-3 2.2-5 5-5s5 2 5 5"/></svg><b>Accountable exceptions</b><span>The branch explains a variance; someone else closes it. Open items age in working days and escalate.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 16V9M12 16V5M17 16v-4"/></svg><b>Days of cash</b><span>Each branch and ATM projected towards its threshold, with cash orders from request to delivery.</span></div>
-</div>
-
-<section>
-  <h2>From the till count to Treasury</h2>
-  <ol class="life"><li><span class="n">01</span><b>Count</b><span>Tellers file closing counts on one daily sheet before the cut-off</span></li><li><span class="n">02</span><b>Reconcile</b><span>Counted cash against the teller ledger and the branch control account</span></li><li><span class="n">03</span><b>Explain</b><span>The branch explains each variance, citing vault movements already recorded</span></li><li><span class="n">04</span><b>Review</b><span>A reviewer closes it or sends it back; never the one who explained it</span></li><li><span class="n">05</span><b>Replenish</b><span>Days of cash drive requests, approvals and cash orders</span></li><li><span class="n">06</span><b>Operational Health</b><span>The cash position feeds Operational Health in Pulsus Platform</span></li></ol>
-</section>
-
-<section>
-  <h2>Different platforms, different approaches</h2>
-  <div class="grid"><div class="card us"><div class="when">Pulsus Cash</div><p>Branch cash control and daily reconciliation, with accountable exceptions, connected to Treasury planning and to Operational Health.</p></div><div class="card"><div class="when">Diebold Nixdorf</div><p>Optimising the whole cash cycle, from cash points to the cash centre, in modules.</p></div><div class="card"><div class="when">NCR Atleos</div><p>Cash forecasting and optimisation across ATMs, branch counters, vaults and cash in transit, delivered as SaaS.</p></div><div class="card"><div class="when">Fiserv</div><p>Currency forecasting and centralised ordering, routed to vault operations and armoured carriers, with a managed-service option.</p></div><div class="card"><div class="when">Glory</div><p>Teller automation with cash recyclers, connecting and monitoring devices across branches.</p></div></div>
 </section>
 
 <section>
@@ -298,7 +281,12 @@ header .wrap.nav{max-width:1180px}@media(max-width:1084px){header .nav>nav{displ
 <section>
   <h2>Branch cash, governed</h2>
   <p>Pulsus Cash is built to account for branch cash every day, not only to forecast it.</p>
-  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Cash approach</th></tr></thead><tbody><tr><th scope="row">Daily position</th><td>Tills, vaults, ATMs and cash in transit for the business day</td></tr><tr><th scope="row">Reporting completeness</th><td>A reporting status for the day; a branch that never filed reads not filed, never zero</td></tr><tr><th scope="row">Three-way reconciliation</th><td>Counted cash against the core system's Teller Cash Report, the teller ledger and the branch control account</td></tr><tr><th scope="row">Accountability</th><td>Variances, late entries and missing sheets become exceptions that age in working days and escalate from the first level to the second</td></tr><tr><th scope="row">Independent review</th><td>The server refuses self-closure, and an owner override needs a reason on the record</td></tr><tr><th scope="row">Days of cash</th><td>Each branch towards its replenish threshold, each ATM as cash on board over average daily dispense</td></tr><tr><th scope="row">Cash orders</th><td>Branches request, Treasury approves and schedules; the forecast keeps committed orders apart from expected demand</td></tr><tr><th scope="row">Coverage</th><td>Foreign currency and cash services for corporate clients, beside the branch network</td></tr><tr><th scope="row">Audit trail</th><td>Every step named and timestamped</td></tr><tr><th scope="row">Executive oversight</th><td>Feeds Operational Health in Pulsus Platform, with Microsoft sign-in</td></tr></tbody></table></div>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Cash approach</th></tr></thead><tbody><tr><th scope="row">Daily position</th><td>Tills, vaults, ATMs and cash in transit for the business day</td></tr><tr><th scope="row">Reporting completeness</th><td>A reporting status for the day; a branch that never filed reads not filed, never zero</td></tr><tr><th scope="row">Three-way reconciliation</th><td>Counted cash against the core system's Teller Cash Report, the teller ledger and the branch control account</td></tr><tr><th scope="row">Accountability</th><td>Variances, late entries and missing sheets become exceptions that age in working days and escalate from the first level to the second</td></tr><tr><th scope="row">Independent review</th><td>The server refuses self-closure, and an owner override needs a reason on the record</td></tr><tr><th scope="row">Days of cash</th><td>Each branch towards its replenish threshold, each ATM as cash on board over average daily dispense</td></tr><tr><th scope="row">Cash orders</th><td>Branches request, Treasury approves and schedules; the forecast keeps committed orders apart from expected demand</td></tr><tr><th scope="row">Coverage</th><td>Foreign currency and cash services for corporate clients, beside the branch network</td></tr><tr><th scope="row">Audit trail</th><td>Every step named and timestamped</td></tr><tr><th scope="row">Executive oversight</th><td>Feeds Operational Health in Pulsus Platform, with Microsoft sign-in</td></tr><tr><th scope="row">Part of a suite, if you want it</th><td>Pulsus Cash works on its own, with Microsoft sign-in. Connected to Pulsus Platform, it feeds your organisation's Operational Health alongside the other Pulsus applications you run.</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>From the till count to Treasury</h2>
+  <ol class="life"><li><span class="n">01</span><b>Count</b><span>Tellers file closing counts on one daily sheet before the cut-off</span></li><li><span class="n">02</span><b>Reconcile</b><span>Counted cash against the teller ledger and the branch control account</span></li><li><span class="n">03</span><b>Explain</b><span>The branch explains each variance, citing vault movements already recorded</span></li><li><span class="n">04</span><b>Review</b><span>A reviewer closes it or sends it back; never the one who explained it</span></li><li><span class="n">05</span><b>Replenish</b><span>Days of cash drive requests, approvals and cash orders</span></li><li><span class="n">06</span><b>Operational Health</b><span>The cash position feeds Operational Health in Pulsus Platform</span></li></ol>
 </section>
 
 <section>
@@ -344,18 +332,6 @@ header .wrap.nav{max-width:1180px}@media(max-width:1084px){header .nav>nav{displ
       <p>You have a few tills, one vault and one person who knows them all. Once branches multiply, a shared sheet makes it hard to tell a missing count from an empty drawer, or who closed which break.</p>
     </div>
   </div>
-</section>
-
-<section>
-  <h2>What makes Pulsus Cash different</h2>
-  <ul>
-    <li><strong>One live position.</strong> Tills, vaults, ATMs and cash in transit for the business day, with a reporting status that says how complete the picture is.</li>
-    <li><strong>Three-way reconciliation.</strong> Counted cash against the core system's Teller Cash Report, the teller ledger and the branch control account, so a break can be named, not only found. A branch that never filed reads not filed, never zero.</li>
-    <li><strong>Nobody closes their own explanation.</strong> The branch explains a variance, citing vault movements already recorded; a reviewer closes it or sends it back. The server refuses self-closure, and an owner override needs a reason on the record. Every step is named and timestamped in the audit trail.</li>
-    <li><strong>Days of cash, before they run out.</strong> Each branch projected towards its replenish threshold and each ATM's runway from its daily dispense, against limits and thresholds you set.</li>
-    <li><strong>From request to cash order.</strong> Branches request cash, Treasury approves and schedules it, and the forecast keeps committed orders apart from expected demand and from cash-services clients.</li>
-    <li><strong>Part of a suite, if you want it.</strong> Pulsus Cash works on its own, with Microsoft sign-in. Connected to Pulsus Platform, it feeds your organisation's Operational Health alongside the other Pulsus applications you run.</li>
-  </ul>
 </section>
 
 <section>
