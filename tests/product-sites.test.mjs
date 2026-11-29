@@ -68,18 +68,18 @@ for (const s of SITES) {
 const PLANS = [
   { key: "quality", dir: "quality", price: ["$500 a month", "$50 each", "Assurance", "$1,450 a month"], gone: ["$250", "$30 each", "together for $1,000"] },
   { key: "cash", dir: "cash", price: ["$500", "$29", "$59", "$19", "10 ATMs"], gone: ["$407 a month", "per user or per ATM"] },
-  { key: "panorama", dir: "panorama", price: ["$750 a month", "Includes 5 users. Extra users $50 each a month.", "Pulsus Panorama + Accord", "Pulsus Panorama and Pulsus Accord together for $1,100 a month with 5 users, then $100 for each extra user."], gone: ["$500", "up to 50 people", "$1,000 a month", "Accord included", "covers both"] },
+  { key: "panorama", dir: "panorama", price: ["$750 a month", "Includes 5 users. Extra users $50 each a month.", "Pulsus Panorama + Accord", "Pulsus Panorama and Pulsus Accord together for $1,350 a month with 5 users, then $100 for each extra user."], gone: ["$500", "up to 50 people", "$1,000 a month", "Accord included", "covers both"] },
   { key: "risk", dir: "risk", price: ["$1,200 a month", "$75 each", "Assurance", "$1,450 a month"], gone: ["$350", "$40 each", "$500", "$750"] },
-  { key: "accord", dir: "accord", price: ["$500 a month", "$50 each", "Pulsus Panorama + Accord", "Pulsus Panorama and Pulsus Accord together for $1,100 a month with 5 users, then $100 for each extra user."], gone: ["$1,000 a month", "More than 50 users", "included with Pulsus Panorama", "comes with", "for both products together"] },
+  { key: "accord", dir: "accord", price: ["$750 a month", "$50 each", "Pulsus Panorama + Accord", "Pulsus Panorama and Pulsus Accord together for $1,350 a month with 5 users, then $100 for each extra user."], gone: ["$1,000 a month", "More than 50 users", "included with Pulsus Panorama", "comes with", "for both products together"] },
   { key: "talent", dir: "talent", price: ["$11"] },
   { key: "recon", dir: "recon", price: ["$500", "$400", "$300", "$3,800"] },
   { key: "cx", dir: "cx", price: ["US$249"], gone: ["US$149"] },
   { key: "cx", dir: "cx/es", price: ["US$249"], gone: ["US$149"] },
-  { key: "panorama", dir: "panorama/es", price: ["US$750 al mes", "Incluye 5 usuarios. Usuarios adicionales, US$50 al mes cada uno.", "Pulsus Panorama + Accord", "Pulsus Panorama y Pulsus Accord juntos por US$1.100 al mes con 5 usuarios, y US$100 por cada usuario adicional."], gone: ["hasta 50 personas", "US$1.000 al mes", "US$500", "Accord incluido", "cubren ambos"] },
+  { key: "panorama", dir: "panorama/es", price: ["US$750 al mes", "Incluye 5 usuarios. Usuarios adicionales, US$50 al mes cada uno.", "Pulsus Panorama + Accord", "Pulsus Panorama y Pulsus Accord juntos por US$1.350 al mes con 5 usuarios, y US$100 por cada usuario adicional."], gone: ["hasta 50 personas", "US$1.000 al mes", "US$500", "Accord incluido", "cubren ambos"] },
   { key: "talent", dir: "talent/es", price: ["US$11"] },
   { key: "tech", dir: "tech", price: ["$1,000", "$75", "base:1000", "extra:75", "$1,525"], gone: ["$500", "$50 each", "base:500", "$750", "base:750"] },
-  { key: "communique", dir: "communique", price: ["$500 a month", "+$50 a month", "$20 a block", "$15 each"], gone: ["$200", "users are $20"] },
-  { key: "connect", dir: "connect", price: ["US$15,000", "US$1,250 a month", "US$50 per extra user", "US$25,000", "US$2,083.33 a month", "US$40 per extra user", "US$12,000", "US$1", "Contact sales", "signup?product=connect\"", "signup?product=connectpro\"", "US$34,800", "US$34,800"] },
+  { key: "communique", dir: "communique", price: ["$750 a month", "+$50 a month", "$20 a block", "$15 each"], gone: ["$200", "users are $20"] },
+  { key: "connect", dir: "connect", price: ["US$33,000", "US$2,750 a month", "US$50 per extra user", "US$50,000", "US$4,166.67 a month", "US$40 per extra user", "US$12,000", "US$1", "Contact sales", "signup?product=connect\"", "signup?product=connectpro\"", "US$52,800", "US$52,800"] },
 ];
 for (const { key, dir, price, gone = [] } of PLANS) {
   const html = readFileSync(new URL(`sites/${dir}/plans/index.html`, ROOT), "utf8");

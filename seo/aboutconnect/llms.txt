@@ -23,8 +23,8 @@ Pulsus Connect is enterprise payment orchestration software: it handles payment 
 ## Price
 
 - Three editions, each an annual licence billed monthly:
-  - Essential: US$15,000 a year (US$1,250 a month). 5 users included, then US$50 per extra user a month. 500 payments a month included as a minimum volume (US$500 a month), then US$1 per payment.
-  - Professional: US$25,000 a year (US$2,083.33 a month). 10 users included, then US$40 per extra user a month. 1,000 payments a month included as a minimum volume (US$1,000 a month), then US$0.90 per payment.
+  - Essential: US$33,000 a year (US$2,750 a month). 5 users included, then US$50 per extra user a month. 500 payments a month included as a minimum volume (US$500 a month), then US$1 per payment.
+  - Professional: US$50,000 a year (US$4,166.67 a month). 10 users included, then US$40 per extra user a month. 1,000 payments a month included as a minimum volume (US$1,000 a month), then US$0.90 per payment.
   - Enterprise: custom quote, for 25 or more users.
 - Optional integrations: US$12,000 one-time setup for the first 3, then US$5,000 each for the 4th to 6th and US$4,500 each from the 7th.
 - No per-branch charges. Customers never pay to track their payments.
