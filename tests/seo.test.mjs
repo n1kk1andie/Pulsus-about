@@ -162,7 +162,8 @@ for (const [key, host] of SITEMAPS) {
       assert.ok(loc.startsWith(`https://${host}/`), loc);
       assert.ok(u.includes(`<lastmod>${LASTMOD[key] ?? "2026-11-16"}</lastmod>`));
       const path = new URL(loc).pathname;
-      const file = key === "about" ? `${path.slice(1)}index.html` : `sites/${key.slice(5)}/${path.slice(1)}index.html`;
+      const routed = vercel.rewrites.find((x) => (x.source === path || x.source === path.replace(/\/$/, "")) && x.has?.[0]?.type === "host" && x.has[0].value === host)?.destination;
+      const file = routed ? routed.slice(1) : key === "about" ? `${path.slice(1)}index.html` : `sites/${key.slice(5)}/${path.slice(1)}index.html`;
       const html = read(file);
       assert.ok(html.includes(`<link rel="canonical" href="${loc}">`), `${file} canonical is ${loc}`);
       for (const [, lang, href] of u.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g))
