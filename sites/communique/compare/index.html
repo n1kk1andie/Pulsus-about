@@ -216,6 +216,14 @@ header .wrap.nav{max-width:1180px}@media(max-width:1094px){header .nav>nav{displ
       </thead>
       <tbody>
         <tr>
+          <th scope="row">Focus</th>
+          <td class="us">Institutional correspondence governance and accountability</td>
+          <td>Enterprise omnichannel communications</td>
+          <td>Personalised communications and document automation</td>
+          <td>Cloud-based customer communications</td>
+          <td>Data-driven customer communications</td>
+        </tr>
+        <tr>
           <th scope="row">Designed for</th>
           <td class="us">Operations teams that send letters they may later have to account for</td>
           <td>Creating, delivering and governing communications across print and digital channels</td>
@@ -288,7 +296,7 @@ header .wrap.nav{max-width:1180px}@media(max-width:1094px){header .nav>nav{displ
 <section>
   <h2>Customer letters, governed</h2>
   <p>Pulsus Communiqué is built to account for every letter, not only to send it.</p>
-  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Communiqué approach</th></tr></thead><tbody><tr><th scope="row">Data quality</th><td>Imports checked for blanks, bad emails, dates, amounts and duplicates before a letter is made</td></tr><tr><th scope="row">Brand and signers</th><td>Your letterhead, signed by the right person, from an approved template</td></tr><tr><th scope="row">Separation of duties</th><td>Maker–checker approval for batches, email campaigns, template versions and letterhead or signer changes; self-approval is refused and the attempt recorded</td></tr><tr><th scope="row">Reconciliation</th><td>Dispatched, failed, pending and excluded always equal the letters intended</td></tr><tr><th scope="row">Evidence-based status</th><td>Status from evidence: accepted by a mail server is not received, posted is not delivered, and nothing is reported as read</td></tr><tr><th scope="row">Verifiable proof</th><td>Signed certificates per letter and per batch, with SHA-256 fingerprints, checked at /verify without showing customer data</td></tr><tr><th scope="row">Audit trail</th><td>Tamper-evident: each audit entry sealed to the one before</td></tr><tr><th scope="row">Printing and posting</th><td>Print-ready PDFs for your post room, or your own Lob, PostGrid, Stannp or ClickSend account. Postage not included</td></tr><tr><th scope="row">Integrations</th><td>A REST API with signed webhooks, SFTP and S3 file drops, and a Power Automate connector</td></tr><tr><th scope="row">Archive</th><td>Delivered to SharePoint, OneDrive, SFTP or S3</td></tr><tr><th scope="row">Part of a suite, if you want it</th><td>Pulsus Communiqué works on its own. It signs in with your Pulsus account, with your team, roles and plan kept alongside the other Pulsus applications you run.</td></tr></tbody></table></div>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Communiqué approach</th></tr></thead><tbody><tr><th scope="row">Data quality</th><td>Imports checked for blanks, bad emails, dates, amounts and duplicates before a letter is made</td></tr><tr><th scope="row">Brand and signers</th><td>Your letterhead, signed by the right person, from an approved template</td></tr><tr><th scope="row">Separation of duties</th><td>Maker–checker approval for batches, email campaigns, template versions and letterhead or signer changes; self-approval is refused and the attempt recorded</td></tr><tr><th scope="row">Reconciliation</th><td>Dispatched, failed, pending and excluded always equal the letters intended</td></tr><tr><th scope="row">Evidence-based status</th><td>Status from evidence: accepted by a mail server is not received, posted is not delivered, and nothing is reported as read</td></tr><tr><th scope="row">Verifiable proof of dispatch</th><td>Signed certificates per letter and per batch, with SHA-256 fingerprints, checked at /verify without showing customer data. Proof of what was sent, not of receipt</td></tr><tr><th scope="row">Audit trail</th><td>Tamper-evident: each audit entry sealed to the one before</td></tr><tr><th scope="row">Printing and posting</th><td>Print-ready PDFs for your post room, or your own Lob, PostGrid, Stannp or ClickSend account. Postage not included</td></tr><tr><th scope="row">Integrations</th><td>A REST API with signed webhooks, SFTP and S3 file drops, and a Power Automate connector</td></tr><tr><th scope="row">Archive</th><td>Delivered to SharePoint, OneDrive, SFTP or S3</td></tr><tr><th scope="row">Part of a suite, if you want it</th><td>Pulsus Communiqué works on its own. It signs in with your Pulsus account, with your team, roles and plan kept alongside the other Pulsus applications you run.</td></tr></tbody></table></div>
 </section>
 
 <section>
@@ -301,7 +309,7 @@ header .wrap.nav{max-width:1180px}@media(max-width:1094px){header .nav>nav{displ
     <h2>Built for proof, not only sending.</h2>
     <p><b>Two people, every time.</b>Batches, email campaigns, template versions and letterhead or signer changes wait for a second person, who sees sample letters before approving.</p>
     <p><b>Every recipient reconciled.</b>Each batch adds up: dispatched, failed, pending and excluded always equal the letters intended. Nothing is reported as read.</p>
-    <p><b>A certificate anyone can check.</b>Batch and letter certificates are signed, carry SHA-256 fingerprints, and are checked at /verify without showing who the letter was to.</p>
+    <p><b>A certificate anyone can check.</b>Batch and letter certificates are signed, carry SHA-256 fingerprints, and are checked at /verify without showing who the letter was to. A certificate proves what was sent and when, not that the recipient received it.</p>
   </div>
   <div class="shots">
     <figure><img src="/sites/communique/assets/p-proof.webp" loading="lazy" alt="Pulsus Communiqué Proof screen: every batch with its approval, intended, dispatched, failed, pending and excluded counts, and certificates" width="1280" height="783"><figcaption>Proof: every batch with its reconciliation and certificates.</figcaption></figure>
@@ -316,27 +324,27 @@ header .wrap.nav{max-width:1180px}@media(max-width:1094px){header .nav>nav{displ
   <div class="grid">
     <div class="card us">
       <div class="when">Choose Pulsus Communiqué if</div>
-      <p>Your operations team sends letters and statements by email and post that it may later have to account for, and you want approval, reconciliation and certificates built in. You also want to try it yourself and start without a project.</p>
+      <p>You want governed institutional correspondence, with approved templates, independent authorisation, recipient-level reconciliation and verifiable evidence of dispatch, while retaining your existing communication and delivery infrastructure.</p>
     </div>
     <div class="card">
       <div class="when">Choose Quadient Inspire if</div>
-      <p>You run an enterprise communications programme across print and many digital channels, and want a choice of SaaS, hybrid or on-premise deployment.</p>
+      <p>Your primary requirement is enterprise-scale omnichannel communications, with flexible deployment and customer journey management.</p>
     </div>
     <div class="card">
       <div class="when">Choose OpenText Communications if</div>
-      <p>You are a large enterprise, perhaps already on OpenText or Guidewire, with high-volume communications across print, email, SMS, web and mobile.</p>
+      <p>Your primary requirement is high-volume, personalised document generation and communications across multiple digital and physical channels.</p>
     </div>
     <div class="card">
       <div class="when">Choose SmartCOMM if</div>
-      <p>You want cloud communications closely connected to core systems such as Salesforce, Guidewire or Duck Creek, with digital forms from the same vendor.</p>
+      <p>Your primary requirement is cloud-based customer communications integrated with enterprise applications and digital forms.</p>
     </div>
     <div class="card">
       <div class="when">Choose Precisely EngageOne if</div>
-      <p>You are a regulated enterprise that wants communications, archive and data-quality tools from one vendor, including interactive video.</p>
+      <p>Your primary requirement is data-driven customer communications, document enrichment, digital self-service and interactive communications.</p>
     </div>
     <div class="card">
-      <div class="when">Keep mail merge and the post room if</div>
-      <p>You send a few letters a month and one person writes, checks and posts them. Once volumes, templates and people multiply, a mail merge makes it increasingly difficult to show who approved what, and what was sent.</p>
+      <div class="when">Keep mail merge if</div>
+      <p>Your correspondence volumes and governance requirements are limited. As volumes, templates and approval requirements increase, manual processes make it increasingly difficult to establish accountability and reliable evidence of dispatch.</p>
     </div>
   </div>
 </section>
