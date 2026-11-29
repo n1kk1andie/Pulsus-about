@@ -1,0 +1,54 @@
+# Comparison pages: the Tumblehill standard
+
+The reference page is `sites/risk/compare/index.html` (live at
+https://aboutrisk.pulsus.tech/compare/). Every comparison page for a Tumblehill
+product copies its structure, design and rules. Only the product, competitors,
+facts and sources change.
+
+## Structure, in this order
+
+1. **Positioning (hero).** An eyebrow naming the comparison ("Product vs A, B, C
+   and D"), one headline stating the product's position (not price, not size),
+   one short sentence, Start free trial and Try the demo, and a real product
+   screenshot beside it.
+2. **Three tiles,** each with a simple line icon: the three things that set the
+   product apart.
+3. **Side by side.** One table. The product's column has the navy tint and
+   navy labels, with its emblem in the header. Competitor columns stay neutral.
+   Short labels (chips), not sentences. No ticks or crosses. Where a feature
+   depends on each competitor's set-up, one muted line across their columns
+   says so instead of a verdict.
+4. **Built for…** A dark band naming the operational differentiator, with
+   real screenshots from the demo, labelled as demo data with a fictional
+   organisation.
+5. **Which to choose, and when.** Six compact cards: the product, each
+   competitor, and the do-nothing option (spreadsheets, the status quo). Each
+   competitor card says honestly when it is the better choice.
+6. **What makes the product different.** Up to six points.
+7. **Demo, trial and pricing.** Links only. Prices stay on the Plans page.
+8. **Sources and disclosures.** Numbered sources. Each competitor's source
+   numbers sit under its name in the table header, not in the cells. Then the
+   trademark notice ("not affiliated with, endorsed by or sponsored by").
+
+## Rules
+
+- **No prices on a comparison page,** ours or theirs. The pricing row says
+  "Published plans" against "Quote" and links to Plans.
+- **Every competitor statement has a public source,** checked in the month
+  shown on the page. Use the competitor's current names (for example Optro,
+  formerly AuditBoard) and keep the former name where people still search for
+  it.
+- **Never claim a competitor lacks something** unless their own material says
+  so. Write "Demo on request from the vendor", not "No free trial".
+- **Our own claims must match the product.** Check the code or the live app
+  before writing them.
+- **Logos:** our product emblems only. Competitors are named in plain text,
+  with no logos, so nothing suggests a partnership.
+- **No hidden keyword lists.** Search visibility comes from the page title
+  ("Product vs A, B, C and D | Category Comparison"), the description, the
+  headings, the sitemap and the product's `llms.txt`.
+- **Wiring:** routed on the product's own address (`/compare`, `/compare/`
+  in `vercel.json`), listed in its sitemap and `llms.txt`, linked from the
+  story page and the Plans navigation, and covered by `tests/compare.test.mjs`.
+- **Review every quarter:** re-check competitor names, products, trials and
+  sources, and update the "checked" month.
