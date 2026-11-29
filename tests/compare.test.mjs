@@ -57,3 +57,14 @@ for (const key of ["cx", "talent", "panorama"]) {
     for (const [, p] of html.matchAll(/src="(\/[^"]+)"/g)) assert.ok(existsSync(new URL(`..${p}`, import.meta.url)), p);
   });
 }
+
+// A file at /compare/ in the repo root would be served on every host before
+// any host rewrite, hiding each product's own comparison page. The suite hub
+// lives in suite/compare/ and is routed on about.pulsus.tech only.
+test("no root compare/ folder; suite hub routed on about.pulsus.tech", () => {
+  assert.ok(!existsSync(new URL("../compare/index.html", import.meta.url)));
+  for (const src of ["/compare", "/compare/"]) {
+    const r = vercel.rewrites.find((x) => x.source === src && x.has?.[0]?.value === "about.pulsus.tech");
+    assert.equal(r?.destination, "/suite/compare/index.html");
+  }
+});

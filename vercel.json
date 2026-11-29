@@ -303,6 +303,26 @@
   ],
   "rewrites": [
     {
+      "source": "/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "about.pulsus.tech"
+        }
+      ],
+      "destination": "/suite/compare/index.html"
+    },
+    {
+      "source": "/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "about.pulsus.tech"
+        }
+      ],
+      "destination": "/suite/compare/index.html"
+    },
+    {
       "source": "/",
       "has": [
         {
