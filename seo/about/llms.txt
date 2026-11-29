@@ -58,6 +58,7 @@ Each application works on its own, and each has its own official website with it
 
 - [Pulsus Intelligence Suite home](https://about.pulsus.tech/)
 - [Products](https://about.pulsus.tech/products/)
+- [How each Pulsus product compares with its competitors](https://about.pulsus.tech/compare/)
 - [How it works](https://about.pulsus.tech/how-it-works/)
 - [Explore](https://about.pulsus.tech/explore/)
 - [Book a demo or guided walkthrough](https://about.pulsus.tech/walkthrough/)

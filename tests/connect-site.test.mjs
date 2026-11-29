@@ -15,7 +15,7 @@ const vercel = JSON.parse(read("vercel.json"));
 const meta = (re) => html.match(re)?.[1] ?? "";
 
 test("every local asset is in the site's own folder", () => {
-  const refs = [...html.matchAll(/(?:src|href|content)="(\/[^"#?]*)"/g)].map((m) => m[1]).filter((p) => p !== "/" && p !== "/plans/");
+  const refs = [...html.matchAll(/(?:src|href|content)="(\/[^"#?]*)"/g)].map((m) => m[1]).filter((p) => p !== "/" && p !== "/plans/" && p !== "/compare/");
   assert.ok(refs.length >= 1);
   for (const p of refs) {
     assert.ok(p.startsWith("/sites/connect/assets/"), p);

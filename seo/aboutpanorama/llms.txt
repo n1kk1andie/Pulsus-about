@@ -21,14 +21,19 @@ Pulsus Panorama is balanced scorecard and OKR software. It is a balanced scoreca
 
 ## Price
 
-- $750 a month, with no charge per person for up to 50 people. For more than 50 people, talk to us.
+- $750 a month, including 5 users; extra users are $50 each a month. For several companies, talk to us.
 - Prices in US dollars, as shown on the plans page: https://aboutpanorama.pulsus.tech/plans/
 - 14-day free trial, no card needed.
+
+## How it compares
+
+One scorecard, from the board to every branch. The comparison with its competitors, with sources, is at https://aboutpanorama.pulsus.tech/compare/ (competitor details checked November 2026).
 
 ## Links
 
 - [Pulsus Panorama overview](https://aboutpanorama.pulsus.tech/)
 - [Plans, pricing and features](https://aboutpanorama.pulsus.tech/plans/)
+- [Pulsus Panorama vs ClearPoint Strategy, Spider Impact (formerly QuickScore), Envisio and Cascade: how it compares](https://aboutpanorama.pulsus.tech/compare/)
 - [Pulsus Panorama en español](https://aboutpanorama.pulsus.tech/es/)
 - [Precios y planes](https://aboutpanorama.pulsus.tech/es/plans/)
 - [Try the demo](https://executive.pulsus.tech/demo/register?app=panorama&next=https%3A%2F%2Fdemo-panorama.pulsus.tech%2F)

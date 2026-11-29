@@ -5,27 +5,31 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://abouttalent.pulsus.tech/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://abouttalent.pulsus.tech/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abouttalent.pulsus.tech/"/>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://abouttalent.pulsus.tech/es/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://abouttalent.pulsus.tech/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://abouttalent.pulsus.tech/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abouttalent.pulsus.tech/"/>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://abouttalent.pulsus.tech/plans/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://abouttalent.pulsus.tech/plans/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://abouttalent.pulsus.tech/es/plans/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abouttalent.pulsus.tech/plans/"/>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://abouttalent.pulsus.tech/es/plans/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://abouttalent.pulsus.tech/plans/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://abouttalent.pulsus.tech/es/plans/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abouttalent.pulsus.tech/plans/"/>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://abouttalent.pulsus.tech/compare/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
 </urlset>

@@ -1,0 +1,324 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Nicola Anderson">
+<title>Pulsus Cash vs Diebold Nixdorf Vynamic, NCR Atleos, Fiserv and Glory | Cash Management Software Comparison</title>
+<meta name="description" content="How Pulsus Cash compares with Diebold Nixdorf Vynamic Cash Management, NCR Atleos, Fiserv Cash &amp; Logistics and Glory: what each is designed for, what it covers, how to start and how to try it, with sources.">
+<link rel="canonical" href="https://aboutcash.pulsus.tech/compare/">
+<link rel="icon" href="/sites/cash/assets/emblem.webp">
+<meta property="og:type" content="website"><meta property="og:url" content="https://aboutcash.pulsus.tech/compare/">
+<meta property="og:title" content="Pulsus Cash vs Diebold Nixdorf Vynamic, NCR Atleos, Fiserv and Glory | Cash Management Software Comparison">
+<meta property="og:description" content="How Pulsus Cash compares with Diebold Nixdorf Vynamic Cash Management, NCR Atleos, Fiserv Cash &amp; Logistics and Glory: what each is designed for, what it covers, how to start and how to try it, with sources.">
+<meta property="og:image" content="https://aboutcash.pulsus.tech/sites/cash/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f5f1">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0}
+
+/* Layout: the Pulsus Cash site's own palette and type; one reading column in six standard sections: positioning, side by side, which to choose, what's different, demo/trial/pricing, sources. */
+:root{
+  --paper:#f3f5f1; --paper2:#e6ebe3; --ink:#0b1f4d; --body:#3c4256; --mute:#5f6372;
+  --line:#ddd4c2; --accent:#c8102e; --good:#1d7a46; --good-t:#e3f9ea; --card:#ffffff; --us-t:#e8edf7; --hl:#fff1a8; --hl-ink:#3d3200;
+  --display:"Sora",system-ui,sans-serif; --text:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+body{background:var(--paper);color:var(--body);font:16px/1.6 var(--text)}
+a{color:var(--ink)}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+.draft{background:var(--hl);color:var(--hl-ink);font:500 13px/1.5 var(--mono);text-align:center;padding:8px 16px}
+.draft b{font-weight:600}
+header{padding-block:28px 8px}
+.brand{font:800 15px/1 var(--display);color:var(--ink);letter-spacing:.14em}
+.brand span{color:var(--accent)}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:40px 0 12px}
+h1{font:800 clamp(30px,5vw,48px)/1.1 var(--display);color:var(--ink);margin:0 0 16px;text-wrap:balance;max-width:22ch}
+h2{font:700 clamp(22px,3vw,28px)/1.2 var(--display);color:var(--ink);margin:0 0 12px;text-wrap:balance}
+h3{font:700 17px/1.3 var(--display);color:var(--ink);margin:0 0 8px}
+p{margin:0 0 14px;max-width:66ch}
+.lede{font-size:18px}
+section{padding-block:36px;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.meta{font:400 13px/1.5 var(--mono);color:var(--mute)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:36px;align-items:center;border-top:0}
+.hero h1{font-size:clamp(30px,4.4vw,46px)}
+.heroshot{margin:0;min-width:0}
+.heroshot img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(11,31,77,.45);background:#fff}
+.heroshot figcaption{font-size:12px;color:var(--mute);margin-top:8px}
+@media (max-width:820px){.hero{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:4px 0 8px}
+.tile{display:grid;grid-template-columns:36px 1fr;column-gap:12px;row-gap:2px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.tile svg{grid-row:1/3;width:36px;height:36px;padding:7px;border-radius:9px;background:var(--us-t);fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tile b{font:700 15px/1.3 var(--display);color:var(--ink)}
+.tile span{font-size:14px;line-height:1.45}
+.chip{display:inline-block;font:500 12px/1.2 var(--text);padding:5px 9px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--body);margin:0 4px 6px 0;white-space:nowrap}
+td.us .chip{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.mini{font-size:12px;margin-left:2px}
+.note{display:block;font-size:12px;color:var(--mute)}
+td.span{color:var(--mute);font-style:italic;background:var(--card)}
+.src{display:block;font:400 11px/1.4 var(--mono);color:var(--mute);margin-top:4px;letter-spacing:.02em}
+.src a{color:var(--accent);text-decoration:none;font-weight:500}
+.src.us{color:var(--paper);opacity:.75}
+.sub{display:block;font-weight:400}
+.pl{display:inline-flex;align-items:center;gap:8px}
+.emb{width:22px;height:22px;border-radius:6px;background:#fff;padding:2px}
+.emb-chip{display:inline-flex;align-items:center;gap:6px}
+.emb-chip img{width:16px;height:16px;border-radius:4px;background:#fff}
+.scrollhint{display:none}
+@media (max-width:900px){.scrollhint{display:block;margin-top:8px}}
+
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);margin-top:18px}
+table{border-collapse:collapse;width:100%;min-width:860px;font-size:14px}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{font:600 13px/1.3 var(--text);color:var(--ink);background:var(--paper2)}
+thead th.us{background:var(--ink);color:var(--paper)}
+tbody th{font-weight:600;color:var(--ink);width:130px;min-width:130px}
+td.us{background:var(--us-t);color:var(--ink);font-weight:500}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+sup a{font:500 11px/1 var(--mono);text-decoration:none;color:var(--accent);padding-left:2px}
+.owners{background:var(--ink);color:var(--paper);border-radius:12px;padding:28px 24px;margin-top:8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.owners h2{color:var(--paper);grid-column:1/-1;margin:0}
+.owners p{color:var(--paper);opacity:.9;margin:0;font-size:15px}
+.owners b{display:block;font:700 15px/1.3 var(--display);margin-bottom:6px;opacity:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
+.card p{font-size:14px;line-height:1.5;margin-bottom:0}
+.card .when{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.card.us{border-color:var(--ink);background:var(--us-t)}
+.card.us .when{color:var(--ink)}
+.shots{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:16px;align-items:start}
+.shots figure{margin:0;min-width:0}
+.shots img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+@media (max-width:700px){.shots{grid-template-columns:1fr 1fr}.shots figure:first-child{grid-column:1/-1}}
+ul{margin:0 0 14px;padding-left:20px;max-width:70ch}
+li{margin-bottom:8px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-block;font:600 15px/1 var(--text);padding:13px 18px;border-radius:8px;text-decoration:none}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid var(--ink);color:var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ol.sources{font-size:14px;padding-left:22px;max-width:80ch}
+ol.sources li{margin-bottom:6px;overflow-wrap:anywhere}
+footer{padding-block:24px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+footer p{max-width:none}
+:root{--red:#c8102e}
+header.site{border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.nav nav{display:flex;gap:22px;margin-left:auto;font:500 15px 'IBM Plex Sans'}.nav nav a{color:var(--ink);text-decoration:none}
+@media(max-width:760px){.nav nav{display:none}}
+/* Pulsus lockup, as on the parent site: PULSUS, the product between red rules, the strapline */
+.lockup{display:inline-flex;flex-direction:column;align-items:stretch;color:var(--ink);text-decoration:none;font-family:Sora}
+.lockup .wm{font-weight:800;font-size:34px;letter-spacing:.2em;display:flex;align-items:baseline;gap:1px;margin-right:-.2em;line-height:1}
+.lockup .u{position:relative}
+.lockup .u::after{content:"";position:absolute;left:calc(50% - .085em);top:50%;width:.2em;height:.2em;margin:-.12em 0 0 -.1em;border-radius:50%;background:var(--red)}
+.lockup .prod{display:flex;align-items:center;gap:10px;font:700 12px/1 'IBM Plex Sans';letter-spacing:.5em;margin:5px 0 6px;color:var(--red)}
+.lockup .prod::before,.lockup .prod::after{content:"";flex:1;height:1.5px;background:var(--red)}
+.lockup .prod span{margin-right:-.5em}
+.lockup .tag{font:500 11.5px/1 'IBM Plex Sans';letter-spacing:.06em;text-align:center;color:var(--ink)}
+.lockup .tag b{color:var(--red);font-weight:500}
+.nav{height:92px}
+@media(max-width:760px){.lockup .wm{font-size:26px}.lockup .prod{font-size:10px;letter-spacing:.45em}.lockup .tag{font-size:10px}.nav{height:80px}}
+.shots{grid-template-columns:minmax(0,1.7fr) minmax(0,.62fr) minmax(0,1.15fr)}
+@media (max-width:700px){.shots{grid-template-columns:1fr 1fr}.shots figure:first-child{grid-column:1/-1}}
+</style>
+</head><body>
+<header class="site"><div class="wrap nav"><a class="lockup" href="/" aria-label="Pulsus Cash"><span class="wm">PULS<span class="u">U</span>S</span><span class="prod"><span>CASH</span></span><span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
+<nav><a href="/">The story</a><a href="/plans/">Plans &amp; features</a><a href="/compare/" aria-current="page">How it compares</a></nav></div></header>
+<main class="wrap">
+
+
+<section class="hero">
+  <div class="herotext">
+    <div class="eyebrow">Pulsus Cash vs Diebold Nixdorf, NCR Atleos, Fiserv and Glory</div>
+    <h1>Branch cash control, from the till count to Treasury.</h1>
+    <p class="lede">The established platforms optimise cash across large ATM and device estates. Pulsus Cash starts at the till: every count reconciled against the books, every break owned and closed by a second person, and days of cash for every branch and ATM.</p>
+    <div class="cta"><a class="btn primary" href="https://cash.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=cash&amp;next=https%3A%2F%2Fdemo-cash.pulsus.tech%2F">Try the demo</a></div>
+  </div>
+  <figure class="heroshot"><img src="/sites/cash/assets/p-pulse.webp" fetchpriority="high" alt="Pulsus Cash Pulse screen: cash in hand across six branches and two ATMs, with the reporting status for the business day" width="1280" height="768"><figcaption>Pulse in the Pulsus Cash demo. Fictional institution.</figcaption></figure>
+</section>
+
+<div class="tiles">
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><path d="M9 3v18"/></svg><b>Three figures, one owner</b><span>Counted cash against the teller ledger and the branch control account, so every break has an owner.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-3 2.2-5 5-5s5 2 5 5M11 20c0-3 2.2-5 5-5s5 2 5 5"/></svg><b>Two pairs of hands</b><span>The branch explains a variance; someone else closes it. The server refuses the rest.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg><b>Start without a project</b><span>Self-service set-up, a live demo and a 14-day free trial with no card.</span></div>
+</div>
+
+<section>
+  <h2>Side by side</h2>
+  <p class="meta">For banks, credit unions and other institutions that run cash through branches, tellers, vaults and ATMs. Competitor details checked November 2026; the sources for each competitor are numbered under its name and listed at the end.</p>
+  <div class="tablebox">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col"></th>
+          <th scope="col" class="us"><span class="pl"><img class="emb" src="/sites/cash/assets/emblem.webp" alt="" width="22" height="22">Pulsus Cash</span><span class="src us">This product</span></th>
+          <th scope="col">Diebold Nixdorf<span class="sub">Vynamic Cash Management</span><span class="src">Sources <a href="#s1">1</a>, <a href="#s2">2</a>, <a href="#s9">9</a></span></th>
+          <th scope="col">NCR Atleos<span class="sub">Cash Management</span><span class="src">Sources <a href="#s3">3</a>, <a href="#s4">4</a>, <a href="#s9">9</a></span></th>
+          <th scope="col">Fiserv<span class="sub">Cash &amp; Logistics</span><span class="src">Sources <a href="#s5">5</a>, <a href="#s6">6</a>, <a href="#s9">9</a></span></th>
+          <th scope="col">Glory<span class="sub">CashInsight and UBIQULAR</span><span class="src">Sources <a href="#s7">7</a>, <a href="#s8">8</a>, <a href="#s9">9</a></span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Designed for</th>
+          <td class="us">Branch cash control: tills, vaults, ATMs and cash orders, reconciled every day</td>
+          <td>Optimising the whole cash cycle, from cash points to the cash centre</td>
+          <td>Forecasting and optimising cash across the supply chain</td>
+          <td>Currency forecasting and ordering for cash points</td>
+          <td>Teller automation with cash recyclers and connected devices</td>
+        </tr>
+        <tr>
+          <th scope="row">Best suited to</th>
+          <td class="us">Banks and credit unions of any size that want the day's position, breaks and replenishment in one place</td>
+          <td>Banks, cash-in-transit companies and retailers planning cash in several currencies</td>
+          <td>Financial institutions and retailers with ATM, branch and vault networks</td>
+          <td>Institutions centralising orders with vaults and armoured carriers</td>
+          <td>Branches moving teller cash onto recyclers</td>
+        </tr>
+        <tr>
+          <th scope="row">Pricing</th>
+          <td class="us"><span class="chip">Published plans</span><a class="mini" href="https://aboutcash.pulsus.tech/plans/">See plans</a></td>
+          <td><span class="chip">Quote</span></td>
+          <td><span class="chip">Quote</span></td>
+          <td><span class="chip">Quote</span></td>
+          <td><span class="chip">Quote</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Try before you buy</th>
+          <td class="us"><span class="chip">Live demo</span><span class="chip">14-day free trial</span><span class="chip">No card</span></td>
+          <td><span class="chip">Demo on request</span></td>
+          <td><span class="chip">Talk to an expert</span><span class="note">Ask about trials</span></td>
+          <td><span class="chip">Demo on request</span></td>
+          <td><span class="chip">Demo on request</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Getting started</th>
+          <td class="us"><span class="chip">Self-service set-up</span><span class="chip">Nothing to install</span></td>
+          <td><span class="chip">Modular: Basis plus modules</span></td>
+          <td><span class="chip">SaaS</span></td>
+          <td><span class="chip">Hosted, in-house or managed</span></td>
+          <td><span class="chip">Software with devices</span><span class="chip">Cloud managed services</span></td>
+        </tr>
+        <tr>
+          <th scope="row">What's covered</th>
+          <td class="us"><span class="chip">Till sheets</span><span class="chip">Vault counts &amp; movements</span><span class="chip">ATMs</span><span class="chip">Cash in transit</span><span class="chip">Three-way reconciliation</span><span class="chip">Exceptions</span><span class="chip">Replenishment</span><span class="chip">Cash orders</span><span class="chip">Days of cash</span><span class="chip">Foreign currency</span><span class="chip">Cash services</span><span class="chip">Reports &amp; audit trail</span></td>
+          <td><span class="chip">Basis</span><span class="chip">LiveInventories</span><span class="chip">Planner</span><span class="chip">Syncro</span><span class="chip">CashCenter</span><span class="chip">Vynamic Teller</span></td>
+          <td><span class="chip">Cash forecasting</span><span class="chip">ATMs &amp; ITMs</span><span class="chip">Branch counters</span><span class="chip">Vaults &amp; CIT</span><span class="chip">Notes, coins &amp; FX</span><span class="chip">Cash recycling</span></td>
+          <td><span class="chip">Integrated Currency Manager</span><span class="chip">Order Manager</span><span class="chip">Low-cash alerts</span><span class="chip">Vault &amp; carrier orders</span><span class="chip">Managed services</span></td>
+          <td><span class="chip">CashInsight Assure</span><span class="chip">UBIQULAR Inform</span><span class="chip">UBIQULAR Bridge</span><span class="chip">Teller cash recyclers</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Forecasting</th>
+          <td class="us">Days of cash: each branch to its replenish threshold, each ATM as cash on board over average daily dispense</td>
+          <td>Automatic forecasting and stock planning</td>
+          <td>Configurable forecasting and optimisation model</td>
+          <td>AI-assisted demand forecast per cash point</td>
+          <td>Usage analytics on connected devices</td>
+        </tr>
+        <tr>
+          <th scope="row">Across the suite</th>
+          <td class="us"><span class="chip">Platform · Operational Health</span><span class="chip">Microsoft sign-in</span></td>
+          <td colspan="4" class="span">Each also sells wider banking software, devices or services. Ask how cash management fits with what you already run.</td>
+        </tr>
+        <tr>
+          <th scope="row">Reconciling teller cash</th>
+          <td class="us">Three ways: counted, teller ledger and branch control account. A branch that never filed reads not filed, never zero.</td>
+          <td colspan="4" class="span">Depends on each product's set-up and integrations. Ask each vendor to show one teller break from count to close.</td>
+        </tr>
+        <tr>
+          <th scope="row">Closing a break</th>
+          <td class="us">The branch explains; someone else closes. The server refuses self-closure, and an owner override needs a reason on the record.</td>
+          <td colspan="4" class="span">Ask each vendor how review and sign-off of a variance are enforced, and where it is recorded.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="meta scrollhint">Swipe the table sideways to see every product.</p>
+</section>
+
+<section>
+  <div class="owners">
+    <h2>Built for the branch and the second pair of hands.</h2>
+    <p><b>The day arrives in one place.</b>Tellers file closing counts on one daily sheet before the cut-off, and Pulse shows how complete the picture is: branches reported, the ATM feed and reconciliation.</p>
+    <p><b>Every break has an owner.</b>Variances against the Teller Cash Report, late entries and missing sheets become exceptions that age in working days and escalate from the first level to the second.</p>
+    <p><b>Treasury plans from the same figures.</b>Days of cash say who needs cash first, and the forecast keeps committed orders apart from expected demand.</p>
+  </div>
+  <div class="shots">
+    <figure><img src="/sites/cash/assets/p-exceptions.webp" loading="lazy" alt="Pulsus Cash exceptions needing attention, each with its escalation level, age and status" width="1000" height="440"><figcaption>Exceptions: every variance and late entry, aged and escalated.</figcaption></figure>
+    <figure><img src="/sites/cash/assets/pulse-phone.webp" loading="lazy" alt="Pulsus Cash Pulse on a phone: cash in hand and reporting status" width="390" height="778"><figcaption>Pulse on a phone.</figcaption></figure>
+    <figure><img src="/sites/cash/assets/forecast-desk.webp" loading="lazy" alt="Pulsus Cash Forecast screen: committed, expected and branch demand for the next four weeks" width="800" height="551"><figcaption>Forecast: what Treasury has to move.</figcaption></figure>
+  </div>
+  <p class="meta">Screens from the Pulsus Cash demo. The institution and people are fictional.</p>
+</section>
+
+<section>
+  <h2>Which to choose, and when</h2>
+  <div class="grid">
+    <div class="card us">
+      <div class="when">Choose Pulsus Cash if</div>
+      <p>You want every till, vault, ATM and cash order in one live position, each break reconciled and closed by a second person, and days of cash for every location. You also want to try it yourself and start without a project.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose Diebold Nixdorf if</div>
+      <p>You run a large estate of ATMs, recyclers and branches, or a cash centre, and want modular optimisation of the whole cash cycle, including coordinated cash-in-transit deliveries.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose NCR Atleos if</div>
+      <p>You want a long-established forecasting and optimisation model across ATMs, branch counters, vaults and cash in transit, delivered as SaaS.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose Fiserv if</div>
+      <p>You want currency forecasting and ordering centralised across branches, vaults and ATMs, routed to vault operations and armoured carriers, with a managed-service option.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose Glory if</div>
+      <p>Your priority is teller automation: putting tellers on cash recyclers, connecting devices from several makers and monitoring them across your branches.</p>
+    </div>
+    <div class="card">
+      <div class="when">Keep your spreadsheets if</div>
+      <p>You have a few tills, one vault and one person who knows them all. Once branches multiply, a shared sheet makes it hard to tell a missing count from an empty drawer, or who closed which break.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>What makes Pulsus Cash different</h2>
+  <ul>
+    <li><strong>One live position.</strong> Tills, vaults, ATMs and cash in transit for the business day, with a reporting status that says how complete the picture is.</li>
+    <li><strong>Three-way reconciliation.</strong> Counted cash against the core system's Teller Cash Report, the teller ledger and the branch control account, so a break can be named, not only found.</li>
+    <li><strong>Nobody closes their own explanation.</strong> The branch explains a variance, citing vault movements already recorded; a reviewer closes it or sends it back. Every step is named and timestamped in the audit trail.</li>
+    <li><strong>Days of cash, before they run out.</strong> Each branch projected towards its replenish threshold and each ATM's runway from its daily dispense, against limits and thresholds you set.</li>
+    <li><strong>From request to cash order.</strong> Branches request cash, Treasury approves and schedules it, and the forecast keeps committed orders apart from expected demand and from cash-services clients.</li>
+    <li><strong>Part of a suite, if you want it.</strong> Pulsus Cash works on its own. Connected to Pulsus Platform, it feeds your organisation's Operational Health alongside the other Pulsus applications you run.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Demo, trial and pricing</h2>
+  <p>Explore a fictional institution in the live demo, then run your own 14-day trial with no card. Prices are published on the Plans page.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://cash.pulsus.tech/signup">Start free trial</a>
+    <a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=cash&amp;next=https%3A%2F%2Fdemo-cash.pulsus.tech%2F">Try the demo</a>
+    <a class="btn ghost" href="https://aboutcash.pulsus.tech/plans/">See plans</a>
+  </div>
+</section>
+
+<section>
+  <h2>Sources and disclosures</h2>
+  <ol class="sources">
+    <li id="s1">Diebold Nixdorf: <a href="https://www.dieboldnixdorf.com/en-us/banking/portfolio/software/cash-management">cash management</a>; <a href="https://www.dieboldnixdorf.com/-/media/diebold/files/banking/software/vynamic-cash-management/vynamic-cash-management-brochure.pdf">Vynamic Cash Management brochure</a></li>
+    <li id="s2">Diebold Nixdorf Vynamic Cash Management product cards: <a href="https://www.dieboldnixdorf.com/en-us/-/media/diebold/files/banking/software/vynamic-cash-management/vynamic-cash-management-basis-product-card">Basis</a>, <a href="https://www.dieboldnixdorf.com/en-us/-/media/diebold/files/banking/software/vynamic-cash-management/vynamic-cash-management-liveinventories-product-card">LiveInventories</a>, <a href="https://www.dieboldnixdorf.com/en-us/-/media/diebold/files/banking/software/vynamic-cash-management/vynamic-cash-management-planner-product-card">Planner</a>, <a href="https://www.dieboldnixdorf.com/en-us/-/media/diebold/files/banking/software/vynamic-cash-management/vynamic-cash-management-syncro-product-card">Syncro</a>, <a href="https://www.dieboldnixdorf.com/en-us/-/media/diebold/files/banking/software/vynamic-cash-management/vynamic-cash-management-cashcenter-product-card">CashCenter</a></li>
+    <li id="s3">NCR Atleos: <a href="https://www.ncratleos.com/banking/atm-itm/software/management/cash-management">Cash Management</a>; product website <a href="https://www.ncratleos.com/">ncratleos.com</a></li>
+    <li id="s4">NCR Atleos: <a href="https://www.ncratleos.com/news/ncr-atleos-corporation-announces-completion-of-spin-off-from-ncr-voyix-corporation">“NCR Atleos Corporation Announces Completion of Spin-off from NCR Voyix Corporation”, 16 October 2023</a>; <a href="https://www.ncratleos.com/news/acquire-transoft">NCR’s acquisition of Transoft, maker of OptiCash, 2012</a></li>
+    <li id="s5">Fiserv: <a href="https://www.fiserv.com/en/solutions/cash-and-logistics/cash-forecasting-and-optimization.html">Cash Forecasting and Optimization</a>; <a href="https://www.fiserv.com/en/solutions/cash-and-logistics/cash-forecasting-and-optimization/integrated-currency-manager.html">Integrated Currency Manager</a></li>
+    <li id="s6">Fiserv: <a href="https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/brochures/Cash_and_Logistics_Overview_1020.pdf">Cash &amp; Logistics overview (Order Manager)</a>; <a href="https://www.fiserv.com/content/dam/fiserv-com/resources/icm-managed-services-for-currency-management-fact-sheet-0117.pdf">ICM managed services fact sheet</a></li>
+    <li id="s7">Glory: <a href="https://www.glory-global.com/en-us/products-and-services/software/teller-connectivity-en-us/cashinsight-assure---teller-connectivity-for-tcds-and-tcrs">CashInsight Assure</a>; <a href="https://www.glory-global.com/-/media/GloryGlobal/Downloads/EN_GB/Brochures_EN_GB/Glory-CashInsight-Assure-eBrochure-EN-V1-0.pdf">CashInsight Assure brochure</a>; <a href="https://www.glory-global.com/solutions/financial-industry-solutions">financial institutions</a></li>
+    <li id="s8">Glory UBIQULAR: <a href="https://www.glory-global.com/en-gb/landing-page/global/what-is-ubiqular">What is UBIQULAR?</a>; <a href="https://www.glory-global.com/-/media/GloryGlobal/Downloads/EN_GB/Brochures_EN_GB/Glory-Ubiqular-Inform-FI-DTP-e-brochure-EN-V3,-d-,1.PDF">UBIQULAR Inform for financial institutions</a>; <a href="https://www.glory-global.com/en-us/products-and-services/services/cloud-based-managed-services-en-us/remote-device-management-and-updates-ubiqular-bridge">UBIQULAR Bridge</a></li>
+    <li id="s9">Pricing and trials: none of the four publishes prices or a self-service trial on the pages above; each invites institutions to contact its team. Ask each vendor about demonstrations and trials.</li>
+  </ol>
+</section>
+
+</main>
+<footer class="wrap">
+  <p>Diebold Nixdorf, Vynamic, NCR Atleos, Fiserv, Glory, CashInsight and UBIQULAR are trademarks of their respective owners. They are named here only to compare products. Pulsus Cash is not affiliated with, endorsed by or sponsored by any of them. Details checked November 2026 from public sources.</p>
+  <p>Pulsus Cash · Part of the Pulsus Intelligence Suite · A product of Tumblehill Labs, a product studio of Tumblehill Holdings LLC.</p>
+</footer>
+
+</body></html>

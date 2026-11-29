@@ -8,7 +8,8 @@ import { readFileSync, existsSync } from "node:fs";
 const read = (p) => readFileSync(new URL(`../${p}`, import.meta.url), "utf8");
 const vercel = JSON.parse(read("vercel.json"));
 
-for (const { key, host, names } of [{ key: "risk", host: "aboutrisk.pulsus.tech", names: ["Archer", "Optro", "AuditBoard", "LogicGate", "Ncontracts"] }]) {
+for (const key of ["risk", "tech", "quality", "accord", "communique", "cx", "talent", "panorama", "cash", "connect", "recon"]) {
+  const host = `about${key}.pulsus.tech`;
   const html = read(`sites/${key}/compare/index.html`);
   test(`${key}/compare: routed, canonical, in the sitemap and llms.txt`, () => {
     for (const src of ["/compare", "/compare/"]) {
@@ -23,7 +24,7 @@ for (const { key, host, names } of [{ key: "risk", host: "aboutrisk.pulsus.tech"
     assert.ok(!/\$\s?\d/.test(html), "no prices on a comparison page");
     assert.equal(html.match(/<h1\b/g).length, 1);
     assert.ok(html.includes('id="s1"') && html.includes("Sources and disclosures"));
-    for (const n of names) assert.ok(html.includes(n), n);
+    assert.match(html, /<title>[^<]* vs [^<]*\| [^<]*Comparison<\/title>/);
     assert.ok(/not affiliated with, endorsed by or sponsored by/.test(html));
     for (const [, p] of html.matchAll(/src="(\/[^"]+)"/g)) assert.ok(existsSync(new URL(`..${p}`, import.meta.url)), p);
   });

@@ -24,10 +24,15 @@ Pulsus Quality is quality management and defect tracking software. It brings you
 - Prices in US dollars, as shown on the plans page: https://aboutquality.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 
+## How it compares
+
+Quality management that proves the fix, at every site. The comparison with its competitors, with sources, is at https://aboutquality.pulsus.tech/compare/ (competitor details checked November 2026).
+
 ## Links
 
 - [Pulsus Quality overview](https://aboutquality.pulsus.tech/)
 - [Plans, pricing and features](https://aboutquality.pulsus.tech/plans/)
+- [Pulsus Quality vs SafetyCulture (iAuditor), GoAudits, Ideagen Quality Management (Q-Pulse) and Octave Reliance (formerly ETQ Reliance): how it compares](https://aboutquality.pulsus.tech/compare/)
 - [Try the demo](https://executive.pulsus.tech/demo/register?app=quality&next=https%3A%2F%2Fdemo-quality.pulsus.tech%2F)
 - [Start a free trial](https://quality.pulsus.tech/signup)
 - [Sign in to Pulsus Quality](https://quality.pulsus.tech/login) (the app, for customers)

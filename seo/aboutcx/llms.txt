@@ -24,10 +24,15 @@ Pulsus CX is customer experience and NPS survey software. It measures what your 
 - Prices in US dollars, as shown on the plans page: https://aboutcx.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 
+## How it compares
+
+Customer experience measured where it happens, and followed through. The comparison with its competitors, with sources, is at https://aboutcx.pulsus.tech/compare/ (competitor details checked November 2026).
+
 ## Links
 
 - [Pulsus CX overview](https://aboutcx.pulsus.tech/)
 - [Plans, pricing and features](https://aboutcx.pulsus.tech/plans/)
+- [Pulsus CX vs Qualtrics (CustomerXM), Medallia, SurveyMonkey and AskNicely: how it compares](https://aboutcx.pulsus.tech/compare/)
 - [Pulsus CX en español](https://aboutcx.pulsus.tech/es/)
 - [Precios y planes](https://aboutcx.pulsus.tech/es/plans/)
 - [Try the demo](https://executive.pulsus.tech/demo/register?app=cx&next=https%3A%2F%2Fdemo-cx.pulsus.tech%2F)

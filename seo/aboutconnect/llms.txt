@@ -31,10 +31,15 @@ Pulsus Connect is enterprise payment orchestration software: it handles payment 
 - Pulsus Connect has no free trial. Open the live demo instead: the real product with example data.
 - Prices in US dollars, as shown on the plans page: https://aboutconnect.pulsus.tech/plans/
 
+## How it compares
+
+Every payment raised, checked, authorised, routed and tracked. The comparison with its competitors, with sources, is at https://aboutconnect.pulsus.tech/compare/ (competitor details checked November 2026).
+
 ## Links
 
 - [Pulsus Connect overview](https://aboutconnect.pulsus.tech/)
 - [Plans, pricing and features](https://aboutconnect.pulsus.tech/plans/)
+- [Pulsus Connect vs Volante, Finastra, ACI Worldwide and Bottomline: how it compares](https://aboutconnect.pulsus.tech/compare/)
 - [Try the demo](https://demo-connect.pulsus.tech/)
 - [Sign in to Pulsus Connect](https://connect.pulsus.tech/) (the app, for customers)
 - [Pulsus Intelligence Suite](https://about.pulsus.tech/)
