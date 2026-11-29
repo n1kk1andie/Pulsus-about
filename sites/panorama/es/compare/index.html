@@ -12,6 +12,86 @@
 <meta name="theme-color" content="#f3f5f1">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
+/* Header, menu and footer: the product site's own */
+:root{--paper:#f3f5f1;--paper2:#e6ebe3;--ink:#0b1f4d;--body:#3c4256;--mute:#5f6474;--red:#c8102e;--green:#1d7a46;--hl:#fff1a8;--line:#dcd6c8;
+ --wc:#16A34A;--st:#22C55E;--he:#86EFAC;--wa:#EAB308;--at:#F97316;--es:#DC2626;
+ --pF:#1f5fbf;--pC:#14804a;--pP:#a2620b;--pL:#6d3fc0}
+html,body{margin:0}
+body{background:var(--paper);color:var(--body);font:400 17px/1.6 'IBM Plex Sans',sans-serif;background-image:radial-gradient(rgba(11,31,77,.09) 1px,transparent 1.2px);background-size:24px 24px}
+header{border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;height:68px}
+.nav nav{display:flex;gap:22px;margin-left:auto;font:500 15px 'IBM Plex Sans'}
+.nav nav a{color:var(--ink);text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font:600 15px 'IBM Plex Sans';text-decoration:none;cursor:pointer}
+.btn.red{background:var(--red);color:#fff}
+.btn.line{border:1.5px solid var(--ink);color:var(--ink)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@keyframes ripple{from{opacity:.9;transform:scale(.9)}to{opacity:0;transform:scale(1.35)}}
+@keyframes flash{40%{box-shadow:0 0 0 5px color-mix(in srgb,var(--bc) 45%,transparent)}}
+.u-har{grid-column:1/3}
+.u-riv{grid-column:3/5}
+.u-ret{grid-column:5/7}
+@keyframes zap{0%{opacity:1;stroke-dashoffset:0}85%{opacity:1}100%{opacity:0;stroke-dashoffset:var(--L)}}
+.pop .u{color:#ff8ea0;font-size:11px;font-family:'IBM Plex Mono'}
+@media(max-width:760px){.nav nav,.nav .btn.line{display:none}.nav .btn.red{padding:9px 14px;font-size:14px}.u-har{grid-column:1/3}.u-riv{grid-column:3/5}.u-ret{grid-column:5/7}}
+.lockup{display:inline-flex;flex-direction:column;align-items:stretch;color:var(--ink);text-decoration:none;font-family:Sora}
+.lockup .wm{font-weight:800;font-size:34px;letter-spacing:.2em;display:flex;align-items:baseline;gap:1px;margin-right:-.2em;line-height:1}
+.lockup .u{position:relative}
+.lockup .u::after{content:"";position:absolute;left:calc(50% - .085em);top:50%;width:.2em;height:.2em;margin:-.12em 0 0 -.1em;border-radius:50%;background:var(--red)}
+.lockup .prod{display:flex;align-items:center;gap:10px;font:700 12px/1 'IBM Plex Sans';letter-spacing:.5em;margin:5px 0 6px;color:var(--red)}
+.lockup .prod::before,.lockup .prod::after{content:"";flex:1;height:1.5px;background:var(--red)}
+.lockup .prod span{margin-right:-.5em}
+.lockup .tag{font:500 11.5px/1 'IBM Plex Sans';letter-spacing:.06em;text-align:center;color:var(--ink)}
+.lockup .tag b{color:var(--red);font-weight:500}
+.nav{height:92px}
+@media(max-width:760px){.lockup .wm{font-size:26px}.lockup .prod{font-size:10px;letter-spacing:.45em}.lockup .tag{font-size:10px}.nav{height:80px}}
+.suitebar{background:var(--ink);color:#cfd6ea;font:500 12.5px/1 'IBM Plex Sans';letter-spacing:.04em}
+.suitebar .wrap{display:flex;justify-content:flex-end;align-items:center;height:32px;gap:8px}
+.suitebar a{color:#fff;text-decoration:none}
+.suitebar a b{color:#ff5a73;font-weight:600}
+.beat{display:block;width:100%;height:26px;margin-top:-13px;position:relative;z-index:2;pointer-events:none}
+.beat path{fill:none;stroke:var(--red);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2400;stroke-dashoffset:2400;animation:trace 2.4s ease-out .3s forwards}
+.beat.pulse path{animation:none;stroke-dashoffset:0}
+.beat.pulse{animation:blip .5s ease-out}
+@keyframes trace{to{stroke-dashoffset:0}}
+@keyframes blip{30%{transform:scaleY(1.5)}}
+footer.suitefoot{margin-top:80px;background:#071538;color:#aeb6cf;padding:46px 0 40px;font-size:14px}
+.sf{display:grid;grid-template-columns:1.2fr 2fr;gap:40px}
+.sfw{color:#fff;font:800 22px Sora;letter-spacing:.18em}
+.sfw .u{position:relative}
+.sfw .u::after{content:"";position:absolute;left:calc(50% - .085em);top:50%;width:.2em;height:.2em;margin:-.12em 0 0 -.1em;border-radius:50%;background:var(--red)}
+.sfw small{display:block;font:600 9.5px/1 'IBM Plex Sans';letter-spacing:.24em;color:#aeb6cf;margin-top:6px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cols b{display:block;color:#fff;font:700 13px Sora;margin-bottom:8px}
+.cols a{display:block;color:#aeb6cf;text-decoration:none;padding:3px 0}
+.cols a:hover{color:#fff}
+.legal{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.legal a{color:#fff}
+@media(max-width:760px){.sf{grid-template-columns:1fr}.cols{grid-template-columns:1fr 1fr}.suitebar .wrap{justify-content:center}}
+@media(prefers-reduced-motion:reduce){.beat path{stroke-dashoffset:0}}
+.cols .np{display:block;color:#aeb6cf;padding:3px 0}
+.mtoggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;margin-left:auto;border:1.5px solid var(--ink,#0b1f4d);border-radius:10px;background:transparent;color:var(--ink,#0b1f4d);cursor:pointer;flex:0 0 auto}
+.mtoggle svg{width:22px;height:22px}
+.mtoggle:focus-visible{outline:3px solid var(--red,#c8102e);outline-offset:2px}
+header.has-m .mtoggle{display:inline-flex}
+header.has-m .nav{gap:12px}
+.mnav{border-bottom:1px solid var(--line,#ddd4c2);background:var(--paper,#f7f3ea);box-shadow:0 18px 30px -24px rgba(11,31,77,.5);position:relative;z-index:30}
+.mnav[hidden]{display:none}
+.mnav .wrap{display:flex;flex-direction:column;padding-top:8px;padding-bottom:16px}
+.mnav a{display:block;padding:13px 4px;border-bottom:1px solid var(--line,#ddd4c2);color:var(--ink,#0b1f4d);font:600 17px 'IBM Plex Sans',sans-serif;text-decoration:none}
+.mnav a[aria-current]{color:var(--red,#c8102e)}
+.mnav a.msign{border-bottom:0;margin-top:10px;text-align:center;border:1.5px solid var(--ink,#0b1f4d);border-radius:10px}
+.mnav .mlang{display:flex;gap:18px;padding:12px 4px 0}
+.mnav .mlang a{border:0;padding:6px 0;font-weight:500}
+.langs{display:flex;align-items:center;gap:2px;font:600 13px 'IBM Plex Mono',monospace;color:var(--mute)}
+.langs a{color:var(--ink);text-decoration:none;padding:6px 6px;border-radius:6px}
+.langs a[aria-current]{color:var(--red);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1180px){header nav a:not([href*="plans"]){display:none}}
+@media(max-width:940px){header nav,header .btn.line{display:none}}
+header .btn{white-space:nowrap}
+@media(max-width:760px){header .langs{display:none}}
+.suitefoot .msbadge{margin-bottom:22px}
+/* Comparison page */
 *{box-sizing:border-box}html,body{margin:0}
 
 /* Layout: the Pulsus Panorama site's own palette and type; copied from the English comparison page; the header follows the Spanish story and plans pages. */
@@ -20,12 +100,12 @@
   --line:#dcd6c8; --accent:#c8102e; --good:#1d7a46; --good-t:#e3f9ea; --card:#ffffff; --us-t:#e8edf7; --hl:#fff1a8; --hl-ink:#3d3200;
   --display:"Sora",system-ui,sans-serif; --text:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
 }
-body{background:var(--paper);color:var(--body);font:16px/1.6 var(--text)}
+
 a{color:var(--ink)}
-.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px));padding-block:0}
 .draft{background:var(--hl);color:var(--hl-ink);font:500 13px/1.5 var(--mono);text-align:center;padding:8px 16px}
 .draft b{font-weight:600}
-header{padding-block:28px 8px}
+
 .brand{font:800 15px/1 var(--display);color:var(--ink);letter-spacing:.14em}
 .brand span{color:var(--accent)}
 .eyebrow{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:40px 0 12px}
@@ -91,64 +171,29 @@ sup a{font:500 11px/1 var(--mono);text-decoration:none;color:var(--accent);paddi
 ul{margin:0 0 14px;padding-left:20px;max-width:70ch}
 li{margin-bottom:8px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-.btn{display:inline-block;font:600 15px/1 var(--text);padding:13px 18px;border-radius:8px;text-decoration:none}
-.btn.primary{background:var(--accent);color:#fff}
-.btn.ghost{border:1px solid var(--ink);color:var(--ink)}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+main .btn{display:inline-block;font:600 15px/1 var(--text);padding:13px 18px;border-radius:8px;text-decoration:none}
+main .btn.primary{background:var(--accent);color:#fff}
+main .btn.ghost{border:1px solid var(--ink);color:var(--ink)}
+main .btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 ol.sources{font-size:14px;padding-left:22px;max-width:80ch}
 ol.sources li{margin-bottom:6px;overflow-wrap:anywhere}
 footer{padding-block:24px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
 footer p{max-width:none}
 :root{--red:#c8102e}
-header.site{border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-.nav nav{display:flex;gap:22px;margin-left:auto;font:500 15px 'IBM Plex Sans'}.nav nav a{color:var(--ink);text-decoration:none}
-@media(max-width:760px){.nav nav{display:none}}
-/* Pulsus lockup, as on the parent site: PULSUS, the product between red rules, the strapline */
-.lockup{display:inline-flex;flex-direction:column;align-items:stretch;color:var(--ink);text-decoration:none;font-family:Sora}
-.lockup .wm{font-weight:800;font-size:34px;letter-spacing:.2em;display:flex;align-items:baseline;gap:1px;margin-right:-.2em;line-height:1}
-.lockup .u{position:relative}
-.lockup .u::after{content:"";position:absolute;left:calc(50% - .085em);top:50%;width:.2em;height:.2em;margin:-.12em 0 0 -.1em;border-radius:50%;background:var(--red)}
-.lockup .prod{display:flex;align-items:center;gap:10px;font:700 12px/1 'IBM Plex Sans';letter-spacing:.5em;margin:5px 0 6px;color:var(--red)}
-.lockup .prod::before,.lockup .prod::after{content:"";flex:1;height:1.5px;background:var(--red)}
-.lockup .prod span{margin-right:-.5em}
-.lockup .tag{font:500 11.5px/1 'IBM Plex Sans';letter-spacing:.06em;text-align:center;color:var(--ink)}
-.lockup .tag b{color:var(--red);font-weight:500}
-.nav{height:92px}
-@media(max-width:760px){.lockup .wm{font-size:26px}.lockup .prod{font-size:10px;letter-spacing:.45em}.lockup .tag{font-size:10px}.nav{height:80px}}
-/* Header as on the Spanish story and plans pages: suite bar, lockup, nav, EN | ES, sign in, demo, and the mobile menu */
-.suitebar{background:var(--ink);color:#cfd6ea;font:500 12.5px/1 'IBM Plex Sans';letter-spacing:.04em}
-.suitebar .wrap{display:flex;justify-content:flex-end;align-items:center;height:32px;gap:8px}
-.suitebar a{color:#fff;text-decoration:none}
-.suitebar a b{color:#ff5a73;font-weight:600}
-header .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font:600 15px 'IBM Plex Sans';white-space:nowrap}
-.btn.red{background:var(--red);color:#fff}.btn.line{border:1.5px solid var(--ink);color:var(--ink)}
-.langs{display:flex;align-items:center;gap:2px;font:600 13px 'IBM Plex Mono',monospace;color:var(--mute)}
-.langs a{color:var(--ink);text-decoration:none;padding:6px 6px;border-radius:6px}
-.langs a[aria-current]{color:var(--red);text-decoration:underline;text-underline-offset:4px}
-.mtoggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;margin-left:auto;border:1.5px solid var(--ink);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer;flex:0 0 auto}
-.mtoggle svg{width:22px;height:22px}
-.mtoggle:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-header.has-m .mtoggle{display:inline-flex}
-header.has-m .nav{gap:12px}
-.mnav{border-bottom:1px solid var(--line);background:var(--paper);box-shadow:0 18px 30px -24px rgba(11,31,77,.5);position:relative;z-index:30}
-.mnav[hidden]{display:none}
-.mnav .wrap{display:flex;flex-direction:column;padding-top:8px;padding-bottom:16px}
-.mnav a{display:block;padding:13px 4px;border-bottom:1px solid var(--line);color:var(--ink);font:600 17px 'IBM Plex Sans',sans-serif;text-decoration:none}
-.mnav a[aria-current]{color:var(--red)}
-.mnav a.msign{border-bottom:0;margin-top:10px;text-align:center;border:1.5px solid var(--ink);border-radius:10px}
-.mnav .mlang{display:flex;gap:18px;padding:12px 4px 0}
-.mnav .mlang a{border:0;padding:6px 0;font-weight:500}
-.nav nav{display:flex}
-@media(max-width:940px){header nav,header .btn.line{display:none}}
-@media(max-width:760px){header .langs{display:none}.suitebar .wrap{justify-content:center}.nav .btn.red{padding:9px 14px;font-size:14px}}
+
+.disclose{padding-block:24px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+.disclose p{max-width:none}
+main.wrap{padding-top:0}
+.nav nav a{white-space:nowrap}
+header .wrap.nav{max-width:1235px}@media(max-width:1235px){header .nav>nav{display:none}header .nav .btn.line{display:none}}.nav nav{gap:18px}.nav .btn{white-space:nowrap;flex:none}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Parte de <b>Pulsus Intelligence Suite</b> →</a></div></div>
-<header class="site"><div class="wrap nav"><a class="lockup" href="/es/" aria-label="Pulsus Panorama"><span class="wm">PULS<span class="u">U</span>S</span><span class="prod"><span>PANORAMA</span></span><span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
-<nav aria-label="Principal"><a href="/es/">La historia</a><a href="/es/plans/">Planes y funciones</a><a href="/es/compare/" aria-current="page">Cómo se compara</a></nav>
+<header><div class="wrap nav"><a class="lockup" href="/es/" aria-label="Pulsus Panorama"><span class="wm">PULS<span class="u">U</span>S</span><span class="prod"><span>PANORAMA</span></span><span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
+<nav aria-label="Principal"><a href="/es/#cascade">Cómo se despliega</a><a href="/es/#weights">Pesos</a><a href="/es/#forecast">Previsión</a><a href="/es/#suite-h">La suite</a><a href="/es/plans/">Planes y funciones</a><a href="/es/compare/" aria-current="page">Comparar</a></nav>
 <span class="langs"><a href="/compare/" hreflang="en" lang="en">EN</a><span aria-hidden="true">|</span><a href="/es/compare/" hreflang="es" lang="es" aria-current="true">ES</a></span>
-<a class="btn line" href="https://panorama.pulsus.tech/login">Iniciar sesión</a><button class="mtoggle" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><a class="btn red" href="https://executive.pulsus.tech/demo/register?app=panorama&amp;next=https%3A%2F%2Fdemo-panorama.pulsus.tech%2F">Probar demo →</a></div></header>
+<a class="btn line" href="https://panorama.pulsus.tech/login">Iniciar sesión</a><button class="mtoggle" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="m1" d="M4 7h16M4 12h16M4 17h16"/></svg></button><a class="btn red" href="https://executive.pulsus.tech/demo/register?app=panorama&amp;next=https%3A%2F%2Fdemo-panorama.pulsus.tech%2F">Probar demo →</a></div></header>
+<svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
 <main class="wrap">
 
 
@@ -359,10 +404,19 @@ header.has-m .nav{gap:12px}
 </section>
 
 </main>
-<footer class="wrap">
+<div class="disclose wrap">
   <p>Pensemos, Suite Visión Empresarial, ClearPoint Strategy, ClearPoint, Spider Impact, Spider Strategies, QuickScore, Intrafocus, ISOTools y ESG Innova son marcas de sus respectivos titulares. Se mencionan aquí solo para comparar productos. Pulsus Panorama no está afiliado, respaldado ni patrocinado por ninguno de ellos. Datos revisados en noviembre de 2026 a partir de fuentes públicas.</p>
-  <p>Pulsus Panorama · Parte de Pulsus Intelligence Suite · Un producto de Tumblehill Labs, estudio de productos de Tumblehill Holdings LLC.</p>
-</footer>
+</div>
+
+
+<footer class="suitefoot"><div class="wrap"><a class="msbadge" href="https://appsource.microsoft.com/en-us/product/web-apps/tumblehill.pulsus-panorama?tab=Overview" target="_blank" rel="noopener noreferrer"><img src="/sites/panorama/assets/ms-badge-light.png" width="232" height="60" alt="Pulsus Panorama está disponible en Microsoft Marketplace" loading="lazy" decoding="async"></a>
+ <div class="sf"><div><a href="https://about.pulsus.tech/" style="text-decoration:none"><span class="sfw">PULS<span class="u">U</span>S<small>INTELLIGENCE SUITE</small></span></a>
+  <p style="margin-top:16px;max-width:320px">Aplicaciones para organizaciones financieras, públicas y comerciales, cada una por separado o en conjunto.</p></div>
+  <div class="cols"><div><b>Tesorería y pagos</b><a href="https://aboutcash.pulsus.tech/">Pulsus Cash</a><a href="https://aboutrecon.pulsus.tech/">Pulsus Recon</a><a href="https://aboutconnect.pulsus.tech/">Pulsus Connect</a></div>
+   <div><b>Riesgo y gobierno</b><a href="https://aboutrisk.pulsus.tech/">Pulsus Risk</a><a href="https://aboutquality.pulsus.tech/">Pulsus Quality</a><a href="https://abouttech.pulsus.tech/">Pulsus Tech</a><a href="https://aboutaccord.pulsus.tech/">Pulsus Accord</a><span class="np">Pulsus Credit Insight</span></div>
+   <div><b>Cliente y desempeño</b><a href="https://aboutcommunique.pulsus.tech/">Pulsus Communiqué</a><a href="https://aboutcx.pulsus.tech/">Pulsus CX</a><a href="/es/" aria-current="page" style="color:#fff">Pulsus Panorama</a><a href="https://abouttalent.pulsus.tech/">Pulsus Talent</a></div></div></div>
+ <div class="legal"><span>Pulsus Panorama · Parte de Pulsus Intelligence Suite<br>Un producto de Tumblehill Labs, estudio de productos de Tumblehill Holdings LLC.</span><span><a href="https://about.pulsus.tech/">Pulsus Intelligence Suite</a> · <a href="mailto:support@pulsus.tech?subject=Pulsus%20Panorama">Soporte</a></span></div>
+</div></footer>
 <script>
 (function(){
  const h=document.querySelector('header'),b=h&&h.querySelector('.mtoggle');if(!b)return;
@@ -371,8 +425,8 @@ header.has-m .nav{gap:12px}
  if(nav)nav.querySelectorAll('a').forEach(a=>{const c=a.cloneNode(true);w.appendChild(c);});
  if(sign){const c=sign.cloneNode(true);c.className='msign';w.appendChild(c);}
  if(langs){const l=document.createElement('div');l.className='mlang';langs.querySelectorAll('a').forEach(a=>l.appendChild(a.cloneNode(true)));w.appendChild(l);}
- h.after(m);
- const hidden=el=>!el||getComputedStyle(el).display==='none';
+ const bar=document.getElementById('beat');(bar||h).after(m);
+ const hidden=el=>!el||getComputedStyle(el).display==='none'||(el.tagName==='NAV'?[...el.querySelectorAll('a')].some(a=>getComputedStyle(a).display==='none'):false);
  function fit(){const need=(nav&&hidden(nav))||(sign&&hidden(sign))||(langs&&hidden(langs));h.classList.toggle('has-m',!!need);if(!need)close();}
  function open(){m.hidden=false;b.setAttribute('aria-expanded','true');const f=w.querySelector('a');f&&f.focus();}
  function close(){m.hidden=true;b.setAttribute('aria-expanded','false');}
@@ -383,5 +437,4 @@ header.has-m .nav{gap:12px}
  addEventListener('resize',fit);fit();
 })();
 </script>
-
 </body></html>
