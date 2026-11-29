@@ -39,7 +39,7 @@ Every payment raised, checked, authorised, routed and tracked. The comparison wi
 
 - [Pulsus Connect overview](https://aboutconnect.pulsus.tech/)
 - [Plans, pricing and features](https://aboutconnect.pulsus.tech/plans/)
-- [Pulsus Connect vs Volante, Finastra, ACI Worldwide and Bottomline: how it compares](https://aboutconnect.pulsus.tech/compare/)
+- [Pulsus Connect vs Finzly, Finastra, ACI Worldwide and Bottomline: how it compares](https://aboutconnect.pulsus.tech/compare/)
 - [Try the demo](https://demo-connect.pulsus.tech/)
 - [Sign in to Pulsus Connect](https://connect.pulsus.tech/) (the app, for customers)
 - [Pulsus Intelligence Suite](https://about.pulsus.tech/)
