@@ -5,27 +5,41 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://aboutcx.pulsus.tech/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aboutcx.pulsus.tech/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aboutcx.pulsus.tech/"/>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://aboutcx.pulsus.tech/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://aboutcx.pulsus.tech/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aboutcx.pulsus.tech/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aboutcx.pulsus.tech/"/>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://aboutcx.pulsus.tech/es/plans/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://aboutcx.pulsus.tech/es/plans/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aboutcx.pulsus.tech/plans/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aboutcx.pulsus.tech/plans/"/>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://aboutcx.pulsus.tech/plans/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://aboutcx.pulsus.tech/es/plans/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aboutcx.pulsus.tech/plans/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aboutcx.pulsus.tech/plans/"/>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://aboutcx.pulsus.tech/compare/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aboutcx.pulsus.tech/compare/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aboutcx.pulsus.tech/es/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aboutcx.pulsus.tech/compare/"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://aboutcx.pulsus.tech/es/compare/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aboutcx.pulsus.tech/compare/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aboutcx.pulsus.tech/es/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aboutcx.pulsus.tech/compare/"/>
+    <lastmod>2026-11-29</lastmod>
   </url>
 </urlset>

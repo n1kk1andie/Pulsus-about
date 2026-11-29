@@ -30,10 +30,15 @@ Pulsus Tech is technology risk and third-party risk software. It brings your app
 - Prices in US dollars, as shown on the plans page: https://abouttech.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 
+## How it compares
+
+Technology and third-party risk, traced to the services they reach. The comparison with its competitors, with sources, is at https://abouttech.pulsus.tech/compare/ (competitor details checked November 2026).
+
 ## Links
 
 - [Pulsus Tech overview](https://abouttech.pulsus.tech/)
 - [Plans, pricing and features](https://abouttech.pulsus.tech/plans/)
+- [Pulsus Tech vs ServiceNow, Archer, OneTrust and Fusion Risk Management: how it compares](https://abouttech.pulsus.tech/compare/)
 - [Try the demo](https://executive.pulsus.tech/demo/register?app=tech&next=https%3A%2F%2Fdemo-ict.pulsus.tech%2F)
 - [Start a free trial](https://tech.pulsus.tech/signup)
 - [Sign in to Pulsus Tech](https://tech.pulsus.tech/login) (the app, for customers)

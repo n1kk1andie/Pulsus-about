@@ -23,10 +23,15 @@ Pulsus Recon is bank, ATM and card reconciliation software. It brings in the fil
 - Prices in US dollars, as shown on the plans page: https://aboutrecon.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 
+## How it compares
+
+Reconciliation that proves every file before it matches a line. The comparison with its competitors, with sources, is at https://aboutrecon.pulsus.tech/compare/ (competitor details checked November 2026).
+
 ## Links
 
 - [Pulsus Recon overview](https://aboutrecon.pulsus.tech/)
 - [Plans, pricing and features](https://aboutrecon.pulsus.tech/plans/)
+- [Pulsus Recon vs Frontier (formerly Fiserv Frontier), BlackLine, SmartStream TLM and Duco: how it compares](https://aboutrecon.pulsus.tech/compare/)
 - [Try the demo](https://executive.pulsus.tech/demo/register?app=recon&next=https%3A%2F%2Fdemo-recon.pulsus.tech%2F)
 - [Start a free trial](https://recon.pulsus.tech/signup)
 - [Sign in to Pulsus Recon](https://recon.pulsus.tech/login) (the app, for customers)

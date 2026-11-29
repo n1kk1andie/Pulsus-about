@@ -1,0 +1,322 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Nicola Anderson">
+<title>Pulsus Recon vs Frontier (formerly Fiserv Frontier), BlackLine, SmartStream TLM and Duco | Reconciliation Software Comparison</title>
+<meta name="description" content="How Pulsus Recon compares with Frontier Reconciliation by Trintech (formerly Fiserv), BlackLine, SmartStream TLM and Duco: what each is designed for, what it covers, how to start and how to try it, with sources.">
+<link rel="canonical" href="https://aboutrecon.pulsus.tech/compare/">
+<link rel="icon" href="/sites/recon/assets/emblem.webp">
+<meta property="og:type" content="website"><meta property="og:url" content="https://aboutrecon.pulsus.tech/compare/">
+<meta property="og:title" content="Pulsus Recon vs Frontier (formerly Fiserv Frontier), BlackLine, SmartStream TLM and Duco | Reconciliation Software Comparison">
+<meta property="og:description" content="How Pulsus Recon compares with Frontier Reconciliation by Trintech (formerly Fiserv), BlackLine, SmartStream TLM and Duco: what each is designed for, what it covers, how to start and how to try it, with sources.">
+<meta property="og:image" content="https://aboutrecon.pulsus.tech/sites/recon/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f5f1">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0}
+
+/* Layout: the Pulsus Recon site's own palette and type; one reading column in six standard sections: positioning, side by side, which to choose, what's different, demo/trial/pricing, sources. */
+:root{
+  --paper:#f3f5f1; --paper2:#e6ebe3; --ink:#0b1f4d; --body:#353b4f; --mute:#5f6473;
+  --line:#d6dacf; --accent:#c8102e; --good:#1d7a46; --good-t:#e3f9ea; --card:#ffffff; --us-t:#e8edf7; --hl:#fff1a8; --hl-ink:#3d3200;
+  --display:"Sora",system-ui,sans-serif; --text:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+body{background:var(--paper);color:var(--body);font:16px/1.6 var(--text)}
+a{color:var(--ink)}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+.draft{background:var(--hl);color:var(--hl-ink);font:500 13px/1.5 var(--mono);text-align:center;padding:8px 16px}
+.draft b{font-weight:600}
+header{padding-block:28px 8px}
+.brand{font:800 15px/1 var(--display);color:var(--ink);letter-spacing:.14em}
+.brand span{color:var(--accent)}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:40px 0 12px}
+h1{font:800 clamp(30px,5vw,48px)/1.1 var(--display);color:var(--ink);margin:0 0 16px;text-wrap:balance;max-width:22ch}
+h2{font:700 clamp(22px,3vw,28px)/1.2 var(--display);color:var(--ink);margin:0 0 12px;text-wrap:balance}
+h3{font:700 17px/1.3 var(--display);color:var(--ink);margin:0 0 8px}
+p{margin:0 0 14px;max-width:66ch}
+.lede{font-size:18px}
+section{padding-block:36px;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.meta{font:400 13px/1.5 var(--mono);color:var(--mute)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:36px;align-items:center;border-top:0}
+.hero h1{font-size:clamp(30px,4.4vw,46px)}
+.heroshot{margin:0;min-width:0}
+.heroshot img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(11,31,77,.45);background:#fff}
+.heroshot figcaption{font-size:12px;color:var(--mute);margin-top:8px}
+@media (max-width:820px){.hero{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:4px 0 8px}
+.tile{display:grid;grid-template-columns:36px 1fr;column-gap:12px;row-gap:2px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.tile svg{grid-row:1/3;width:36px;height:36px;padding:7px;border-radius:9px;background:var(--us-t);fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tile b{font:700 15px/1.3 var(--display);color:var(--ink)}
+.tile span{font-size:14px;line-height:1.45}
+.chip{display:inline-block;font:500 12px/1.2 var(--text);padding:5px 9px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--body);margin:0 4px 6px 0;white-space:nowrap}
+td.us .chip{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.mini{font-size:12px;margin-left:2px}
+.note{display:block;font-size:12px;color:var(--mute)}
+td.span{color:var(--mute);font-style:italic;background:var(--card)}
+.src{display:block;font:400 11px/1.4 var(--mono);color:var(--mute);margin-top:4px;letter-spacing:.02em}
+.src a{color:var(--accent);text-decoration:none;font-weight:500}
+.src.us{color:var(--paper);opacity:.75}
+.sub{display:block;font-weight:400}
+.pl{display:inline-flex;align-items:center;gap:8px}
+.emb{width:22px;height:22px;border-radius:6px;background:#fff;padding:2px}
+.emb-chip{display:inline-flex;align-items:center;gap:6px}
+.emb-chip img{width:16px;height:16px;border-radius:4px;background:#fff}
+.scrollhint{display:none}
+@media (max-width:900px){.scrollhint{display:block;margin-top:8px}}
+
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);margin-top:18px}
+table{border-collapse:collapse;width:100%;min-width:860px;font-size:14px}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{font:600 13px/1.3 var(--text);color:var(--ink);background:var(--paper2)}
+thead th.us{background:var(--ink);color:var(--paper)}
+tbody th{font-weight:600;color:var(--ink);width:130px;min-width:130px}
+td.us{background:var(--us-t);color:var(--ink);font-weight:500}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+sup a{font:500 11px/1 var(--mono);text-decoration:none;color:var(--accent);padding-left:2px}
+.owners{background:var(--ink);color:var(--paper);border-radius:12px;padding:28px 24px;margin-top:8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.owners h2{color:var(--paper);grid-column:1/-1;margin:0}
+.owners p{color:var(--paper);opacity:.9;margin:0;font-size:15px}
+.owners b{display:block;font:700 15px/1.3 var(--display);margin-bottom:6px;opacity:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
+.card p{font-size:14px;line-height:1.5;margin-bottom:0}
+.card .when{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.card.us{border-color:var(--ink);background:var(--us-t)}
+.card.us .when{color:var(--ink)}
+.shots{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:16px;align-items:start}
+.shots figure{margin:0;min-width:0}
+.shots img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+@media (max-width:700px){.shots{grid-template-columns:1fr 1fr}.shots figure:first-child{grid-column:1/-1}}
+ul{margin:0 0 14px;padding-left:20px;max-width:70ch}
+li{margin-bottom:8px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-block;font:600 15px/1 var(--text);padding:13px 18px;border-radius:8px;text-decoration:none}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid var(--ink);color:var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ol.sources{font-size:14px;padding-left:22px;max-width:80ch}
+ol.sources li{margin-bottom:6px;overflow-wrap:anywhere}
+footer{padding-block:24px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+footer p{max-width:none}
+:root{--red:#c8102e}
+header.site{border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.nav nav{display:flex;gap:22px;margin-left:auto;font:500 15px 'IBM Plex Sans'}.nav nav a{color:var(--ink);text-decoration:none}
+@media(max-width:760px){.nav nav{display:none}}
+/* Pulsus lockup, as on the parent site: PULSUS, the product between red rules, the strapline */
+.lockup{display:inline-flex;flex-direction:column;align-items:stretch;color:var(--ink);text-decoration:none;font-family:Sora}
+.lockup .wm{font-weight:800;font-size:34px;letter-spacing:.2em;display:flex;align-items:baseline;gap:1px;margin-right:-.2em;line-height:1}
+.lockup .u{position:relative}
+.lockup .u::after{content:"";position:absolute;left:calc(50% - .085em);top:50%;width:.2em;height:.2em;margin:-.12em 0 0 -.1em;border-radius:50%;background:var(--red)}
+.lockup .prod{display:flex;align-items:center;gap:10px;font:700 12px/1 'IBM Plex Sans';letter-spacing:.5em;margin:5px 0 6px;color:var(--red)}
+.lockup .prod::before,.lockup .prod::after{content:"";flex:1;height:1.5px;background:var(--red)}
+.lockup .prod span{margin-right:-.5em}
+.lockup .tag{font:500 11.5px/1 'IBM Plex Sans';letter-spacing:.06em;text-align:center;color:var(--ink)}
+.lockup .tag b{color:var(--red);font-weight:500}
+.nav{height:92px}
+@media(max-width:760px){.lockup .wm{font-size:26px}.lockup .prod{font-size:10px;letter-spacing:.45em}.lockup .tag{font-size:10px}.nav{height:80px}}
+.shots{grid-template-columns:minmax(0,2.4fr) minmax(0,1fr)}
+.shots figure.full{grid-column:1/-1}
+@media (max-width:700px){.shots{grid-template-columns:1fr 1fr}.shots figure:first-child,.shots figure.full{grid-column:1/-1}}
+</style>
+</head><body>
+<header class="site"><div class="wrap nav"><a class="lockup" href="/" aria-label="Pulsus Recon"><span class="wm">PULS<span class="u">U</span>S</span><span class="prod"><span>RECON</span></span><span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
+<nav><a href="/">The story</a><a href="/plans/">Plans &amp; features</a><a href="/compare/" aria-current="page">How it compares</a></nav></div></header>
+<main class="wrap">
+
+
+<section class="hero">
+  <div class="herotext">
+    <div class="eyebrow">Pulsus Recon vs Frontier, BlackLine, SmartStream and Duco</div>
+    <h1>Reconciliation that proves every file before it matches a line.</h1>
+    <p class="lede">The established platforms are mostly long implementations for large teams. Pulsus Recon reads the statements you already get, refuses a file that doesn't add up, and gives every break an owner, a reason and a second person's sign-off.</p>
+    <div class="cta"><a class="btn primary" href="https://recon.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=recon&amp;next=https%3A%2F%2Fdemo-recon.pulsus.tech%2F">Try the demo</a></div>
+  </div>
+  <figure class="heroshot"><img src="/sites/recon/assets/pulse-desk.webp" fetchpriority="high" alt="Pulsus Recon Pulse screen: money at risk, unresolved breaks, the oldest unexplained break and what needs attention today" width="960" height="500"><figcaption>Pulse in the Pulsus Recon demo. Fictional organisation.</figcaption></figure>
+</section>
+
+<div class="tiles">
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h6"/></svg><b>Proved before it's used</b><span>Every file is checked against its own totals. One that doesn't add up is refused, with the reason.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><path d="M15 11.5l2 2 4-4.5"/></svg><b>Every break has an owner</b><span>A treatment, an owner and a due date, and a second person approves. Never the preparer.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg><b>Start without a project</b><span>Self-service set-up, a live demo and a 14-day free trial with no card.</span></div>
+</div>
+
+<section>
+  <h2>Side by side</h2>
+  <p class="meta">For banks and credit unions, insurers, card and payments operations and finance teams, at any size. Competitor details checked November 2026; the sources for each competitor are numbered under its name and listed at the end.</p>
+  <div class="tablebox">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col"></th>
+          <th scope="col" class="us"><span class="pl"><img class="emb" src="/sites/recon/assets/emblem.webp" alt="" width="22" height="22">Pulsus Recon</span><span class="src us">This product</span></th>
+          <th scope="col">Frontier Reconciliation<span class="sub">by Trintech, formerly Fiserv</span><span class="src">Sources <a href="#s1">1</a>, <a href="#s2">2</a>, <a href="#s3">3</a></span></th>
+          <th scope="col">BlackLine<span class="src">Sources <a href="#s4">4</a>, <a href="#s5">5</a></span></th>
+          <th scope="col">SmartStream<span class="sub">Smart Reconciliations Premium, formerly TLM</span><span class="src">Sources <a href="#s6">6</a>, <a href="#s7">7</a></span></th>
+          <th scope="col">Duco<span class="src">Sources <a href="#s8">8</a>, <a href="#s9">9</a></span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Designed for</th>
+          <td class="us">The people who prepare, review and sign off reconciliations, every day</td>
+          <td>Reconciliation and account certification at financial institutions</td>
+          <td>Finance and accounting teams running the close</td>
+          <td>High-volume reconciliation in bank operations</td>
+          <td>Reconciliation and data control in financial markets</td>
+        </tr>
+        <tr>
+          <th scope="row">Best suited to</th>
+          <td class="us">Banks, credit unions, insurers, card operations and finance teams of any size</td>
+          <td>Institutions that want reconciliation and account certification, implemented with the vendor</td>
+          <td>Mid-market and enterprise finance teams, including financial institutions</td>
+          <td>Tier-one and large banks</td>
+          <td>Banks, brokers and other financial markets firms</td>
+        </tr>
+        <tr>
+          <th scope="row">Pricing</th>
+          <td class="us"><span class="chip">Published plans</span><a class="mini" href="https://aboutrecon.pulsus.tech/plans/">See plans</a></td>
+          <td><span class="chip">Quote</span></td>
+          <td><span class="chip">Quote</span></td>
+          <td><span class="chip">Quote</span></td>
+          <td><span class="chip">Quote</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Try before you buy</th>
+          <td class="us"><span class="chip">Live demo</span><span class="chip">14-day free trial</span><span class="chip">No card</span></td>
+          <td><span class="chip">Demo on request</span><span class="note">Ask about trials</span></td>
+          <td><span class="chip">Demo on request</span></td>
+          <td><span class="chip">Demo on request</span></td>
+          <td><span class="chip">Demo on request</span><span class="chip">With your own data</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Getting started</th>
+          <td class="us"><span class="chip">Self-service set-up</span><span class="chip">Nothing to install</span><span class="chip">Layouts taught once</span></td>
+          <td><span class="chip">Vendor-led set-up</span></td>
+          <td><span class="chip">Vendor-led set-up</span></td>
+          <td><span class="chip">SaaS or on-premises</span></td>
+          <td><span class="chip">No-code, in the cloud</span></td>
+        </tr>
+        <tr>
+          <th scope="row">What's covered</th>
+          <td class="us"><span class="chip">Bank accounts</span><span class="chip">ATM cash</span><span class="chip">Securities positions</span><span class="chip">Card &amp; processor files</span><span class="chip">Three-way custom</span><span class="chip">Obligations</span><span class="chip">Recon Monitor</span><span class="chip">Day sign-off</span><span class="chip">Audit pack</span></td>
+          <td><span class="chip">Transaction matching</span><span class="chip">Account certification</span><span class="chip">Federal Reserve</span><span class="chip">Nostro &amp; due to/from</span><span class="chip">Suspense</span><span class="chip">Cash, ACH &amp; ATM</span></td>
+          <td><span class="chip">Account reconciliations</span><span class="chip">Transaction matching</span><span class="chip">Bank to GL</span><span class="chip">Suspense &amp; clearing</span><span class="chip">ATM &amp; DDA accounts</span><span class="chip">Financial close</span></td>
+          <td><span class="chip">Cash &amp; nostro</span><span class="chip">Securities</span><span class="chip">Treasury</span><span class="chip">Payments</span><span class="chip">General ledger</span><span class="chip">NAV</span><span class="chip">OTC derivatives</span><span class="chip">Digital assets</span></td>
+          <td><span class="chip">Reconciliation</span><span class="chip">Derivatives</span><span class="chip">OTC confirmations</span><span class="chip">Crypto holdings</span><span class="chip">Regulatory reporting</span><span class="chip">Agentic operations</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Statement files</th>
+          <td class="us"><span class="chip">MT940</span><span class="chip">MT942</span><span class="chip">MT950</span><span class="chip">camt.052</span><span class="chip">camt.053</span><span class="chip">camt.054</span><span class="chip">BAI2</span><span class="chip">Excel &amp; CSV</span></td>
+          <td colspan="4" class="span">All four take bank and ledger data. Ask each vendor which statement formats are read as standard.</td>
+        </tr>
+        <tr>
+          <th scope="row">A file that doesn't add up</th>
+          <td class="us">Refused, with the reason. An amount that can't be read is flagged, never taken as zero.</td>
+          <td colspan="4" class="span">Depends on how each is set up. Ask each vendor how a damaged or incomplete file is caught.</td>
+        </tr>
+        <tr>
+          <th scope="row">Approving the work</th>
+          <td class="us">Never the preparer. The day signs off only when every reconciliation due is approved.</td>
+          <td colspan="4" class="span">All four support review and approval. Separation of duties depends on how each is configured.</td>
+        </tr>
+        <tr>
+          <th scope="row">Record of changes</th>
+          <td class="us">Tamper-evident: each entry sealed to the one before, with an audit pack in one ZIP</td>
+          <td colspan="4" class="span">All four keep audit trails. Ask each vendor how theirs is protected.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="meta scrollhint">Swipe the table sideways to see every product.</p>
+</section>
+
+<section>
+  <div class="owners">
+    <h2>Built for the close, not only the match.</h2>
+    <p><b>Nothing closes on a missing file.</b>Each reconciliation names the sources it is waiting for, and cannot be closed until both sides are in.</p>
+    <p><b>Every break in view.</b>Money at risk, the oldest unexplained break and what needs attention today, on the first screen and on a phone.</p>
+    <p><b>Proof for the auditor.</b>Every import, treatment, approval and sign-off is in a tamper-evident trail, downloadable as one audit pack.</p>
+  </div>
+  <div class="shots">
+    <figure><img src="/sites/recon/assets/p-signoff.webp" loading="lazy" alt="One reconciliation in Pulsus Recon: linked positions from the bank and ATM desks, a status of Awaiting sources, the two sources awaited and a sign-off waiting for review" width="1280" height="666"><figcaption>One reconciliation: the sources awaited, and a sign-off that waits for both.</figcaption></figure>
+    <figure><img src="/sites/recon/assets/pulse-phone.webp" loading="lazy" alt="The Pulse screen on a phone: money at risk and the oldest unexplained break" width="300" height="600"><figcaption>Pulse on a phone: money at risk, today.</figcaption></figure>
+    <figure class="full"><img src="/sites/recon/assets/p-audit.webp" loading="lazy" alt="The audit panel: audit trail intact, each entry sealed to the one before, and an audit pack to download for a date range" width="1280" height="160"><figcaption>The audit trail checked for you, and an audit pack for any dates.</figcaption></figure>
+  </div>
+  <p class="meta">Screens from the Pulsus Recon demo. The organisation and people are fictional.</p>
+</section>
+
+<section>
+  <h2>Which to choose, and when</h2>
+  <div class="grid">
+    <div class="card us">
+      <div class="when">Choose Pulsus Recon if</div>
+      <p>You reconcile bank, ATM, card or securities accounts and want every file proved, every break owned and every close signed by a second person. You also want to try it yourself and start without a project.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose Frontier if</div>
+      <p>You want a long-established reconciliation and account certification product, implemented with the vendor, across a large number of general-ledger accounts.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose BlackLine if</div>
+      <p>Your priority is the whole financial close, with account reconciliations and transaction matching beside other close and accounting modules on one platform.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose SmartStream if</div>
+      <p>You are a large or tier-one bank reconciling very high volumes across cash, securities, derivatives and treasury, with a team to run the platform.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose Duco if</div>
+      <p>You work in capital markets and need to reconcile and control trade, position and regulatory data, often in varied or unstructured formats.</p>
+    </div>
+    <div class="card">
+      <div class="when">Keep your spreadsheets if</div>
+      <p>You reconcile a few accounts, with few breaks and one person who prepares and checks. Once files, breaks and reviewers multiply, a spreadsheet can't show an auditor who prepared, who approved, and whether the file was complete.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>What makes Pulsus Recon different</h2>
+  <ul>
+    <li><strong>Proved before it's used.</strong> MT940, MT942, MT950, camt.052, camt.053, camt.054 and BAI2 are recognised from the file itself and added up against their own totals. A file that doesn't prove is refused with the reason, so a wrong reconciliation is never produced quietly.</li>
+    <li><strong>Your own layouts, taught once.</strong> Excel and CSV files from processors, custodians and your ledger are taught once. If a sender changes the headings, Pulsus stops and asks you to teach the new layout.</li>
+    <li><strong>Every break gets a name.</strong> Matching on the key columns you choose, within the tolerance you allow, two-way or three-way. What's left gets a treatment, an owner and a due date, and open items carry into the next period.</li>
+    <li><strong>Maker and checker, enforced.</strong> The preparer can't approve their own reconciliation, and the day can only be signed off when every reconciliation due is approved.</li>
+    <li><strong>Money you are still owed.</strong> Obligations link bank payments to the card settlements, remittances and invoices they pay, showing what arrived, what is short and what the counterparty still holds.</li>
+    <li><strong>An audit pack in one ZIP.</strong> The tamper-evident trail, every period with its preparer and approver, the breaks, the matching decisions, the original files and the sign-offs, for any dates.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Demo, trial and pricing</h2>
+  <p>Explore a fictional group's reconciliations in the live demo, then run your own 14-day trial with no card. Prices are published on the Plans page.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://recon.pulsus.tech/signup">Start free trial</a>
+    <a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=recon&amp;next=https%3A%2F%2Fdemo-recon.pulsus.tech%2F">Try the demo</a>
+    <a class="btn ghost" href="https://aboutrecon.pulsus.tech/plans/">See plans</a>
+  </div>
+</section>
+
+<section>
+  <h2>Sources and disclosures</h2>
+  <ol class="sources">
+    <li id="s1">Frontier Reconciliation by Trintech: <a href="https://www.trintech.com/frontier-reconciliation/">Frontier Reconciliation and Certification</a>; <a href="https://www.trintech.com/industry/financial-services/">Trintech for financial services</a>; <a href="https://www.trintech.com/case-study/first-federal-bank-achieves-an-efficient-accurate-financial-close-greater-employee-satisfaction/">First Federal Bank case study</a></li>
+    <li id="s2">Frontier, formerly Fiserv: <a href="https://finextra.com/pressarticle/97577/trintech-acquires-financial-reconciliation-business-from-fiserv">“Trintech acquires financial reconciliation business from Fiserv”, July 2023</a>; <a href="https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/brochures/frontier-trintech-brochure-1023.pdf">Frontier Reconciliation by Trintech brochure</a>; <a href="https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/brochures/Frontier_Reconciliation_Account_Certification_Brochure_0621.pdf">Account Certification brochure</a></li>
+    <li id="s3">Frontier pricing, G2: <a href="https://www.g2.com/products/frontier-by-trintech/pricing">g2.com/products/frontier-by-trintech/pricing</a></li>
+    <li id="s4">BlackLine: <a href="https://www.blackline.com/industries/financial-institutions/">BlackLine for financial institutions</a>; <a href="https://www.blackline.com/products/financial-close/transaction-matching/">Transaction Matching</a>; <a href="https://www.blackline.com/solutions/suspense-and-clearing-accounts/">suspense and clearing accounts</a>; <a href="https://www.blackline.com/solutions/financial-close/account-reconciliations">Account Reconciliations</a></li>
+    <li id="s5">BlackLine pricing: Capterra <a href="https://www.capterra.com/p/114268/Finance-Controls-Automation/">capterra.com/p/114268/Finance-Controls-Automation</a>; G2 <a href="https://www.g2.com/products/blackline/pricing">g2.com/products/blackline/pricing</a></li>
+    <li id="s6">SmartStream: <a href="https://www.smartstream-stp.com/resources/tlm-reconciliations-premium/">Smart Reconciliations Premium</a>; <a href="https://www.assetservicingtimes.com/assetservicesnews/industryarticle.php?article_id=18357">“Smartstream to release new version of Smart Reconciliations Premium”, September 2026</a>; <a href="https://www.celent.com/en/directory/companies/smart-stream/solutions/502190011">Celent solution profile (SaaS or on-premises)</a></li>
+    <li id="s7">SmartStream pricing, G2: <a href="https://www.g2.com/products/smartstream/pricing">g2.com/products/smartstream/pricing</a></li>
+    <li id="s8">Duco: <a href="https://du.co/product/reconciliation/">reconciliation software for financial markets</a> (including demos with your own data); <a href="https://du.co/">Agentic Operations for financial services</a>; solutions for <a href="https://du.co/solutions/derivatives/">derivatives</a>, <a href="https://du.co/solutions/otc-confirmations/">OTC confirmations</a>, <a href="https://du.co/solutions/crypto-holdings/">crypto holdings</a> and <a href="https://du.co/solutions/emir/">EMIR reporting</a></li>
+    <li id="s9">Duco pricing: G2 <a href="https://www.g2.com/products/duco/pricing">g2.com/products/duco/pricing</a>; TrustRadius <a href="https://www.trustradius.com/products/duco/pricing">trustradius.com/products/duco/pricing</a></li>
+  </ol>
+</section>
+
+</main>
+<footer class="wrap">
+  <p>Trintech, Frontier, Fiserv, BlackLine, SmartStream, TLM and Duco are trademarks of their respective owners. They are named here only to compare products. Pulsus Recon is not affiliated with, endorsed by or sponsored by any of them. Details checked November 2026 from public sources.</p>
+  <p>Pulsus Recon · Part of the Pulsus Intelligence Suite · A product of Tumblehill Labs, a product studio of Tumblehill Holdings LLC.</p>
+</footer>
+
+</body></html>

@@ -333,6 +333,26 @@
       "destination": "/sites/cash/plans/index.html"
     },
     {
+      "source": "/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutcash.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/cash/compare/index.html"
+    },
+    {
+      "source": "/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutcash.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/cash/compare/index.html"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -361,6 +381,26 @@
         }
       ],
       "destination": "/sites/panorama/plans/index.html"
+    },
+    {
+      "source": "/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutpanorama.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/panorama/compare/index.html"
+    },
+    {
+      "source": "/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutpanorama.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/panorama/compare/index.html"
     },
     {
       "source": "/es",
@@ -403,6 +443,26 @@
       "destination": "/sites/panorama/es/plans/index.html"
     },
     {
+      "source": "/es/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutpanorama.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/panorama/es/compare/index.html"
+    },
+    {
+      "source": "/es/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutpanorama.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/panorama/es/compare/index.html"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -433,6 +493,26 @@
       "destination": "/sites/connect/plans/index.html"
     },
     {
+      "source": "/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutconnect.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/connect/compare/index.html"
+    },
+    {
+      "source": "/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutconnect.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/connect/compare/index.html"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -461,6 +541,26 @@
         }
       ],
       "destination": "/sites/quality/plans/index.html"
+    },
+    {
+      "source": "/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutquality.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/quality/compare/index.html"
+    },
+    {
+      "source": "/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutquality.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/quality/compare/index.html"
     },
     {
       "source": "/",
@@ -543,6 +643,26 @@
       "destination": "/sites/talent/plans/index.html"
     },
     {
+      "source": "/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "abouttalent.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/talent/compare/index.html"
+    },
+    {
+      "source": "/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "abouttalent.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/talent/compare/index.html"
+    },
+    {
       "source": "/es",
       "has": [
         {
@@ -581,6 +701,26 @@
         }
       ],
       "destination": "/sites/talent/es/plans/index.html"
+    },
+    {
+      "source": "/es/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "abouttalent.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/talent/es/compare/index.html"
+    },
+    {
+      "source": "/es/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "abouttalent.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/talent/es/compare/index.html"
     },
     {
       "source": "/",
@@ -613,6 +753,26 @@
       "destination": "/sites/accord/plans/index.html"
     },
     {
+      "source": "/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutaccord.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/accord/compare/index.html"
+    },
+    {
+      "source": "/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutaccord.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/accord/compare/index.html"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -643,6 +803,26 @@
       "destination": "/sites/recon/plans/index.html"
     },
     {
+      "source": "/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutrecon.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/recon/compare/index.html"
+    },
+    {
+      "source": "/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutrecon.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/recon/compare/index.html"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -671,6 +851,26 @@
         }
       ],
       "destination": "/sites/cx/plans/index.html"
+    },
+    {
+      "source": "/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutcx.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/cx/compare/index.html"
+    },
+    {
+      "source": "/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutcx.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/cx/compare/index.html"
     },
     {
       "source": "/es",
@@ -711,6 +911,26 @@
         }
       ],
       "destination": "/sites/cx/es/plans/index.html"
+    },
+    {
+      "source": "/es/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutcx.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/cx/es/compare/index.html"
+    },
+    {
+      "source": "/es/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutcx.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/cx/es/compare/index.html"
     },
     {
       "source": "/robots.txt",
@@ -763,6 +983,26 @@
       "destination": "/sites/tech/plans/index.html"
     },
     {
+      "source": "/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "abouttech.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/tech/compare/index.html"
+    },
+    {
+      "source": "/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "abouttech.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/tech/compare/index.html"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -791,6 +1031,26 @@
         }
       ],
       "destination": "/sites/communique/plans/index.html"
+    },
+    {
+      "source": "/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutcommunique.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/communique/compare/index.html"
+    },
+    {
+      "source": "/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutcommunique.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/communique/compare/index.html"
     },
     {
       "source": "/demo",

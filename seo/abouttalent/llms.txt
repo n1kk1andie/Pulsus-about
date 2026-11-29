@@ -22,14 +22,20 @@ Pulsus Talent is performance appraisal and 360 feedback software. It runs perfor
 
 ## Price
 
-- $11 per employee a month, with every feature included. For more than 50 people, talk to us about Enterprise.
+- $11 per employee a month, minimum $1,000 a month, with every feature included. For more than 200 people, talk to us about Enterprise.
 - Prices in US dollars, as shown on the plans page: https://abouttalent.pulsus.tech/plans/
 - 14-day free trial, no card needed.
+
+## How it compares
+
+Performance appraisal for the whole organisation. The comparison with its competitors, with sources, is at https://abouttalent.pulsus.tech/compare/ (competitor details checked November 2026).
 
 ## Links
 
 - [Pulsus Talent overview](https://abouttalent.pulsus.tech/)
 - [Plans, pricing and features](https://abouttalent.pulsus.tech/plans/)
+- [Pulsus Talent vs Workday, SAP SuccessFactors, Lattice and Culture Amp: how it compares](https://abouttalent.pulsus.tech/compare/)
+- [Comparación en español, para América Latina](https://abouttalent.pulsus.tech/es/compare/)
 - [Pulsus Talent en español](https://abouttalent.pulsus.tech/es/)
 - [Precios y planes](https://abouttalent.pulsus.tech/es/plans/)
 - [Try the demo](https://executive.pulsus.tech/demo/register?app=talent&next=https%3A%2F%2Fdemo-talent.pulsus.tech%2F)

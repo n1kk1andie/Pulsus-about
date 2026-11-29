@@ -1,0 +1,335 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Nicola Anderson">
+<title>Pulsus CX vs Qualtrics (CustomerXM), Medallia, SurveyMonkey and AskNicely | Customer Experience Software Comparison</title>
+<meta name="description" content="How Pulsus CX compares with Qualtrics (CustomerXM), Medallia, SurveyMonkey and AskNicely: what each is designed for, what it covers, how to start and how to try it, with sources.">
+<link rel="canonical" href="https://aboutcx.pulsus.tech/compare/">
+<link rel="alternate" hreflang="en" href="https://aboutcx.pulsus.tech/compare/"><link rel="alternate" hreflang="es" href="https://aboutcx.pulsus.tech/es/compare/"><link rel="alternate" hreflang="x-default" href="https://aboutcx.pulsus.tech/compare/">
+<link rel="icon" href="/sites/cx/assets/emblem.webp">
+<meta property="og:type" content="website"><meta property="og:url" content="https://aboutcx.pulsus.tech/compare/">
+<meta property="og:title" content="Pulsus CX vs Qualtrics (CustomerXM), Medallia, SurveyMonkey and AskNicely | Customer Experience Software Comparison">
+<meta property="og:description" content="How Pulsus CX compares with Qualtrics (CustomerXM), Medallia, SurveyMonkey and AskNicely: what each is designed for, what it covers, how to start and how to try it, with sources.">
+<meta property="og:image" content="https://aboutcx.pulsus.tech/sites/cx/assets/og-en.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f5f1">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0}
+
+/* Layout: the Pulsus CX site's own palette and type; one reading column in six standard sections: positioning, side by side, which to choose, what's different, demo/trial/pricing, sources. */
+:root{
+  --paper:#f3f5f1; --paper2:#e6ebe3; --ink:#0b1f4d; --body:#353b4f; --mute:#5f6473;
+  --line:#d6dacf; --accent:#c8102e; --good:#1d7a46; --good-t:#e3f9ea; --card:#ffffff; --us-t:#e8edf7; --hl:#fff1a8; --hl-ink:#3d3200;
+  --display:"Sora",system-ui,sans-serif; --text:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+body{background:var(--paper);color:var(--body);font:16px/1.6 var(--text)}
+a{color:var(--ink)}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+.draft{background:var(--hl);color:var(--hl-ink);font:500 13px/1.5 var(--mono);text-align:center;padding:8px 16px}
+.draft b{font-weight:600}
+header{padding-block:28px 8px}
+.brand{font:800 15px/1 var(--display);color:var(--ink);letter-spacing:.14em}
+.brand span{color:var(--accent)}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:40px 0 12px}
+h1{font:800 clamp(30px,5vw,48px)/1.1 var(--display);color:var(--ink);margin:0 0 16px;text-wrap:balance;max-width:22ch}
+h2{font:700 clamp(22px,3vw,28px)/1.2 var(--display);color:var(--ink);margin:0 0 12px;text-wrap:balance}
+h3{font:700 17px/1.3 var(--display);color:var(--ink);margin:0 0 8px}
+p{margin:0 0 14px;max-width:66ch}
+.lede{font-size:18px}
+section{padding-block:36px;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.meta{font:400 13px/1.5 var(--mono);color:var(--mute)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:36px;align-items:center;border-top:0}
+.hero h1{font-size:clamp(30px,4.4vw,46px)}
+.heroshot{margin:0;min-width:0}
+.heroshot img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(11,31,77,.45);background:#fff}
+.heroshot figcaption{font-size:12px;color:var(--mute);margin-top:8px}
+@media (max-width:820px){.hero{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:4px 0 8px}
+.tile{display:grid;grid-template-columns:36px 1fr;column-gap:12px;row-gap:2px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.tile svg{grid-row:1/3;width:36px;height:36px;padding:7px;border-radius:9px;background:var(--us-t);fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tile b{font:700 15px/1.3 var(--display);color:var(--ink)}
+.tile span{font-size:14px;line-height:1.45}
+.chip{display:inline-block;font:500 12px/1.2 var(--text);padding:5px 9px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--body);margin:0 4px 6px 0;white-space:nowrap}
+td.us .chip{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.mini{font-size:12px;margin-left:2px}
+.note{display:block;font-size:12px;color:var(--mute)}
+td.span{color:var(--mute);font-style:italic;background:var(--card)}
+.src{display:block;font:400 11px/1.4 var(--mono);color:var(--mute);margin-top:4px;letter-spacing:.02em}
+.src a{color:var(--accent);text-decoration:none;font-weight:500}
+.src.us{color:var(--paper);opacity:.75}
+.sub{display:block;font-weight:400}
+.pl{display:inline-flex;align-items:center;gap:8px}
+.emb{width:22px;height:22px;border-radius:6px;background:#fff;padding:2px}
+.emb-chip{display:inline-flex;align-items:center;gap:6px}
+.emb-chip img{width:16px;height:16px;border-radius:4px;background:#fff}
+.scrollhint{display:none}
+@media (max-width:900px){.scrollhint{display:block;margin-top:8px}}
+
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);margin-top:18px}
+table{border-collapse:collapse;width:100%;min-width:860px;font-size:14px}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{font:600 13px/1.3 var(--text);color:var(--ink);background:var(--paper2)}
+thead th.us{background:var(--ink);color:var(--paper)}
+tbody th{font-weight:600;color:var(--ink);width:130px;min-width:130px}
+td.us{background:var(--us-t);color:var(--ink);font-weight:500}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+sup a{font:500 11px/1 var(--mono);text-decoration:none;color:var(--accent);padding-left:2px}
+.owners{background:var(--ink);color:var(--paper);border-radius:12px;padding:28px 24px;margin-top:8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.owners h2{color:var(--paper);grid-column:1/-1;margin:0}
+.owners p{color:var(--paper);opacity:.9;margin:0;font-size:15px}
+.owners b{display:block;font:700 15px/1.3 var(--display);margin-bottom:6px;opacity:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
+.card p{font-size:14px;line-height:1.5;margin-bottom:0}
+.card .when{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.card.us{border-color:var(--ink);background:var(--us-t)}
+.card.us .when{color:var(--ink)}
+.shots{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:16px;align-items:start}
+.shots figure{margin:0;min-width:0}
+.shots img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+@media (max-width:700px){.shots{grid-template-columns:1fr 1fr}.shots figure:first-child{grid-column:1/-1}}
+ul{margin:0 0 14px;padding-left:20px;max-width:70ch}
+li{margin-bottom:8px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-block;font:600 15px/1 var(--text);padding:13px 18px;border-radius:8px;text-decoration:none}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid var(--ink);color:var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ol.sources{font-size:14px;padding-left:22px;max-width:80ch}
+ol.sources li{margin-bottom:6px;overflow-wrap:anywhere}
+footer{padding-block:24px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+footer p{max-width:none}
+:root{--red:#c8102e}
+header.site{border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.nav nav{display:flex;gap:22px;margin-left:auto;font:500 15px 'IBM Plex Sans'}.nav nav a{color:var(--ink);text-decoration:none}
+@media(max-width:760px){.nav nav{display:none}}
+/* Pulsus lockup, as on the parent site: PULSUS, the product between red rules, the strapline */
+.lockup{display:inline-flex;flex-direction:column;align-items:stretch;color:var(--ink);text-decoration:none;font-family:Sora}
+.lockup .wm{font-weight:800;font-size:34px;letter-spacing:.2em;display:flex;align-items:baseline;gap:1px;margin-right:-.2em;line-height:1}
+.lockup .u{position:relative}
+.lockup .u::after{content:"";position:absolute;left:calc(50% - .085em);top:50%;width:.2em;height:.2em;margin:-.12em 0 0 -.1em;border-radius:50%;background:var(--red)}
+.lockup .prod{display:flex;align-items:center;gap:10px;font:700 12px/1 'IBM Plex Sans';letter-spacing:.5em;margin:5px 0 6px;color:var(--red)}
+.lockup .prod::before,.lockup .prod::after{content:"";flex:1;height:1.5px;background:var(--red)}
+.lockup .prod span{margin-right:-.5em}
+.lockup .tag{font:500 11.5px/1 'IBM Plex Sans';letter-spacing:.06em;text-align:center;color:var(--ink)}
+.lockup .tag b{color:var(--red);font-weight:500}
+.nav{height:92px}
+@media(max-width:760px){.lockup .wm{font-size:26px}.lockup .prod{font-size:10px;letter-spacing:.45em}.lockup .tag{font-size:10px}.nav{height:80px}}
+.shots2{grid-template-columns:minmax(0,2.6fr) minmax(0,1fr)}
+@media (max-width:700px){.shots2{grid-template-columns:1fr}.shots2 figure:last-child{max-width:300px}}
+</style>
+</head><body>
+<header class="site"><div class="wrap nav"><a class="lockup" href="/" aria-label="Pulsus CX"><span class="wm">PULS<span class="u">U</span>S</span><span class="prod"><span>CX</span></span><span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
+<nav><a href="/">The story</a><a href="/plans/">Plans &amp; features</a><a href="/compare/" aria-current="page">How it compares</a><a href="/es/compare/" hreflang="es" lang="es">Español</a></nav></div></header>
+<main class="wrap">
+
+
+<section class="hero">
+  <div class="herotext">
+    <div class="eyebrow">Pulsus CX vs Qualtrics, Medallia, SurveyMonkey and AskNicely</div>
+    <h1>Customer experience measured where it happens, and followed through.</h1>
+    <p class="lede">Pulsus CX shows where the experience gets worse, by branch and by channel, and makes sure the follow-up is checked by someone else before it closes.</p>
+    <div class="cta"><a class="btn primary" href="https://cx.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=cx&amp;next=https%3A%2F%2Fdemo-cx.pulsus.tech%2F">Try the demo</a></div>
+  </div>
+  <figure class="heroshot"><img src="/sites/cx/assets/p-pulse-en.webp" fetchpriority="high" alt="The Pulsus CX Pulse screen in the demo: enterprise NPS +40, Healthy, with CSAT, the low-effort share and responses" width="1120" height="682"><figcaption>Pulse in the Pulsus CX demo. Fictional organisation.</figcaption></figure>
+</section>
+
+<div class="tiles">
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>Every branch and channel</b><span>NPS, CSAT and CES by location and channel, against effective-dated targets.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><b>Someone else closes it</b><span>Whoever raised a follow-up, and its owner, cannot close it.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 3v18"/></svg><b>Start from a spreadsheet</b><span>Full value from an Excel or CSV import. No integrations, no project, no card.</span></div>
+</div>
+
+<section>
+  <h2>Side by side</h2>
+  <p class="meta">For banks and credit unions, retailers, hospitals and clinics, public offices, plants and service centres, and any organisation that serves customers in many places. Competitor details checked November 2026; the sources for each competitor are numbered under its name and listed at the end.</p>
+  <div class="tablebox">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col"></th>
+          <th scope="col" class="us"><span class="pl"><img class="emb" src="/sites/cx/assets/emblem.webp" alt="" width="22" height="22">Pulsus CX</span><span class="src us">This product</span></th>
+          <th scope="col">Qualtrics<span class="sub">XM for Customer Experience (CustomerXM)</span><span class="src">Sources <a href="#s1">1</a>, <a href="#s2">2</a></span></th>
+          <th scope="col">Medallia<span class="sub">Customer Experience suite</span><span class="src">Sources <a href="#s3">3</a>, <a href="#s4">4</a></span></th>
+          <th scope="col">SurveyMonkey<span class="src">Sources <a href="#s5">5</a>, <a href="#s6">6</a></span></th>
+          <th scope="col">AskNicely<span class="src">Sources <a href="#s7">7</a>, <a href="#s8">8</a></span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Designed for</th>
+          <td class="us">CX teams <em>and</em> the people who follow up in every branch and channel</td>
+          <td>Enterprise experience-management programmes</td>
+          <td>Large, multi-location enterprises</td>
+          <td>Surveys across the organisation, from free to Enterprise</td>
+          <td>Multi-location service businesses and their frontline teams</td>
+        </tr>
+        <tr>
+          <th scope="row">Best suited to</th>
+          <td class="us">Multi-location organisations of any size, including those starting from a spreadsheet</td>
+          <td>Large organisations with a CX insights team</td>
+          <td>Global brands with programmes across many touchpoints</td>
+          <td>Teams that want a familiar survey tool with CX templates</td>
+          <td>Service brands coaching frontline staff on feedback</td>
+        </tr>
+        <tr>
+          <th scope="row">Pricing</th>
+          <td class="us"><span class="chip">Published plans</span><a class="mini" href="https://aboutcx.pulsus.tech/plans/">See plans</a></td>
+          <td><span class="chip">Quote</span><span class="note">Priced on interactions</span></td>
+          <td><span class="chip">Quote</span><span class="note">Priced on experience data records</span></td>
+          <td><span class="chip">Free plan</span><span class="chip">Published plans</span><span class="chip">Enterprise quote</span></td>
+          <td><span class="chip">Published plans</span><span class="note">Starting prices, billed annually</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Try before you buy</th>
+          <td class="us"><span class="chip">Live demo</span><span class="chip">14-day free trial</span><span class="chip">No card</span></td>
+          <td><span class="chip">Free account</span><span class="chip">Demo on request</span><span class="note">CX suite features are restricted on the free account</span></td>
+          <td><span class="chip">Demo on request</span></td>
+          <td><span class="chip">Free plan</span><span class="chip">Demo on request</span></td>
+          <td><span class="chip">Demo on request</span><span class="note">Ask about trial availability</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Getting started</th>
+          <td class="us"><span class="chip">Self-service set-up</span><span class="chip">Nothing to install</span><span class="chip">No integrations needed</span></td>
+          <td><span class="chip">Through sales</span></td>
+          <td><span class="chip">Through sales</span></td>
+          <td><span class="chip">Self-service sign-up</span></td>
+          <td><span class="chip">Vendor onboarding</span></td>
+        </tr>
+        <tr>
+          <th scope="row">What's covered</th>
+          <td class="us"><span class="chip">NPS</span><span class="chip">CSAT</span><span class="chip">CES</span><span class="chip">Questionnaires &amp; pulses</span><span class="chip">Channels &amp; locations</span><span class="chip">Targets</span><span class="chip">Loyalty segments</span><span class="chip">Themes</span><span class="chip">Closed-loop follow-up</span><span class="chip">Root causes</span><span class="chip">Excel reports</span></td>
+          <td><span class="chip">CX surveys</span><span class="chip">Omnichannel CX</span><span class="chip">Frontline Locations Assist</span><span class="chip">Closing the loop</span></td>
+          <td><span class="chip">Customer Experience suite</span><span class="chip">Frontline alerts</span><span class="chip">Local trends</span><span class="chip">Contact centre suite</span><span class="chip">Branch experience packages</span></td>
+          <td><span class="chip">NPS</span><span class="chip">CSAT</span><span class="chip">CES</span><span class="chip">Dashboards</span><span class="chip">Closed-loop alerts</span><span class="chip">Kiosk surveys</span></td>
+          <td><span class="chip">NPS &amp; CSAT surveys</span><span class="chip">Workflows</span><span class="chip">Reputation Manager</span><span class="chip">Frontline coaching</span></td>
+        </tr>
+        <tr>
+          <th scope="row">How feedback comes in</th>
+          <td class="us"><span class="chip">Link</span><span class="chip">QR code</span><span class="chip">Website embed</span><span class="chip">Manual entry</span><span class="chip">Excel or CSV import</span></td>
+          <td colspan="4" class="span">All four collect across several channels, which vary by vendor and plan. Ask each how it takes in a spreadsheet of responses you already have.</td>
+        </tr>
+        <tr>
+          <th scope="row">Reading the results</th>
+          <td class="us">Fixed rules you can read. Themes classified by hand or by rule. No AI.</td>
+          <td><span class="chip">Qualtrics AI</span></td>
+          <td><span class="chip">Frontline-Ready AI</span><span class="chip">Insights Assistant</span></td>
+          <td><span class="chip">AI-powered feedback platform</span></td>
+          <td><span class="chip">Ask NiceAI</span><span class="chip">AI agents</span></td>
+        </tr>
+        <tr>
+          <th scope="row">NPS across locations</th>
+          <td class="us">Built from summed promoter and detractor counts, never by averaging location scores. Small samples flagged.</td>
+          <td colspan="4" class="span">Ask each vendor how enterprise NPS is rolled up across locations, and how small samples are shown.</td>
+        </tr>
+        <tr>
+          <th scope="row">Closing a follow-up</th>
+          <td class="us">Whoever raised it, and its owner, can never close it. Enforced on the server, on by default.</td>
+          <td colspan="4" class="span">All four support closing the loop on feedback. Who may close a case depends on how each is configured.</td>
+        </tr>
+        <tr>
+          <th scope="row">Record of changes</th>
+          <td class="us">Tamper-evident: each entry sealed to the one before</td>
+          <td colspan="4" class="span">Ask each vendor what history it keeps of changes to cases and settings, and how it is protected.</td>
+        </tr>
+        <tr>
+          <th scope="row">Across the suite</th>
+          <td class="us"><span class="chip">Pulsus Platform · Operational Health</span><span class="chip">Other Pulsus applications</span></td>
+          <td colspan="4" class="span">Each sells further products or modules, some listed under What's covered.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="meta scrollhint">Swipe the table sideways to see every product.</p>
+  <p class="meta">Moving from Delighted? Qualtrics has retired Delighted, with its product sunset on 30 June 2026 <sup><a href="#s9">9</a></sup>.</p>
+</section>
+
+<section>
+  <div class="owners">
+    <h2>Built for the branch, not only the CX team.</h2>
+    <p><b>Where it gets worse, in plain sight.</b>Every channel and location against its target, physical against digital, so the place that needs attention is obvious.</p>
+    <p><b>Follow-up with an owner.</b>Negative feedback becomes a follow-up with an owner, a priority, a due date and evidence. Action owners work it in the browser, on a phone if they like.</p>
+    <p><b>Follow the cause.</b>Group repeated complaints into one follow-up, record the root cause, and see the score before and after for that branch or channel.</p>
+  </div>
+  <div class="shots shots2">
+    <figure><img src="/sites/cx/assets/p-channels-en.webp" loading="lazy" alt="The Pulsus CX Channels screen in the demo: physical and digital channels side by side, and a by-channel table against target" width="1120" height="604"><figcaption>Channels: every channel and location against target.</figcaption></figure>
+    <figure><img src="/sites/cx/assets/actions-en.webp" loading="lazy" alt="The Pulsus CX Actions screen on a phone: an open follow-up with owner, priority, due date and status" width="360" height="568"><figcaption>Follow-ups on a phone, with owner, priority and due date.</figcaption></figure>
+  </div>
+  <p class="meta">Screens from the Pulsus CX demo. The organisation and people are fictional.</p>
+</section>
+
+<section>
+  <h2>Which to choose, and when</h2>
+  <div class="grid">
+    <div class="card us">
+      <div class="when">Choose Pulsus CX if</div>
+      <p>You serve customers in many branches, offices or channels, want to see where the experience gets worse and make sure every follow-up is checked by someone else. You also want to start from a spreadsheet and try it yourself.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose Qualtrics if</div>
+      <p>You run a large experience-management programme with an insights team, and want customer, employee and research work on one platform.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose Medallia if</div>
+      <p>You are a large, multi-location enterprise collecting signals across many touchpoints, including the contact centre, and want an established enterprise platform.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose SurveyMonkey if</div>
+      <p>You mainly need a flexible, familiar survey tool for many purposes, with NPS, CSAT and CES templates and a free plan to begin.</p>
+    </div>
+    <div class="card">
+      <div class="when">Choose AskNicely if</div>
+      <p>You run a multi-location service business and your priority is coaching frontline staff on feedback, alongside reviews and reputation.</p>
+    </div>
+    <div class="card">
+      <div class="when">Keep your spreadsheets if</div>
+      <p>You have one location, few responses and one person who reads them. Once channels, locations and follow-ups multiply, a spreadsheet makes it hard to see where things got worse and whether what you did helped.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>What makes Pulsus CX different</h2>
+  <ul>
+    <li><strong>Where, not only how much.</strong> NPS, CSAT and the low-effort share for every channel and location, on the six Pulsus bands and against targets that change on the date you set.</li>
+    <li><strong>Honest numbers.</strong> Enterprise NPS comes from the counts, never an average of location scores, and small samples are flagged before anyone reads a trend into them.</li>
+    <li><strong>Nobody closes their own follow-up.</strong> Whoever raised it and its owner cannot close it. Evidence is hashed and kept private, and every change sits in a tamper-evident history.</li>
+    <li><strong>The cause, not just the ticket.</strong> Repeated complaints are grouped into one follow-up that needs a root cause before it closes, with the score shown before and after.</li>
+    <li><strong>No integrations needed.</strong> Collect by link, QR code, website embed or manual entry, or import an Excel or CSV export with a validated preview. Results come out in Excel, or print to PDF.</li>
+    <li><strong>Part of a suite, if you want it.</strong> Pulsus CX works on its own. Connected to Pulsus Platform, NPS, CSAT, CES, recurring complaints and follow-up feed your organisation's Operational Health.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Demo, trial and pricing</h2>
+  <p>Explore a fictional organisation in the live demo, then run your own 14-day trial with no card. Prices are published on the Plans page.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://cx.pulsus.tech/signup">Start free trial</a>
+    <a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=cx&amp;next=https%3A%2F%2Fdemo-cx.pulsus.tech%2F">Try the demo</a>
+    <a class="btn ghost" href="https://aboutcx.pulsus.tech/plans/">See plans</a>
+  </div>
+</section>
+
+<section>
+  <h2>Sources and disclosures</h2>
+  <ol class="sources">
+    <li id="s1">Qualtrics XM for Customer Experience: <a href="https://www.qualtrics.com/watch-demo/frontlines/">XM for Customer Frontlines demo</a>; <a href="https://www.qualtrics.com/watch-demo/customer-experience/frontline-locations-assist/">Frontline Locations Assist</a>; <a href="https://www.qualtrics.com/watch-demo/frontlines/omnichannel-cx/">Powering an omnichannel CX programme</a>; <a href="https://www.qualtrics.com/news/new-cx-capabilities-x4-2026/">CX capabilities announced at X4 2026</a></li>
+    <li id="s2">Qualtrics pricing and free account: <a href="https://www.qualtrics.com/news/qualtrics-pricing-packaging/">“Qualtrics Launches Simplified Pricing and Packaging with New AI-Powered Suites”</a>; <a href="https://www.qualtrics.com/support/survey-platform/managing-your-account/trial-accounts/">free accounts</a>; <a href="https://www.qualtrics.com/free-account/">qualtrics.com/free-account</a></li>
+    <li id="s3">Medallia: <a href="https://www.medallia.com/suite/customer-experience/">Medallia Customer Experience</a>; <a href="https://www.medallia.com/blog/2026-h2-product-release/">2026 H2 product release</a>; <a href="https://www.medallia.com/xchange/retail-banking-branch-experience/">Retail Banking Branch Experience</a>; <a href="https://www.medallia.com/products/contact-center-tour/">Contact Center Suite</a></li>
+    <li id="s4">Medallia pricing model: <a href="https://www.medallia.com/pricing/">medallia.com/pricing</a></li>
+    <li id="s5">SurveyMonkey: <a href="https://www.surveymonkey.com/mp/customer-feedback/">customer feedback</a>; <a href="https://www.surveymonkey.com/events/premium-enterprise-demo/">Enterprise feedback management and demo</a>; <a href="https://www.surveymonkey.com/use-cases/net-promoter-score/">NPS</a>; <a href="https://www.surveymonkey.com/use-cases/customer-effort-score/">customer effort score</a>; <a href="https://www.surveymonkey.com/product/features/dashboards/">dashboards</a></li>
+    <li id="s6">SurveyMonkey plans: <a href="https://www.surveymonkey.com/pricing/individual/details/">surveymonkey.com/pricing</a></li>
+    <li id="s7">AskNicely: <a href="https://www.asknicely.com/">asknicely.com</a>; <a href="https://www.asknicely.com/product/cx-surveys">CX surveys</a>; <a href="https://www.asknicely.com/product/frontline-training-platform">frontline training</a>; <a href="https://www.asknicely.com/blog/asknicely-launches-reputation-manager">Reputation Manager</a>; <a href="https://www.asknicely.com/blog/asknicely-launches-ask-niceai">Ask NiceAI</a>; <a href="https://www.asknicely.com/blog/asknicely-launches-ai-agents">AI agents</a></li>
+    <li id="s8">AskNicely plans, demo and onboarding: <a href="https://www.asknicely.com/pricing">asknicely.com/pricing</a></li>
+    <li id="s9">Delighted: <a href="https://help.delighted.com/article/840-delighted-sunset-faq">Delighted sunset FAQ</a>; <a href="https://delighted.com/?p=25877">“Delighted Product sunset on June 30, 2026”</a></li>
+  </ol>
+</section>
+
+</main>
+<footer class="wrap">
+  <p>Qualtrics, CustomerXM, Delighted, Medallia, SurveyMonkey and AskNicely are trademarks of their respective owners. They are named here only to compare products. Pulsus CX is not affiliated with, endorsed by or sponsored by any of them. Details checked November 2026 from public sources.</p>
+  <p>Pulsus CX · Part of the Pulsus Intelligence Suite · A product of Tumblehill Labs, a product studio of Tumblehill Holdings LLC.</p>
+</footer>
+
+</body></html>

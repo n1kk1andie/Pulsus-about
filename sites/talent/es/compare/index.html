@@ -1,0 +1,334 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Nicola Anderson">
+<title>Pulsus Talent vs Buk, Rankmi, Evaluar y SAP SuccessFactors | Comparación de software de evaluación del desempeño</title>
+<meta name="description" content="Cómo se compara Pulsus Talent con Buk, Rankmi, Evaluar y SAP SuccessFactors: para qué está pensado cada uno, qué cubre, cómo empezar y cómo probarlo, con fuentes.">
+<link rel="canonical" href="https://abouttalent.pulsus.tech/es/compare/">
+<link rel="alternate" hreflang="en" href="https://abouttalent.pulsus.tech/compare/"><link rel="alternate" hreflang="es" href="https://abouttalent.pulsus.tech/es/compare/"><link rel="alternate" hreflang="x-default" href="https://abouttalent.pulsus.tech/compare/">
+<link rel="icon" href="/sites/talent/assets/emblem.webp">
+<meta property="og:type" content="website"><meta property="og:url" content="https://abouttalent.pulsus.tech/es/compare/"><meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Pulsus Talent vs Buk, Rankmi, Evaluar y SAP SuccessFactors | Comparación de software de evaluación del desempeño">
+<meta property="og:description" content="Cómo se compara Pulsus Talent con Buk, Rankmi, Evaluar y SAP SuccessFactors: para qué está pensado cada uno, qué cubre, cómo empezar y cómo probarlo, con fuentes.">
+<meta property="og:image" content="https://abouttalent.pulsus.tech/sites/talent/assets/og-es.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f5f1">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0}
+
+/* Layout: the Pulsus Talent site's own palette and type; one reading column in the standard sections: positioning, side by side, which to choose, what's different, demo/trial/pricing, sources. */
+:root{
+  --paper:#f3f5f1; --paper2:#e6ebe3; --ink:#0b1f4d; --body:#353b4f; --mute:#5f6473;
+  --line:#d6dacf; --accent:#c8102e; --good:#1d7a46; --good-t:#e3f9ea; --card:#ffffff; --us-t:#e8edf7; --hl:#fff1a8; --hl-ink:#3d3200;
+  --display:"Sora",system-ui,sans-serif; --text:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+body{background:var(--paper);color:var(--body);font:16px/1.6 var(--text)}
+a{color:var(--ink)}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+.draft{background:var(--hl);color:var(--hl-ink);font:500 13px/1.5 var(--mono);text-align:center;padding:8px 16px}
+.draft b{font-weight:600}
+header{padding-block:28px 8px}
+.brand{font:800 15px/1 var(--display);color:var(--ink);letter-spacing:.14em}
+.brand span{color:var(--accent)}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:40px 0 12px}
+h1{font:800 clamp(30px,5vw,48px)/1.1 var(--display);color:var(--ink);margin:0 0 16px;text-wrap:balance;max-width:22ch}
+h2{font:700 clamp(22px,3vw,28px)/1.2 var(--display);color:var(--ink);margin:0 0 12px;text-wrap:balance}
+h3{font:700 17px/1.3 var(--display);color:var(--ink);margin:0 0 8px}
+p{margin:0 0 14px;max-width:66ch}
+.lede{font-size:18px}
+section{padding-block:36px;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.meta{font:400 13px/1.5 var(--mono);color:var(--mute)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:36px;align-items:center;border-top:0}
+.hero h1{font-size:clamp(30px,4.4vw,46px)}
+.heroshot{margin:0;min-width:0}
+.heroshot img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(11,31,77,.45);background:#fff}
+.heroshot figcaption{font-size:12px;color:var(--mute);margin-top:8px}
+@media (max-width:820px){.hero{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:4px 0 8px}
+.tile{display:grid;grid-template-columns:36px 1fr;column-gap:12px;row-gap:2px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.tile svg{grid-row:1/3;width:36px;height:36px;padding:7px;border-radius:9px;background:var(--us-t);fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tile b{font:700 15px/1.3 var(--display);color:var(--ink)}
+.tile span{font-size:14px;line-height:1.45}
+.chip{display:inline-block;font:500 12px/1.2 var(--text);padding:5px 9px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--body);margin:0 4px 6px 0;white-space:nowrap}
+td.us .chip{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.mini{font-size:12px;margin-left:2px}
+.note{display:block;font-size:12px;color:var(--mute)}
+td.span{color:var(--mute);font-style:italic;background:var(--card)}
+.src{display:block;font:400 11px/1.4 var(--mono);color:var(--mute);margin-top:4px;letter-spacing:.02em}
+.src a{color:var(--accent);text-decoration:none;font-weight:500}
+.src.us{color:var(--paper);opacity:.75}
+.sub{display:block;font-weight:400}
+.pl{display:inline-flex;align-items:center;gap:8px}
+.emb{width:22px;height:22px;border-radius:6px;background:#fff;padding:2px}
+.emb-chip{display:inline-flex;align-items:center;gap:6px}
+.emb-chip img{width:16px;height:16px;border-radius:4px;background:#fff}
+.scrollhint{display:none}
+@media (max-width:900px){.scrollhint{display:block;margin-top:8px}}
+
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);margin-top:18px}
+table{border-collapse:collapse;width:100%;min-width:860px;font-size:14px}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{font:600 13px/1.3 var(--text);color:var(--ink);background:var(--paper2)}
+thead th.us{background:var(--ink);color:var(--paper)}
+tbody th{font-weight:600;color:var(--ink);width:130px;min-width:130px}
+td.us{background:var(--us-t);color:var(--ink);font-weight:500}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+sup a{font:500 11px/1 var(--mono);text-decoration:none;color:var(--accent);padding-left:2px}
+.owners{background:var(--ink);color:var(--paper);border-radius:12px;padding:28px 24px;margin-top:8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.owners h2{color:var(--paper);grid-column:1/-1;margin:0}
+.owners p{color:var(--paper);opacity:.9;margin:0;font-size:15px}
+.owners b{display:block;font:700 15px/1.3 var(--display);margin-bottom:6px;opacity:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
+.card p{font-size:14px;line-height:1.5;margin-bottom:0}
+.card .when{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.card.us{border-color:var(--ink);background:var(--us-t)}
+.card.us .when{color:var(--ink)}
+.shots{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:16px;align-items:start}
+.shots figure{margin:0;min-width:0}
+.shots img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+@media (max-width:700px){.shots{grid-template-columns:1fr 1fr}.shots figure:first-child{grid-column:1/-1}}
+ul{margin:0 0 14px;padding-left:20px;max-width:70ch}
+li{margin-bottom:8px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-block;font:600 15px/1 var(--text);padding:13px 18px;border-radius:8px;text-decoration:none}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid var(--ink);color:var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ol.sources{font-size:14px;padding-left:22px;max-width:80ch}
+ol.sources li{margin-bottom:6px;overflow-wrap:anywhere}
+footer{padding-block:24px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+footer p{max-width:none}
+:root{--red:#c8102e}
+header.site{border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.nav nav{display:flex;gap:22px;margin-left:auto;font:500 15px 'IBM Plex Sans'}.nav nav a{color:var(--ink);text-decoration:none}
+@media(max-width:760px){.nav nav{display:none}}
+/* Pulsus lockup, as on the parent site: PULSUS, the product between red rules, the strapline */
+.lockup{display:inline-flex;flex-direction:column;align-items:stretch;color:var(--ink);text-decoration:none;font-family:Sora}
+.lockup .wm{font-weight:800;font-size:34px;letter-spacing:.2em;display:flex;align-items:baseline;gap:1px;margin-right:-.2em;line-height:1}
+.lockup .u{position:relative}
+.lockup .u::after{content:"";position:absolute;left:calc(50% - .085em);top:50%;width:.2em;height:.2em;margin:-.12em 0 0 -.1em;border-radius:50%;background:var(--red)}
+.lockup .prod{display:flex;align-items:center;gap:10px;font:700 12px/1 'IBM Plex Sans';letter-spacing:.5em;margin:5px 0 6px;color:var(--red)}
+.lockup .prod::before,.lockup .prod::after{content:"";flex:1;height:1.5px;background:var(--red)}
+.lockup .prod span{margin-right:-.5em}
+.lockup .tag{font:500 11.5px/1 'IBM Plex Sans';letter-spacing:.06em;text-align:center;color:var(--ink)}
+.lockup .tag b{color:var(--red);font-weight:500}
+.nav{height:92px}
+@media(max-width:760px){.lockup .wm{font-size:26px}.lockup .prod{font-size:10px;letter-spacing:.45em}.lockup .tag{font-size:10px}.nav{height:80px}}
+.langs{display:flex;align-items:center;gap:2px;font:600 13px 'IBM Plex Mono',monospace;color:var(--mute)}
+.langs a{color:var(--ink);text-decoration:none;padding:6px 6px;border-radius:6px}.langs a[aria-current]{color:var(--red);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){.langs{margin-left:auto}}
+</style>
+</head><body>
+<header class="site"><div class="wrap nav"><a class="lockup" href="/es/" aria-label="Pulsus Talent"><span class="wm">PULS<span class="u">U</span>S</span><span class="prod"><span>TALENT</span></span><span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
+<nav aria-label="Principal"><a href="/es/">La historia</a><a href="/es/plans/">Planes y funciones</a><a href="/es/compare/" aria-current="page">Cómo se compara</a></nav>
+<span class="langs"><a href="/compare/" hreflang="en" lang="en">EN</a><span aria-hidden="true">|</span><a href="/es/compare/" hreflang="es" lang="es" aria-current="true">ES</a></span></div></header>
+<main class="wrap">
+
+
+<section class="hero">
+  <div class="herotext">
+    <div class="eyebrow">Pulsus Talent vs Buk, Rankmi, Evaluar y SAP SuccessFactors</div>
+    <h1>El especialista en desempeño, sucesión y desarrollo.</h1>
+    <p class="lede">Varias de las plataformas de personas más usadas en la región reúnen nómina, administración de personal y talento. Pulsus Talent se dedica a la evaluación del desempeño, la calibración, la matriz 9-box, la retroalimentación 360 anónima, la sucesión y los planes de desarrollo, y trabaja junto al sistema de nómina o de RR. HH. que ya tienes.</p>
+    <div class="cta"><a class="btn primary" href="https://talent.pulsus.tech/signup">Comenzar prueba gratuita</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=talent&amp;next=https%3A%2F%2Fdemo-talent.pulsus.tech%2F">Probar demo</a></div>
+  </div>
+  <figure class="heroshot"><img src="/sites/talent/assets/p-ninebox.webp" fetchpriority="high" alt="Matriz 9-box de Pulsus Talent: dos personas como Star, una como High performer y dos como Inconsistent player, con un sucesor sugerido debajo" width="1024" height="614"><figcaption>La matriz 9-box en la demo de Pulsus Talent (pantalla en inglés). Organización ficticia.</figcaption></figure>
+</section>
+
+<div class="tiles">
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 20h14M6 8h12M6 8l-3 6h6zM18 8l-3 6h6z"/></svg><b>Calificaciones que puedes defender</b><span>Calibración con un motivo para cada cambio. Nadie aprueba ni calibra su propia calificación.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5M11 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5"/></svg><b>360 sin exponer a nadie</b><span>Las respuestas de un grupo solo aparecen cuando han respondido al menos tres de sus integrantes.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg><b>Junto a tu nómina, sin un proyecto</b><span>Funciona al lado de tu sistema de RR. HH. Configuración por tu cuenta, demo en vivo y prueba gratuita de 14 días sin tarjeta.</span></div>
+</div>
+
+<section>
+  <h2>Lado a lado</h2>
+  <p class="meta">Para empresas grandes, bancos, cooperativas, organismos públicos y organizaciones con varias sedes, en México, Colombia, Chile, Panamá, República Dominicana y el resto de la región. Datos de la competencia revisados en noviembre de 2026; las fuentes de cada uno están numeradas bajo su nombre y listadas al final.</p>
+  <div class="tablebox">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col"></th>
+          <th scope="col" class="us"><span class="pl"><img class="emb" src="/sites/talent/assets/emblem.webp" alt="" width="22" height="22">Pulsus Talent</span><span class="src us">Este producto</span></th>
+          <th scope="col">Buk<span class="sub">Gestión del desempeño</span><span class="src">Fuentes <a href="#s1">1</a>, <a href="#s2">2</a></span></th>
+          <th scope="col">Rankmi<span class="sub">Talento y desarrollo</span><span class="src">Fuentes <a href="#s3">3</a>, <a href="#s4">4</a></span></th>
+          <th scope="col">Evaluar<span class="sub">Evaluación de desempeño</span><span class="src">Fuentes <a href="#s5">5</a>, <a href="#s6">6</a></span></th>
+          <th scope="col">SAP SuccessFactors<span class="sub">Performance &amp; Goals</span><span class="src">Fuentes <a href="#s7">7</a>, <a href="#s8">8</a></span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Pensado para</th>
+          <td class="us">RR. HH., responsables <em>y</em> cada persona evaluada: desempeño, sucesión y desarrollo</td>
+          <td>Plataforma integral de RR. HH.: remuneraciones, asistencia, beneficios, desarrollo organizacional y más</td>
+          <td>Gestión de personas: talento y desarrollo, y administración de personal y nómina</td>
+          <td>Selección, evaluación y desarrollo del talento, con pruebas psicométricas</td>
+          <td>Metas y desempeño dentro de la suite de RR. HH. de SAP</td>
+        </tr>
+        <tr>
+          <th scope="row">Más adecuado para</th>
+          <td class="us">Empleadores grandes, bancos, cooperativas y organismos públicos que quieren un especialista en evaluación</td>
+          <td>Empresas que quieren nómina local y RR. HH. en una plataforma, en Chile, Perú, Colombia o México</td>
+          <td>Empresas latinoamericanas que buscan una suite de personas con talento y nómina</td>
+          <td>Equipos que seleccionan y evalúan por competencias con pruebas psicométricas</td>
+          <td>Organizaciones grandes y globales que trabajan con SAP</td>
+        </tr>
+        <tr>
+          <th scope="row">Precios</th>
+          <td class="us"><span class="chip">Planes publicados</span><a class="mini" href="/es/plans/">Ver planes</a></td>
+          <td><span class="chip">Cotización</span><span class="note">Según colaboradores y módulos</span></td>
+          <td><span class="chip">Consultar al proveedor</span></td>
+          <td><span class="chip">Cotización</span><span class="note">Paquetes según volumen</span></td>
+          <td><span class="chip">Cotización</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Probar antes de comprar</th>
+          <td class="us"><span class="chip">Demo en vivo</span><span class="chip">Prueba gratuita de 14 días</span><span class="chip">Sin tarjeta</span></td>
+          <td><span class="chip">Demo sin costo</span><span class="note">Previa llamada con el proveedor</span></td>
+          <td><span class="chip">Demo personalizada</span><span class="note">Consulta por pruebas</span></td>
+          <td><span class="chip">Demo gratuita</span><span class="note">Consulta por pruebas</span></td>
+          <td><span class="chip">Demo a solicitud</span><span class="chip">Prueba gratuita con datos de ejemplo</span><span class="note">Prueba de SuccessFactors HCM, con parte de las funciones</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Cómo empezar</th>
+          <td class="us"><span class="chip">Configuración por tu cuenta</span><span class="chip">Nada que instalar</span></td>
+          <td><span class="chip">Implementación con el proveedor</span></td>
+          <td><span class="chip">Demo y propuesta comercial</span></td>
+          <td><span class="chip">Demo con un especialista</span></td>
+          <td><span class="chip">Socio de implementación</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Qué cubre</th>
+          <td class="us"><span class="chip">Metas</span><span class="chip">Autoevaluación</span><span class="chip">Revisión del responsable</span><span class="chip">Aprobación y confirmación</span><span class="chip">Calibración</span><span class="chip">9-box</span><span class="chip">Retroalimentación 360</span><span class="chip">Planes de desarrollo</span><span class="chip">Sucesión</span><span class="chip">Reuniones 1:1</span><span class="chip">Planes de mejora</span><span class="chip">Encuestas de pulso</span><span class="chip">Informes</span></td>
+          <td><span class="chip">Evaluación de desempeño</span><span class="chip">Objetivos y competencias</span><span class="chip">Ascendente y de pares</span><span class="chip">Calibración</span><span class="chip">Nine Box</span><span class="chip">Planes de acción</span><span class="chip">Remuneraciones</span><span class="chip">Asistencia</span></td>
+          <td><span class="chip">Desempeño 90° a 360°</span><span class="chip">Calibración</span><span class="chip">Matriz 9Box</span><span class="chip">Sucesión</span><span class="chip">Planes de desarrollo individual</span><span class="chip">Nómina</span></td>
+          <td><span class="chip">Desempeño 90° a 360°</span><span class="chip">OKR</span><span class="chip">Plan de desarrollo individual</span><span class="chip">Nine Box</span><span class="chip">Potencial y sucesión</span><span class="chip">Pruebas psicométricas</span><span class="chip">Selección</span></td>
+          <td><span class="chip">Gestión de metas</span><span class="chip">Gestión del desempeño</span><span class="chip">Evaluaciones 360</span><span class="chip">Calibración</span><span class="chip">Matriz</span><span class="chip">Desarrollo de carrera y talento</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Además de desempeño</th>
+          <td class="us"><span class="chip">Pulsus Panorama · metas ligadas a la estrategia</span><span class="chip">Pulsus Platform · salud operativa</span><span class="chip">Inicio de sesión con Microsoft</span></td>
+          <td colspan="4" class="span">Cada uno ofrece otros módulos o productos, listados en Qué cubre.</td>
+        </tr>
+        <tr>
+          <th scope="row">Calibración</th>
+          <td class="us">Un motivo para cada cambio, nadie calibra su propia calificación, frente a una distribución guía que tú defines, estricta u orientativa</td>
+          <td colspan="4" class="span">Cómo se registran los cambios y sus motivos depende de cada producto y de su configuración. Pregunta a cada proveedor.</td>
+        </tr>
+        <tr>
+          <th scope="row">Anonimato en el 360</th>
+          <td class="us">Un grupo solo se muestra con tres o más respuestas; los grupos más pequeños se agrupan o permanecen ocultos</td>
+          <td colspan="4" class="span">Las evaluaciones de varias fuentes se ofrecen de distintas formas. Pregunta a cada proveedor cómo protege a los grupos pequeños de evaluadores.</td>
+        </tr>
+        <tr>
+          <th scope="row">Historial de cambios</th>
+          <td class="us">A prueba de manipulación: cada cambio de calificación guarda quién, qué, cuándo y por qué</td>
+          <td colspan="4" class="span">Pregunta a cada proveedor cómo guarda y protege el historial de cambios.</td>
+        </tr>
+        <tr>
+          <th scope="row">Protección de datos</th>
+          <td class="us">Los registros de cada organización se guardan cifrados, con claves propias de esa organización, en almacenamiento privado</td>
+          <td colspan="4" class="span">Pregunta a cada proveedor cómo cifra los datos y dónde se guardan.</td>
+        </tr>
+        <tr>
+          <th scope="row">Tu marco</th>
+          <td class="us">Tus propios objetivos y comportamientos, calificados de 1 a 5 frente a un estándar de 3,50, con secciones de conducta y riesgo donde tu sector las necesite</td>
+          <td colspan="4" class="span">Todos permiten configurar formularios, competencias u objetivos. Qué se puede cambiar, y quién lo cambia, depende de la configuración.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="meta scrollhint">Desliza la tabla hacia un lado para ver todos los productos.</p>
+</section>
+
+<section>
+  <div class="owners">
+    <h2>Pensado para todos los que participan en la evaluación, no solo RR. HH.</h2>
+    <p><b>Cada persona ve su parte.</b>Las personas se autoevalúan, siguen sus metas y confirman su evaluación. Los responsables ven a su equipo. RR. HH. ve toda la organización.</p>
+    <p><b>Controles dentro de cada paso.</b>Nadie aprueba su propia evaluación ni una que haya enviado, y nadie calibra su propia calificación. Cada cambio guarda quién, qué, cuándo y por qué.</p>
+    <p><b>De las calificaciones a la cobertura.</b>La matriz 9-box sugiere sucesores de las casillas superiores, y la sucesión muestra quién cubre mañana cada puesto crítico y quién podría asumirlo.</p>
+  </div>
+  <div class="shots">
+    <figure><img src="/sites/talent/assets/p-calib.webp" loading="lazy" alt="Sesión de calibración de Pulsus Talent para gerentes de operaciones: la distribución frente a la guía en cada banda y la calificación propuesta de cada persona" width="1024" height="614"><figcaption>Calibración: calificaciones comparadas en un grupo, frente a una guía.</figcaption></figure>
+    <figure><img src="/sites/talent/assets/appraisal-phone.webp" loading="lazy" alt="La evaluación de una persona en un teléfono: puntuación total de 4,33, Supera las expectativas, calibrada" width="360" height="612"><figcaption>Una evaluación en el teléfono, desde el navegador.</figcaption></figure>
+    <figure><img src="/sites/talent/assets/p-succession.webp" loading="lazy" alt="Sucesión en Pulsus Talent: puestos críticos, cobertura de emergencia, preparación y acciones de desarrollo vencidas" width="1024" height="614"><figcaption>Sucesión: cobertura y preparación de cada puesto crítico.</figcaption></figure>
+  </div>
+  <p class="meta">Pantallas de la demo de Pulsus Talent, en inglés. La organización y las personas son ficticias. La aplicación también se puede usar en español.</p>
+</section>
+
+<section>
+  <h2>Cuál elegir, y cuándo</h2>
+  <div class="grid">
+    <div class="card us">
+      <div class="when">Elige Pulsus Talent si</div>
+      <p>Quieres evaluaciones, calibración, 360 anónimo, sucesión y planes de desarrollo para toda la organización, con tus propios objetivos y comportamientos, sin cambiar tu sistema de nómina o de RR. HH. Y quieres probarlo tú mismo y empezar sin un proyecto.</p>
+    </div>
+    <div class="card">
+      <div class="when">Elige Buk si</div>
+      <p>Necesitas remuneraciones según la normativa local, asistencia y beneficios en una sola plataforma, y prefieres tener el módulo de desempeño en el mismo lugar.</p>
+    </div>
+    <div class="card">
+      <div class="when">Elige Rankmi si</div>
+      <p>Buscas un solo proveedor latinoamericano para talento y desarrollo y administración de personal y nómina, con oferta adaptada a cada país.</p>
+    </div>
+    <div class="card">
+      <div class="when">Elige Evaluar si</div>
+      <p>Tu prioridad es seleccionar y evaluar por competencias con pruebas psicométricas, y quieres desempeño, potencial y Nine Box con el mismo proveedor.</p>
+    </div>
+    <div class="card">
+      <div class="when">Elige SAP SuccessFactors si</div>
+      <p>Tu organización es grande o global, trabaja con SAP y cuenta con el equipo o el socio para configurar Performance &amp; Goals y el desarrollo de carrera y talento en varios países.</p>
+    </div>
+    <div class="card">
+      <div class="when">Sigue con formularios y hojas de cálculo si</div>
+      <p>Tienes pocas personas y un solo evaluador. Cuando las evaluaciones pasan por varios responsables, calibración y aprobación, los archivos hacen difícil saber cuáles están atascadas y por qué cambió una calificación.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Qué hace diferente a Pulsus Talent</h2>
+  <ul>
+    <li><strong>Un especialista que convive con tu nómina.</strong> Pulsus Talent no hace nómina ni administración de personal. Incorpora a tu gente desde una hoja de cálculo o con una sincronización diaria con tu sistema de RR. HH., el personal inicia sesión con Microsoft, y las claves de API y los webhooks conectan tus propios sistemas.</li>
+    <li><strong>Una evaluación, de principio a fin.</strong> Metas, autoevaluación, revisión del responsable, calibración, aprobación y confirmación, en orden, con una fecha y un nombre en cada paso. Confirmar acusa recibo, no expresa conformidad.</li>
+    <li><strong>Calificaciones justas, motivos registrados.</strong> Quienes calibran comparan las calificaciones de un grupo frente a una distribución guía, de forma estricta u orientativa. Cada cambio necesita un motivo, y el historial de calificaciones muestra si ha sido alterado.</li>
+    <li><strong>Anonimato desde el diseño.</strong> Los grupos 360 solo aparecen cuando han respondido al menos tres personas, y las encuestas de pulso solo cuando han respondido suficientes. Nadie, ni la persona, ni su responsable, ni RR. HH., ve las respuestas de un evaluador concreto.</li>
+    <li><strong>Tus palabras, tu sector, tu idioma.</strong> Parte de un marco neutral y cambia cada palabra, o añade secciones de conducta y riesgo donde tu regulador las espere. La aplicación se puede usar en español, y los informes salen en español o en inglés.</li>
+    <li><strong>Datos de personas, cifrados.</strong> Los registros de cada organización se guardan cifrados, con claves de datos propias de esa organización, en almacenamiento privado. Conectado a Pulsus Platform, solo comparte cifras y porcentajes, nunca un nombre ni una puntuación.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Demo, prueba y precios</h2>
+  <p>Explora una organización ficticia en la demo en vivo y después haz tu propia prueba de 14 días, sin tarjeta. Los precios están publicados en la página de planes.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://talent.pulsus.tech/signup">Comenzar prueba gratuita</a>
+    <a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=talent&amp;next=https%3A%2F%2Fdemo-talent.pulsus.tech%2F">Probar demo</a>
+    <a class="btn ghost" href="/es/plans/">Ver planes y funciones</a>
+  </div>
+</section>
+
+<section>
+  <h2>Fuentes y avisos</h2>
+  <p class="meta">Fuentes públicas, revisado en noviembre de 2026.</p>
+  <ol class="sources">
+    <li id="s1">Buk: <a href="https://www.buk.cl/productos">plataforma integral de RR. HH. (productos)</a>; <a href="https://www.buk.cl/sistema-evaluacion-de-desempeno">gestión de desempeño</a>; <a href="https://supportcenter.buk.cl/hc/en-us/articles/42901292392987-Performance-Management-Module">módulo de gestión de desempeño (centro de ayuda)</a>; <a href="https://supportcenter.buk.cl/hc/es-419/articles/48773030397083--Qu%C3%A9-es-la-Calibraci%C3%B3n">¿Qué es la calibración?</a>; <a href="https://supportcenter.buk.cl/hc/es-419/articles/48772145934747--Qu%C3%A9-es-el-Ninebox">¿Qué es el Ninebox?</a>; <a href="https://www.buk.cl/planes-de-accion">planes de acción</a></li>
+    <li id="s2">Buk, países, demo y precios: <a href="https://www.buk.cl/preguntas-frecuentes-buk">preguntas frecuentes (Chile)</a>; <a href="https://www.buk.mx/preguntas-frecuentes-buk">preguntas frecuentes (México): demo sin costo, cotización e implementación</a></li>
+    <li id="s3">Rankmi: <a href="https://www.rankmi.com/talento-y-desarrollo/desempeno">evaluación de desempeño</a>; <a href="https://www.rankmi.com/es/productos/matriz-de-talento-9box">matriz 9Box</a>; <a href="https://www.rankmi.com/es-co/talento-y-desarrollo/9box-y-sucesion">9Box y planes de sucesión</a>; <a href="https://www.rankmi.com/administracion-y-nomina">administración de personas y nómina</a></li>
+    <li id="s4">Rankmi, empresa y demo: <a href="https://www.rankmi.com/">rankmi.com (solicitar demo)</a>; <a href="https://www.rankmi.com/nosotros/sobre-rankmi">sobre Rankmi</a></li>
+    <li id="s5">Evaluar: <a href="https://www.evaluar.com/">software de selección, evaluación y desarrollo de talento</a>; <a href="https://evaluar.com/evaluaciones-talento-humano/evaluaciones-de-desempeno-360">evaluación de desempeño 360°</a>; <a href="https://www.evaluar.com/software-seleccion-personal-ia/nine-box/">matriz Nine Box</a>; <a href="https://www.evaluar.com/software-seleccion-personal-ia/potencial/">potencial y sucesión</a></li>
+    <li id="s6">Evaluar, precios y demo: <a href="https://www.evaluar.com/software-seleccion-personal-ia/evaluaciones-psicometricas/">pruebas psicométricas (paquetes y demo gratuita)</a>; <a href="https://www.evaluar.com/pymes/">planes para pymes</a></li>
+    <li id="s7">SAP SuccessFactors: <a href="https://www.sap.com/latinamerica/products/hcm/performance-goals.html">Performance and Goals (Latinoamérica)</a>; <a href="https://www.sap.com/latinamerica/products/hcm/performance-goals/features.html">funciones</a>; <a href="https://assets.cdn.sap.com/agreements/product-policy/css/service-specifications/feature-scope-description-for-sap-successfactors-performance-and-goals-english-v10-2025.pdf">descripción del alcance de Performance and Goals (2025, en inglés)</a>; <a href="https://help.sap.com/docs/successfactors-career-and-talent-development/implementing-and-managing-succession/enabling-matrix-grid-reports?locale=en-US">Career and Talent Development: informes de matriz (en inglés)</a></li>
+    <li id="s8">SAP SuccessFactors, precios y prueba: <a href="https://www.sap.com/products/hcm/performance-goals/pricing.html">precios de Performance and Goals (solicitar cotización)</a>; <a href="https://www.sap.com/products/hcm/trial.html">prueba gratuita de SAP SuccessFactors HCM</a></li>
+  </ol>
+</section>
+
+</main>
+<footer class="wrap">
+  <p>Buk, Rankmi, Evaluar, SAP y SuccessFactors son marcas de sus respectivos titulares. Se mencionan aquí solo para comparar productos. Pulsus Talent no está afiliado, respaldado ni patrocinado por ninguno de ellos. Datos revisados en noviembre de 2026 a partir de fuentes públicas.</p>
+  <p>Pulsus Talent · Parte de Pulsus Intelligence Suite · Un producto de Tumblehill Labs, estudio de productos de Tumblehill Holdings LLC.</p>
+</footer>
+
+</body></html>

@@ -22,10 +22,15 @@ Pulsus Communiqué is customer correspondence management software. It creates, p
 - Prices in US dollars, as shown on the plans page: https://aboutcommunique.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 
+## How it compares
+
+Customer letters you can account for, not only send. The comparison with its competitors, with sources, is at https://aboutcommunique.pulsus.tech/compare/ (competitor details checked November 2026).
+
 ## Links
 
 - [Pulsus Communiqué overview](https://aboutcommunique.pulsus.tech/)
 - [Plans, pricing and features](https://aboutcommunique.pulsus.tech/plans/)
+- [Pulsus Communiqué vs Quadient Inspire, OpenText Communications (Exstream), SmartCOMM and Precisely EngageOne: how it compares](https://aboutcommunique.pulsus.tech/compare/)
 - [Try the demo](https://demo-letters.pulsus.tech/)
 - [Start a free trial](https://letters.pulsus.tech/signup)
 - [Sign in to Pulsus Communiqué](https://letters.pulsus.tech/signin) (the app, for customers)

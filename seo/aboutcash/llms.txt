@@ -24,10 +24,15 @@ Pulsus Cash is cash management software for tills, vaults and treasury. It bring
 - Prices in US dollars, as shown on the plans page: https://aboutcash.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 
+## How it compares
+
+Branch cash control, from the till count to Treasury. The comparison with its competitors, with sources, is at https://aboutcash.pulsus.tech/compare/ (competitor details checked November 2026).
+
 ## Links
 
 - [Pulsus Cash overview](https://aboutcash.pulsus.tech/)
 - [Plans, pricing and features](https://aboutcash.pulsus.tech/plans/)
+- [Pulsus Cash vs Diebold Nixdorf Vynamic, NCR Atleos, Fiserv and Glory: how it compares](https://aboutcash.pulsus.tech/compare/)
 - [Try the demo](https://executive.pulsus.tech/demo/register?app=cash&next=https%3A%2F%2Fdemo-cash.pulsus.tech%2F)
 - [Start a free trial](https://cash.pulsus.tech/signup)
 - [Sign in to Pulsus Cash](https://cash.pulsus.tech/login) (the app, for customers)
