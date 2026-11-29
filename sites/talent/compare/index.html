@@ -180,6 +180,14 @@ footer p{max-width:none}
 .disclose p{max-width:none}
 main.wrap{padding-top:0}
 @media(min-width:1100px){.tablebox table:not(.cap){min-width:0;table-layout:fixed;font-size:13px}.tablebox table:not(.cap) th,.tablebox table:not(.cap) td{padding:10px 9px}.tablebox table:not(.cap) tbody th{width:112px;min-width:0}.tablebox table:not(.cap) .chip{white-space:normal;font-size:11.5px;padding:4px 8px}}
+.life{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;max-width:none}
+.life li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:4px;margin:0}
+.life li:first-child,.life li:last-child{background:var(--us-t);border-color:var(--ink)}
+.life .n{font:500 12px/1 var(--mono);color:var(--accent)}
+.life b{font:700 16px/1.25 var(--display);color:var(--ink)}
+.life li span:last-child{font-size:14px;line-height:1.45}
+@media(max-width:900px){.life{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cap{min-width:0}.cap tbody th{width:34%}.cap td{color:var(--ink)}
 </style>
 </head><body>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
@@ -194,18 +202,28 @@ main.wrap{padding-top:0}
 <section class="hero">
   <div class="herotext">
     <div class="eyebrow">Pulsus Talent vs Workday, SAP SuccessFactors, Lattice and Culture Amp</div>
-    <h1>Performance appraisal for the whole organisation.</h1>
-    <p class="lede">The large suites arrive as part of an HR system project. Pulsus Talent runs goals, reviews, calibration, the 9-box, anonymous 360 feedback and succession on its own, for any employer, public or private.</p>
+    <h1>Performance. Development. Succession. One connected view.</h1>
+    <p class="lede">Manage employee performance from goal setting to appraisal, calibration, development and succession, without replacing your existing HR system. Goals can link to your Pulsus Panorama scorecard, so individual performance connects to the organisation's.</p>
     <div class="cta"><a class="btn primary" href="https://talent.pulsus.tech/signup">Start free trial</a><a class="btn ghost" href="https://executive.pulsus.tech/demo/register?app=talent&amp;next=https%3A%2F%2Fdemo-talent.pulsus.tech%2F">Try the demo</a></div>
   </div>
   <figure class="heroshot"><img src="/sites/talent/assets/p-ninebox.webp" fetchpriority="high" alt="Pulsus Talent 9-box: two people as Star, one as High performer and two as Inconsistent player, with a suggested successor below" width="1024" height="614"><figcaption>The 9-box in the Pulsus Talent demo. Fictional organisation.</figcaption></figure>
 </section>
 
 <div class="tiles">
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 20h14M6 8h12M6 8l-3 6h6zM18 8l-3 6h6z"/></svg><b>Ratings you can defend</b><span>Calibration with a reason for every change, and nobody approves or calibrates their own.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5M11 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5"/></svg><b>360 feedback, nobody exposed</b><span>A group's answers appear only when at least three people in it have answered.</span></div>
-  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg><b>Start without a project</b><span>Self-service set-up, a live demo and a 14-day free trial with no card.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 20h14M6 8h12M6 8l-3 6h6zM18 8l-3 6h6z"/></svg><b>Performance integrity</b><span>Structured reviews, calibration with a reason for every change, and independent approval.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><b>Employee development</b><span>Goals, confidential 360 feedback and development plans with dated actions.</span></div>
+  <div class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="18" r="2.2"/><path d="M12 7.2v4.3M12 11.5l-5 4.4M12 11.5l5 4.4"/></svg><b>Succession readiness</b><span>Critical roles, successors by readiness and emergency cover.</span></div>
 </div>
+
+<section>
+  <h2>From organisational strategy to workforce readiness</h2>
+  <ol class="life"><li><span class="n">01</span><b>Strategy</b><span>Panorama objectives</span></li><li><span class="n">02</span><b>Goals</b><span>Linked to those objectives</span></li><li><span class="n">03</span><b>Reviews</b><span>Self, manager and approver</span></li><li><span class="n">04</span><b>Calibration</b><span>A reason for every change</span></li><li><span class="n">05</span><b>Development</b><span>360 feedback and plans</span></li><li><span class="n">06</span><b>Succession</b><span>Successors and emergency cover</span></li><li><span class="n">07</span><b>Readiness</b><span>Feeds Operational Health</span></li></ol>
+</section>
+
+<section>
+  <h2>Different platforms, different approaches</h2>
+  <div class="grid"><div class="card us"><div class="when">Pulsus Talent</div><p>Performance governance, development and succession.</p></div><div class="card "><div class="when">Workday</div><p>Integrated human capital and talent management.</p></div><div class="card "><div class="when">SAP SuccessFactors</div><p>Enterprise HR and talent management.</p></div><div class="card "><div class="when">Lattice</div><p>Performance, engagement and employee growth.</p></div><div class="card "><div class="when">Culture Amp</div><p>Employee experience and people science.</p></div></div>
+</section>
 
 <section>
   <h2>Side by side</h2>
@@ -282,7 +300,7 @@ main.wrap{padding-top:0}
           <td colspan="4" class="span">All four support calibration. How changes and reasons are recorded depends on how each is configured.</td>
         </tr>
         <tr>
-          <th scope="row">360 anonymity</th>
+          <th scope="row">360 confidentiality</th>
           <td class="us">A group is shown only at three or more answers; smaller groups are pooled or stay hidden</td>
           <td colspan="4" class="span">Feedback from others is offered in different forms. Ask each vendor how small groups of raters are protected.</td>
         </tr>
@@ -300,6 +318,12 @@ main.wrap{padding-top:0}
     </table>
   </div>
   <p class="meta scrollhint">Swipe the table sideways to see every product.</p>
+</section>
+
+<section>
+  <h2>Performance governance, development and succession</h2>
+  <p>Pulsus Talent connects individual performance to organisational performance, through Pulsus Panorama and Pulsus Platform.</p>
+  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Talent approach</th></tr></thead><tbody><tr><th scope="row">Strategic alignment</th><td>Goals linked to Pulsus Panorama objectives</td></tr><tr><th scope="row">Performance governance</th><td>Independent approval and a recorded reason for every rating change</td></tr><tr><th scope="row">Calibration</th><td>Guide distributions, applied strictly or as guidance</td></tr><tr><th scope="row">Confidentiality</th><td>Minimum response thresholds for 360 feedback</td></tr><tr><th scope="row">Talent intelligence</th><td>The 9-box and succession planning</td></tr><tr><th scope="row">Organisational resilience</th><td>Emergency cover for critical roles</td></tr><tr><th scope="row">Regulatory alignment</th><td>Conduct and risk sections that can gate the overall rating</td></tr><tr><th scope="row">Executive oversight</th><td>Review progress, ratings, goals and succession cover feed Operational Health</td></tr><tr><th scope="row">Languages</th><td>English and Spanish</td></tr><tr><th scope="row">HR system compatibility</th><td>Spreadsheet imports, a daily HR system sync, API keys and webhooks</td></tr></tbody></table></div>
 </section>
 
 <section>
@@ -351,8 +375,8 @@ main.wrap{padding-top:0}
   <h2>What makes Pulsus Talent different</h2>
   <ul>
     <li><strong>One appraisal, start to finish.</strong> Goals, self-assessment, manager review, calibration, approval and acknowledgement, in order, with a date and a name against each step. Acknowledgement confirms receipt, not agreement.</li>
-    <li><strong>Fair ratings, reasons on file.</strong> Calibrators compare ratings across a group against a guide distribution, strictly or as guidance. Every change needs a reason, and the rating history shows if it has been altered.</li>
-    <li><strong>Anonymity by design.</strong> 360 groups appear only when at least three people have answered, and pulse surveys only when enough people have answered. Nobody, not the person, their manager or HR, sees one rater's answers.</li>
+    <li><strong>Defensible ratings, reasons on file.</strong> Calibrators compare ratings across a group against a guide distribution, strictly or as guidance. Every change needs a reason, and the rating history shows if it has been altered.</li>
+    <li><strong>Confidentiality by design.</strong> 360 groups appear only when at least three people have answered; smaller groups are pooled or stay hidden. Pulse surveys show results only when enough people have answered.</li>
     <li><strong>Your words, your sector.</strong> Start from a neutral framework and change every word, or add conduct and risk sections where your regulator expects them. Reports come in English and Spanish.</li>
     <li><strong>Fits what you have.</strong> People come in from a spreadsheet or a daily sync with your HR system, staff sign in with Microsoft, and API keys and webhooks connect your own systems.</li>
     <li><strong>Part of a suite, if you want it.</strong> Pulsus Talent works on its own. Connected to Pulsus Platform, review progress, rating distributions, goals on track and succession cover feed your Operational Health, as counts only, never a name or a score.</li>
