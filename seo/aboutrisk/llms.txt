@@ -24,7 +24,7 @@ Pulsus Risk is designed for risk management that runs in everyday operations: th
 
 ## Price
 
-- $750 a month, including 5 users; extra users are $75 each a month. For a larger organisation, talk to us.
+- $1,200 a month, including 5 users; extra users are $75 each a month. For a larger organisation, talk to us.
 - Prices in US dollars, as shown on the plans page: https://aboutrisk.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 
