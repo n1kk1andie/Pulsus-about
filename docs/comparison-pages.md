@@ -24,9 +24,9 @@ disclosures sit just above that footer.
    product apart.
 3. **Side by side.** One table. The product's column has the navy tint and
    navy labels, with its emblem in the header. Competitor columns stay neutral.
-   Short labels (chips), not sentences. No ticks or crosses. Where a feature
-   depends on each competitor's set-up, one muted line across their columns
-   says so instead of a verdict.
+   Short labels (chips), not sentences. No ticks or crosses. Only rows where
+   every competitor cell is a public, sourced fact. Pulsus strengths that
+   can't be compared that way go in the Pulsus sections below, not the table.
 4. **Built for…** A dark band naming the operational differentiator, with
    real screenshots from the demo, labelled as demo data with a fictional
    organisation.
@@ -47,8 +47,12 @@ disclosures sit just above that footer.
   shown on the page. Use the competitor's current names (for example Optro,
   formerly AuditBoard) and keep the former name where people still search for
   it.
+- **Only compare what you can evidence.** Every competitor cell states what
+  that vendor says publicly, with a numbered source. If a fact can't be cited
+  for every competitor in a row, the row comes out. Never write "ask the
+  vendor", "ask each vendor", "depends on configuration" or similar.
 - **Never claim a competitor lacks something** unless their own material says
-  so. Write "Demo on request from the vendor", not "No free trial".
+  so, and cite it.
 - **Our own claims must match the product.** Check the code or the live app
   before writing them.
 - **Logos:** our product emblems only. Competitors are named in plain text,
