@@ -493,6 +493,26 @@
       "destination": "/sites/risk/plans/index.html"
     },
     {
+      "source": "/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutrisk.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/risk/compare/index.html"
+    },
+    {
+      "source": "/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutrisk.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/risk/compare/index.html"
+    },
+    {
       "source": "/",
       "has": [
         {

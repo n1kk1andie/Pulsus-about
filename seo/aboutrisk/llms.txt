@@ -18,9 +18,13 @@ Pulsus Risk is risk register, audit findings and KRI software. It keeps one regi
 - Risk appetite: From indicator to the board
 - My work: Each person’s own inbox
 
+## How it compares
+
+Pulsus Risk is designed for risk management that runs in everyday operations: the risk team and the owners across branches, sites and departments work in one live register, each from their own inbox. It is an alternative to Archer, Optro (formerly AuditBoard), LogicGate and Ncontracts for distributed and multi-site organisations of any size. The comparison, with sources, is at https://aboutrisk.pulsus.tech/compare/ (competitor details checked November 2026).
+
 ## Price
 
-- $750 a month, including 5 users; extra users are $75 each a month. For more than 50 users, talk to us.
+- $750 a month, including 5 users; extra users are $75 each a month. For a larger organisation, talk to us.
 - Prices in US dollars, as shown on the plans page: https://aboutrisk.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 
@@ -28,6 +32,7 @@ Pulsus Risk is risk register, audit findings and KRI software. It keeps one regi
 
 - [Pulsus Risk overview](https://aboutrisk.pulsus.tech/)
 - [Plans, pricing and features](https://aboutrisk.pulsus.tech/plans/)
+- [How Pulsus Risk compares with Archer, Optro (formerly AuditBoard), LogicGate and Ncontracts](https://aboutrisk.pulsus.tech/compare/)
 - [Try the demo](https://executive.pulsus.tech/demo/register?app=risk&next=https%3A%2F%2Fdemo-risk.pulsus.tech%2F)
 - [Start a free trial](https://risk.pulsus.tech/signup)
 - [Sign in to Pulsus Risk](https://risk.pulsus.tech/login) (the app, for customers)
