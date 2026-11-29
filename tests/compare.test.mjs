@@ -79,3 +79,16 @@ test("comparison pages carry no ask-the-vendor placeholders", () => {
     assert.ok(!read(p).includes('class="span"'), `${p}: no spanning placeholder rows`);
   }
 });
+
+// Every comparison page keeps the same shape: a capability table that holds
+// what Pulsus does beyond the like-for-like rows, and an honest "which to
+// choose" section.
+for (const page of ["risk", "tech", "quality", "accord", "communique", "cx", "talent", "panorama", "cash", "connect", "recon", "cx/es", "talent/es", "panorama/es"]) {
+  test(`${page}/compare: capability table and which-to-choose section`, () => {
+    const html = read(`sites/${page}/compare/index.html`);
+    const cap = html.match(/<table class="cap">[\s\S]*?<\/table>/);
+    assert.ok(cap, "capability table present");
+    assert.ok((cap[0].match(/<th scope="row">/g) || []).length >= 8, "capability table has at least 8 rows");
+    assert.match(html, /<h2>(Which to choose, and when|Cuál elegir[^<]*)<\/h2>/);
+  });
+}

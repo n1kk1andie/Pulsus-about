@@ -52,6 +52,14 @@ Keep the top light: the reader should reach the table within one screen.
   that vendor says publicly, with a numbered source. If a fact can't be cited
   for every competitor in a row, the row comes out. Never write "ask the
   vendor", "ask each vendor", "depends on configuration" or similar.
+- **Nothing Pulsus does is lost.** Anything that can't be evidenced for every
+  competitor, or is too detailed for the side-by-side table (imports, audit
+  trail, sign-in), goes in the capability table, described as Pulsus only.
+  When a row or chip leaves the side-by-side table, check it is in the
+  capability table before publishing.
+- **Like for like.** Pulsus cells use the same length and level of detail as
+  the competitor cells. Pulsus may list more product areas than any
+  competitor, but at the same level of detail.
 - **Never claim a competitor lacks something** unless their own material says
   so, and cite it.
 - **Our own claims must match the product.** Check the code or the live app
