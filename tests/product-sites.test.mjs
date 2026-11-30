@@ -152,3 +152,17 @@ test("cash: every price statement agrees, and the worked example adds up", () =>
   assert.ok(plans.includes("Math.max(500,407+29*Math.max(0,n(et)-12)+59*Math.max(0,n(ev)-1)+19*Math.max(0,n(ea)-10))"), "estimator formula");
   assert.ok(plans.includes('aria-live="polite">US$947</output>'), "estimator default");
 });
+
+// Pulsus Cash and Pulsus CX link their privacy policy and terms (served by
+// each app) from the footer of every page, in English and Spanish.
+for (const app of ["cash", "cx"]) {
+  const pages = ["", "plans/", "compare/", "es/", "es/plans/", "es/compare/"].filter((p) => existsSync(new URL(`sites/${app}/${p}index.html`, ROOT)));
+  for (const p of pages) {
+    test(`${app}/${p}: footer links the privacy policy and terms`, () => {
+      const legal = readFileSync(new URL(`sites/${app}/${p}index.html`, ROOT), "utf8").match(/<div class="legal">.*?<\/div>/s)?.[0] ?? "";
+      const es = p.startsWith("es/");
+      assert.ok(legal.includes(`<a href="https://${app}.pulsus.tech/privacy">${es ? "Privacidad" : "Privacy"}</a>`), "privacy link");
+      assert.ok(legal.includes(`<a href="https://${app}.pulsus.tech/terms">${es ? "Términos" : "Terms"}</a>`), "terms link");
+    });
+  }
+}
