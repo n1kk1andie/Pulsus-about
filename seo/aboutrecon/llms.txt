@@ -19,7 +19,7 @@ Pulsus Recon is bank, ATM and card reconciliation software. It brings in the fil
 
 ## Price
 
-- Processes are priced in graduated bands, like tax bands: the 1st to 5th at $500 each a month, the 6th to 20th at $400 each and the 21st to 50th at $300 each. Five users are included; extra users are $50 each a month. For example, 8 processes and 7 users: 5 × $500 + 3 × $400 + 2 × $50 = $3,800 a month. More than 50 processes or 50 users is an Enterprise quotation.
+- Processes are priced in graduated bands, like tax bands: the 1st to 5th at US$500 each a month, the 6th to 20th at US$400 each and the 21st to 50th at US$300 each. Five users are included; extra users are US$50 each a month. For example, 8 processes and 7 users: 5 × US$500 + 3 × US$400 + 2 × US$50 = US$3,800 a month. More than 50 processes or 50 users is an Enterprise quotation.
 - Prices in US dollars, as shown on the plans page: https://aboutrecon.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 

@@ -5,7 +5,7 @@
 // Run: node --test tests/*.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 
 const ROOT = new URL("../", import.meta.url);
 const SITES = [
@@ -66,19 +66,19 @@ for (const s of SITES) {
 
 // Plans & features: the second page of a product site (Quality first).
 const PLANS = [
-  { key: "quality", dir: "quality", price: ["$500 a month", "$50 each", "Assurance", "$1,450 a month"], gone: ["$250", "$30 each", "together for $1,000"] },
-  { key: "cash", dir: "cash", price: ["$500", "$29", "$59", "$19", "10 ATMs"], gone: ["$407 a month", "per user or per ATM"] },
-  { key: "panorama", dir: "panorama", price: ["$750 a month", "Includes 5 users. Extra users $50 each a month.", "Pulsus Panorama + Accord", "Pulsus Panorama and Pulsus Accord together for $1,350 a month with 5 users, then $100 for each extra user."], gone: ["$500", "up to 50 people", "$1,000 a month", "Accord included", "covers both"] },
-  { key: "risk", dir: "risk", price: ["$1,200 a month", "$75 each", "Assurance", "$1,450 a month"], gone: ["$350", "$40 each", "$500", "$750"] },
-  { key: "accord", dir: "accord", price: ["$750 a month", "$50 each", "Pulsus Panorama + Accord", "Pulsus Panorama and Pulsus Accord together for $1,350 a month with 5 users, then $100 for each extra user."], gone: ["$1,000 a month", "More than 50 users", "included with Pulsus Panorama", "comes with", "for both products together"] },
-  { key: "talent", dir: "talent", price: ["$11"] },
-  { key: "recon", dir: "recon", price: ["$500", "$400", "$300", "$3,800"] },
+  { key: "quality", dir: "quality", price: ["US$500 a month", "US$50 each", "Assurance", "US$1,450 a month"], gone: ["$250", "$30 each", "together for $1,000"] },
+  { key: "cash", dir: "cash", price: ["US$500", "US$29", "US$59", "US$19", "10 ATMs"], gone: ["$407 a month", "per user or per ATM"] },
+  { key: "panorama", dir: "panorama", price: ["US$750 a month", "Includes 5 users. Extra users US$50 each a month.", "Pulsus Panorama + Accord", "Pulsus Panorama and Pulsus Accord together for US$1,350 a month with 5 users, then US$100 for each extra user."], gone: ["$500", "up to 50 people", "$1,000 a month", "Accord included", "covers both"] },
+  { key: "risk", dir: "risk", price: ["US$1,200 a month", "US$75 each", "Assurance", "US$1,450 a month"], gone: ["$350", "$40 each", "$500", "$750"] },
+  { key: "accord", dir: "accord", price: ["US$750 a month", "US$50 each", "Pulsus Panorama + Accord", "Pulsus Panorama and Pulsus Accord together for US$1,350 a month with 5 users, then US$100 for each extra user."], gone: ["$1,000 a month", "More than 50 users", "included with Pulsus Panorama", "comes with", "for both products together"] },
+  { key: "talent", dir: "talent", price: ["US$11"] },
+  { key: "recon", dir: "recon", price: ["US$500", "US$400", "US$300", "US$3,800"] },
   { key: "cx", dir: "cx", price: ["US$249"], gone: ["US$149"] },
   { key: "cx", dir: "cx/es", price: ["US$249"], gone: ["US$149"] },
   { key: "panorama", dir: "panorama/es", price: ["US$750 al mes", "Incluye 5 usuarios. Usuarios adicionales, US$50 al mes cada uno.", "Pulsus Panorama + Accord", "Pulsus Panorama y Pulsus Accord juntos por US$1.350 al mes con 5 usuarios, y US$100 por cada usuario adicional."], gone: ["hasta 50 personas", "US$1.000 al mes", "US$500", "Accord incluido", "cubren ambos"] },
   { key: "talent", dir: "talent/es", price: ["US$11"] },
-  { key: "tech", dir: "tech", price: ["$1,000", "$75", "base:1000", "extra:75", "$1,525"], gone: ["$500", "$50 each", "base:500", "$750", "base:750"] },
-  { key: "communique", dir: "communique", price: ["$750 a month", "+$50 a month", "$20 a block", "$15 each"], gone: ["$200", "users are $20"] },
+  { key: "tech", dir: "tech", price: ["US$1,000", "US$75", "base:1000", "extra:75", "US$1,525"], gone: ["$500", "$50 each", "base:500", "$750", "base:750"] },
+  { key: "communique", dir: "communique", price: ["US$750 a month", "+US$50 a month", "US$20 a block", "US$15 each"], gone: ["$200", "users are $20"] },
   { key: "connect", dir: "connect", price: ["US$33,000", "US$2,750 a month", "US$50 per extra user", "US$50,000", "US$4,166.67 a month", "US$40 per extra user", "US$12,000", "US$1", "Contact sales", "signup?product=connect\"", "signup?product=connectpro\"", "US$52,800", "US$52,800"] },
 ];
 for (const { key, dir, price, gone = [] } of PLANS) {
@@ -100,3 +100,32 @@ for (const { key, dir, price, gone = [] } of PLANS) {
     }
   });
 }
+
+// Every price shown is in US dollars and says so: "US$500", never a bare "$500".
+// Screenshot descriptions (alt text) and the "Example ·" KRI ladder show
+// demonstration figures, not prices, so they are left out of the check.
+const BARE = /(?<![A-Za-z$])\$\d/;
+const BARE_JS = /['"`]\$['"`]\s*\+|\$\$\{/;
+for (const dir of [...new Set(PLANS.map((p) => p.dir))]) {
+  test(`${dir}/plans: every price says US$, never a bare $`, () => {
+    const html = readFileSync(new URL(`sites/${dir}/plans/index.html`, ROOT), "utf8");
+    const text = html.replace(/\balt="[^"]*"/g, "").replace(/<span class="lm">Example ·[^<]*<\/span>/g, "");
+    const bare = text.match(new RegExp(`.{0,40}${BARE.source}.{0,20}`))?.[0];
+    assert.ok(!bare, `bare $ price: ${bare}`);
+    assert.ok(!BARE_JS.test(html), "a script writes a price with a bare $");
+  });
+}
+for (const d of readdirSync(new URL("sites/", ROOT))) {
+  test(`${d}: the story page's structured-data price says US$`, () => {
+    const story = readFileSync(new URL(`sites/${d}/index.html`, ROOT), "utf8");
+    for (const m of story.matchAll(/"offers":\{[^}]*"description":"([^"]*)"/g)) assert.ok(!BARE.test(m[1]), `bare $ in offer: ${m[1]}`);
+  });
+}
+test("llms.txt price sections say US$, never a bare $", () => {
+  for (const d of readdirSync(new URL("seo/", ROOT))) {
+    const f = new URL(`seo/${d}/llms.txt`, ROOT);
+    if (!existsSync(f)) continue;
+    const price = readFileSync(f, "utf8").match(/## Price[\s\S]*?(?=\n## |$)/)?.[0] ?? "";
+    assert.ok(!BARE.test(price), `${d}/llms.txt: ${price.match(new RegExp(`.{0,40}${BARE.source}`))?.[0]}`);
+  }
+});

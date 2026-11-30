@@ -20,7 +20,7 @@ Pulsus Quality is quality management and defect tracking software. It brings you
 
 ## Price
 
-- $500 a month, including 5 users; extra users are $50 each a month. For a larger organisation, talk to us.
+- US$500 a month, including 5 users; extra users are US$50 each a month. For a larger organisation, talk to us.
 - Prices in US dollars, as shown on the plans page: https://aboutquality.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 
