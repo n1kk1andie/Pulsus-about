@@ -129,3 +129,26 @@ test("llms.txt price sections say US$, never a bare $", () => {
     assert.ok(!BARE.test(price), `${d}/llms.txt: ${price.match(new RegExp(`.{0,40}${BARE.source}`))?.[0]}`);
   }
 });
+
+// Pulsus Cash: US$500 a month minimum including 12 tills, 1 vault and 10 ATMs;
+// extras US$29 a till, US$59 a vault, US$19 an ATM on a US$407 base. Every
+// statement of the price says the same, and the worked example adds up.
+test("cash: every price statement agrees, and the worked example adds up", () => {
+  const plans = readFileSync(new URL("sites/cash/plans/index.html", ROOT), "utf8");
+  const story = readFileSync(new URL("sites/cash/index.html", ROOT), "utf8");
+  const llms = readFileSync(new URL("seo/aboutcash/llms.txt", ROOT), "utf8");
+  const offers = [...plans.matchAll(/"offers":\{[^}]*"description":"([^"]*)"/g), ...story.matchAll(/"offers":\{[^}]*"description":"([^"]*)"/g)].map((m) => m[1]);
+  assert.equal(offers.length, 2);
+  for (const t of [...offers, llms, plans.match(/How is the price worked out\?<\/summary>.*?<\/details>/s)[0]]) {
+    for (const p of ["US$500 a month minimum", "12 tills, 1 vault and 10 ATMs", "extra till is US$29", "extra vault US$59", "extra ATM US$19", "US$407 base", "whichever is more"]) assert.ok(t.includes(p), `${p} missing from: ${t.slice(0, 80)}`);
+  }
+  assert.ok(plans.includes("including 12 tills, 1 vault and 10 ATMs; extra tills US$29, vaults US$59 and ATMs US$19"), "lede");
+  const ex = plans.match(/<p class="ex">.*?<\/p>/s)[0].replace(/<[^>]+>/g, "");
+  const m = ex.match(/twenty tills, three vaults and twenty ATMs .*US\$407 base \+ 8 × US\$29 \+ 2 × US\$59 \+ 10 × US\$19 = US\$947 a month/);
+  assert.ok(m, ex);
+  const price = (t, v, a) => Math.max(500, 407 + 29 * Math.max(0, t - 12) + 59 * Math.max(0, v - 1) + 19 * Math.max(0, a - 10));
+  assert.equal(price(20, 3, 20), 947);
+  assert.equal(price(12, 1, 10), 500);
+  assert.ok(plans.includes("Math.max(500,407+29*Math.max(0,n(et)-12)+59*Math.max(0,n(ev)-1)+19*Math.max(0,n(ea)-10))"), "estimator formula");
+  assert.ok(plans.includes('aria-live="polite">US$947</output>'), "estimator default");
+});

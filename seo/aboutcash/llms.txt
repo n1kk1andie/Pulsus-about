@@ -20,7 +20,7 @@ Pulsus Cash is cash management software for tills, vaults and treasury. It bring
 
 ## Price
 
-- US$500 a month minimum, which includes 12 tills, 1 vault and 10 ATMs in use. Each extra till is US$29 a month, each extra vault US$59 and each extra ATM US$19, added to US$407; you pay that total or US$500, whichever is more. A till marked as a branch vault counts as a vault, not a till. There is no charge per user.
+- US$500 a month minimum, which includes 12 tills, 1 vault and 10 ATMs in use. Each extra till is US$29 a month, each extra vault US$59 and each extra ATM US$19, added to a US$407 base; you pay that total or US$500, whichever is more. A till marked as a branch vault counts as a vault, not a till. There is no charge per user.
 - Prices in US dollars, as shown on the plans page: https://aboutcash.pulsus.tech/plans/
 - 14-day free trial, no card needed.
 
