@@ -148,3 +148,12 @@ Pulsus host from its live sitemap:
 NODE_USE_ENV_PROXY=1 node scripts/indexnow.mjs             # all hosts
 node scripts/indexnow.mjs aboutcx.pulsus.tech --dry-run    # one host, no POST
 ```
+
+## Accessibility check
+
+`npm install && npm run test:a11y` serves this folder on a local port and runs
+axe-core (WCAG 2.0 and 2.1, A and AA) on every page, on a desktop and on a
+phone, with reduced motion. A serious or critical violation fails it. Needs
+Playwright's Chromium (`npx playwright install chromium`). `package.json` only
+holds the test scripts; the site still has no build step. Every page opens
+with a "Skip to content" link.

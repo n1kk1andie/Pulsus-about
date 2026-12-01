@@ -22,7 +22,7 @@
 .sec{padding:clamp(48px,6vw,80px) 0;background:var(--paper)}
 .sec.alt{background:#fff}
 .sec.dark{background:var(--navy);color:#fff}
-.sec.dark h2{color:#fff}.sec.dark p{color:#b9cde5}
+.sec.dark h2{color:#fff}.sec.dark p{color:#b9cde5}.sec.dark .red{color:#ff5a73}
 .sec-head{max-width:720px;margin-bottom:34px}
 .sec-head h2{font-size:clamp(26px,3.1vw,38px);font-weight:800;letter-spacing:-.025em;margin:0 0 10px}
 .sec-head p{color:var(--muted);font-size:16.5px;margin:0}

@@ -51,7 +51,7 @@ h1,
 .tg{font:600 11.5px 'IBM Plex Sans';padding:2px 8px;border-radius:999px;background:#eef0f5;color:var(--ink)}
 .tg.cat{color:#fff}
 .cat.p{background:#15803d}.cat.pa{background:#8a6a00}.cat.d{background:#b91c1c}
-.cm.heard.p .sc{border-color:#16a34a;background:#16a34a;color:#fff}.cm.heard.pa .sc{border-color:#eab308;background:#eab308;color:#1c1406}.cm.heard.d .sc{border-color:#dc2626;background:#dc2626;color:#fff}
+.cm.heard.p .sc{border-color:#15803d;background:#15803d;color:#fff}.cm.heard.pa .sc{border-color:#eab308;background:#eab308;color:#1c1406}.cm.heard.d .sc{border-color:#dc2626;background:#dc2626;color:#fff}
 .ask{border-top:1px dashed var(--line);padding:14px 0 18px;background:#fff;position:relative;z-index:2}
 .ask .q{margin:0;font:600 14.5px/1.35 'IBM Plex Sans';color:var(--ink)}
 .ask .q b{font:700 22px/1 Caveat,cursive;color:var(--red);margin-right:6px}
@@ -134,7 +134,7 @@ h1,
 .suite h2 span{color:#ff5a73}.suite p{margin:14px 0 0;color:#c3cae0}.suite .k{color:#ff5a73}
 .suite a.more{display:inline-block;margin-top:18px;color:#fff;font-weight:600}
 .flow{list-style:none;margin:0;padding:0;font:500 14px/1.3 'IBM Plex Mono',monospace;color:#fff}
-.flow li{padding:12px 16px;border:1px solid rgba(255,255,255,.18);border-radius:10px;margin-top:10px;background:rgba(255,255,255,.04)}
+.flow li:not(.arr){padding:12px 16px;border:1px solid rgba(255,255,255,.18);border-radius:10px;margin-top:10px;background:rgba(255,255,255,.04)}
 .flow li.hl2{border-color:#ff5a73;background:rgba(200,16,46,.18)}
 .flow .arr{display:block;text-align:center;color:#ff5a73;margin-top:8px}
 footer.suitefoot{margin-top:80px;background:#071538;color:#aeb6cf;padding:46px 0 40px;font-size:14px}
@@ -306,15 +306,15 @@ header .wrap.nav{max-width:1208px}@media(max-width:1208px){header .nav>nav{displ
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pulsus CX","description":"Software de experiencia del cliente: encuestas NPS, CSAT y CES por enlace, QR u hoja de cálculo, resultados por canal y ubicación, y seguimiento en circuito cerrado.","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://aboutcx.pulsus.tech/es/","image":"https://aboutcx.pulsus.tech/sites/cx/assets/og.png","inLanguage":"es","publisher":{"@type":"Organization","name":"Tumblehill Labs","founder":{"@type":"Person","@id":"https://about.pulsus.tech/#creator","name":"Nicola Anderson","alternateName":["Nicola Onju Isak","Nicola (Anderson) Onju Isak"],"jobTitle":"Founder","sameAs":["https://www.linkedin.com/in/nicolaanderson/"]},"parentOrganization":{"@type":"Organization","name":"Tumblehill Holdings LLC","founder":{"@type":"Person","@id":"https://about.pulsus.tech/#creator","name":"Nicola Anderson","alternateName":["Nicola Onju Isak","Nicola (Anderson) Onju Isak"],"jobTitle":"Founder","sameAs":["https://www.linkedin.com/in/nicolaanderson/"]}}},"creator":{"@type":"Person","@id":"https://about.pulsus.tech/#creator","name":"Nicola Anderson","alternateName":["Nicola Onju Isak","Nicola (Anderson) Onju Isak"],"jobTitle":"Founder","sameAs":["https://www.linkedin.com/in/nicolaanderson/"]},"copyrightHolder":{"@type":"Organization","name":"Tumblehill Holdings LLC"},"offers":{"@type":"Offer","price":"249","priceCurrency":"USD","url":"https://aboutcx.pulsus.tech/es/plans/","description":"US$249 al mes por su primer punto de encuesta, con 5 usuarios, y US$49 por cada punto adicional.","priceSpecification":{"@type":"UnitPriceSpecification","price":"249","priceCurrency":"USD","unitText":"al mes","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://aboutcx.pulsus.tech/#website","name":"Pulsus CX","url":"https://aboutcx.pulsus.tech/","inLanguage":["en","es"],"about":{"@type":"SoftwareApplication","name":"Pulsus CX","url":"https://aboutcx.pulsus.tech/"},"isPartOf":{"@type":"WebSite","@id":"https://about.pulsus.tech/#website","name":"Pulsus Intelligence Suite","url":"https://about.pulsus.tech/"},"publisher":{"@type":"Organization","@id":"https://about.pulsus.tech/#org","name":"Tumblehill Labs","url":"https://about.pulsus.tech/"}}</script>
-</head><body>
+<style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:1000;background:#1c1416;color:#fff;padding:10px 14px;border-radius:8px;font:600 14px/1.2 system-ui,sans-serif;text-decoration:none}.skip-link:focus{left:8px}</style></head><body><a class="skip-link" href="#main">Saltar al contenido</a>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Parte de <b>Pulsus Intelligence Suite</b> →</a></div></div>
-<header><div class="wrap nav"><a class="lockup" href="/es/" aria-label="Pulsus CX"><span class="wm">PULS<span class="u">U</span>S</span><span class="prod"><span>CX</span></span><span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
+<header><div class="wrap nav"><a class="lockup" href="/es/" aria-label="Pulsus CX, Live. Signal. Clarity."><span class="wm">PULS<span class="u">U</span>S</span> <span class="prod"><span>CX</span></span> <span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
 <nav aria-label="Principal"><a href="#escuchar">Recopilar</a><a href="#canales">Canales</a><a href="#ciclo">Seguimiento</a><a href="#suite-h">La suite</a><a href="/es/plans/">Planes y funciones</a><a href="/es/compare/">Comparar</a></nav>
 <span class="langs"><a href="/es/" hreflang="es" lang="es" aria-current="true">ES</a><span aria-hidden="true">|</span><a href="/" hreflang="en" lang="en">EN</a></span>
 <a class="btn line" href="https://cx.pulsus.tech/login">Iniciar sesión</a><button class="mtoggle" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="m1" d="M4 7h16M4 12h16M4 17h16"/></svg></button><a class="btn red" href="https://executive.pulsus.tech/demo/register?app=cx&amp;next=https%3A%2F%2Fdemo-cx.pulsus.tech%2F">Probar demo →</a></div></header>
 <svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
 
-<main class="wrap">
+<main id="main" class="wrap">
  <div class="stage" id="stage" aria-describedby="stage-desc">
   <p id="stage-desc" class="sr">Los comentarios de los clientes llegan por varios canales y se convierten en el NPS y en temas. También puedes responder tú, en la escala de 0 a 10.</p>
   <div class="say">
@@ -408,7 +408,7 @@ header .wrap.nav{max-width:1208px}@media(max-width:1208px){header .nav>nav{displ
    <h2 id="suite-h">Lo que sienten tus clientes se vuelve parte de la <span>salud</span> de tu organización.</h2>
    <p>Pulsus CX funciona por sí solo. Conéctalo a Pulsus Platform y el NPS, el CSAT, el CES, las quejas recurrentes y el avance del seguimiento alimentan la salud operativa de tu organización, junto con las demás aplicaciones de Pulsus que uses.</p>
    <a class="more" href="https://about.pulsus.tech/">Explorar la suite →</a></div>
-  <ul class="flow"><li class="hl2">Pulsus CX · NPS, CSAT, CES, seguimiento</li><span class="arr">↓</span><li>Pulsus Platform · Salud operativa</li><span class="arr">↓</span><li>Diagnóstico · tratamiento · recuperación</li></ul>
+  <ul class="flow"><li class="hl2">Pulsus CX · NPS, CSAT, CES, seguimiento</li><li class="arr" aria-hidden="true">↓</li><li>Pulsus Platform · Salud operativa</li><li class="arr" aria-hidden="true">↓</li><li>Diagnóstico · tratamiento · recuperación</li></ul>
  </section>
 </main>
 

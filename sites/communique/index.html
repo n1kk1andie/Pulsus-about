@@ -58,7 +58,7 @@ h1,
 .suite h2 span{color:#ff5a73}.suite p{margin:14px 0 0;color:#c3cae0}.suite .k{color:#ff5a73}
 .suite a.more{display:inline-block;margin-top:18px;color:#fff;font-weight:600}
 .flow{list-style:none;margin:0;padding:0;font:500 14px/1.3 'IBM Plex Mono',monospace;color:#fff}
-.flow li{padding:12px 16px;border:1px solid rgba(255,255,255,.18);border-radius:10px;margin-top:10px;background:rgba(255,255,255,.04)}
+.flow li:not(.arr){padding:12px 16px;border:1px solid rgba(255,255,255,.18);border-radius:10px;margin-top:10px;background:rgba(255,255,255,.04)}
 .flow li.hl2{border-color:#ff5a73;background:rgba(200,16,46,.18)}
 .flow .arr{display:block;text-align:center;color:#ff5a73;margin-top:8px}
 footer.suitefoot{margin-top:80px;background:#071538;color:#aeb6cf;padding:46px 0 40px;font-size:14px}
@@ -267,14 +267,14 @@ header .wrap.nav{max-width:1180px}@media(max-width:1094px){header .nav>nav{displ
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pulsus Communiqué","description":"Customer correspondence software: letters generated from a spreadsheet, maker–checker approval, bulk email or print and post, delivery tracking and certificates.","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://aboutcommunique.pulsus.tech/","image":"https://aboutcommunique.pulsus.tech/sites/communique/assets/og.png","inLanguage":"en","publisher":{"@type":"Organization","name":"Tumblehill Labs","founder":{"@type":"Person","@id":"https://about.pulsus.tech/#creator","name":"Nicola Anderson","alternateName":["Nicola Onju Isak","Nicola (Anderson) Onju Isak"],"jobTitle":"Founder","sameAs":["https://www.linkedin.com/in/nicolaanderson/"]},"parentOrganization":{"@type":"Organization","name":"Tumblehill Holdings LLC","founder":{"@type":"Person","@id":"https://about.pulsus.tech/#creator","name":"Nicola Anderson","alternateName":["Nicola Onju Isak","Nicola (Anderson) Onju Isak"],"jobTitle":"Founder","sameAs":["https://www.linkedin.com/in/nicolaanderson/"]}}},"creator":{"@type":"Person","@id":"https://about.pulsus.tech/#creator","name":"Nicola Anderson","alternateName":["Nicola Onju Isak","Nicola (Anderson) Onju Isak"],"jobTitle":"Founder","sameAs":["https://www.linkedin.com/in/nicolaanderson/"]},"copyrightHolder":{"@type":"Organization","name":"Tumblehill Holdings LLC"},"offers":{"@type":"Offer","price":"750","priceCurrency":"USD","url":"https://aboutcommunique.pulsus.tech/plans/","description":"US$750 a month, including 5 users, 1,000 letters a month and 3 custom templates.","priceSpecification":{"@type":"UnitPriceSpecification","price":"750","priceCurrency":"USD","unitText":"per month","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://aboutcommunique.pulsus.tech/#website","name":"Pulsus Communiqué","url":"https://aboutcommunique.pulsus.tech/","inLanguage":"en","about":{"@type":"SoftwareApplication","name":"Pulsus Communiqué","url":"https://aboutcommunique.pulsus.tech/"},"isPartOf":{"@type":"WebSite","@id":"https://about.pulsus.tech/#website","name":"Pulsus Intelligence Suite","url":"https://about.pulsus.tech/"},"publisher":{"@type":"Organization","@id":"https://about.pulsus.tech/#org","name":"Tumblehill Labs","url":"https://about.pulsus.tech/"}}</script>
-</head><body>
+<style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:1000;background:#1c1416;color:#fff;padding:10px 14px;border-radius:8px;font:600 14px/1.2 system-ui,sans-serif;text-decoration:none}.skip-link:focus{left:8px}</style></head><body><a class="skip-link" href="#main">Skip to content</a>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
-<header><div class="wrap nav"><a class="lockup" href="/" aria-label="Pulsus Communiqué"><span class="wm">PULS<span class="u">U</span>S</span><span class="prod"><span>COMMUNIQUÉ</span></span><span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
+<header><div class="wrap nav"><a class="lockup" href="/" aria-label="Pulsus Communiqué, Live. Signal. Clarity."><span class="wm">PULS<span class="u">U</span>S</span> <span class="prod"><span>COMMUNIQUÉ</span></span> <span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
 <nav><a href="#lifecycle">How it works</a><a href="#numbers">Operations view</a><a href="#evidence">Evidence</a><a href="#suite-h">The suite</a><a href="/plans/">Plans &amp; features</a><a href="/compare/">Compare</a></nav>
 <a class="btn line" href="https://letters.pulsus.tech/signin">Sign in</a><button class="mtoggle" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="m1" d="M4 7h16M4 12h16M4 17h16"/></svg></button><a class="btn red" href="https://demo-letters.pulsus.tech/">Try Demo →</a></div></header>
 <svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
 
-<main class="wrap">
+<main id="main" class="wrap">
 <section class="hero" aria-labelledby="hero-h">
  <p class="k top-k">Enterprise correspondence</p>
  <h1 id="hero-h">Every letter <span>accounted for.</span></h1>
@@ -445,7 +445,7 @@ header .wrap.nav{max-width:1180px}@media(max-width:1094px){header .nav>nav{displ
    <h2 id="suite-h">One Pulsus account. <span>Every application.</span></h2>
    <p>Pulsus Communiqué works on its own. It signs in with your Pulsus account, and your team, roles and plan are kept on your company page in Pulsus, alongside the other Pulsus applications you run.</p>
    <a class="more" href="https://about.pulsus.tech/">Explore the suite →</a></div>
-  <ul class="flow"><li class="hl2">Pulsus Communiqué · letters, dispatch, evidence</li><span class="arr">↓</span><li>Your Pulsus account · sign-in, team, plan</li><span class="arr">↓</span><li>The other Pulsus applications you run</li></ul>
+  <ul class="flow"><li class="hl2">Pulsus Communiqué · letters, dispatch, evidence</li><li class="arr" aria-hidden="true">↓</li><li>Your Pulsus account · sign-in, team, plan</li><li class="arr" aria-hidden="true">↓</li><li>The other Pulsus applications you run</li></ul>
  </section>
 </main>
 
