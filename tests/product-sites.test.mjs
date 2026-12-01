@@ -181,13 +181,13 @@ for (const p of ["", "plans/", "compare/", "es/", "es/plans/", "es/compare/"]) {
   });
 }
 
-// Every amount on the Panorama product site is in US dollars and says so:
-// "US$157M", never a bare "$157M" or "J$157M" (English and Spanish).
+// Panorama's sample scorecard shows money with a plain "$" and no currency:
+// never "J$", and never "US$" on a sample amount ("US$157M"). Panorama's own
+// prices (US$750 a month, US$50 per user) keep US$. English and Spanish.
 for (const p of ["", "plans/", "compare/", "es/", "es/plans/", "es/compare/"]) {
-  test(`panorama/${p}: every amount is labelled US$`, () => {
+  test(`panorama/${p}: sample amounts use a plain $, never J$ or US$`, () => {
     const html = readFileSync(new URL(`sites/panorama/${p}index.html`, ROOT), "utf8");
-    const bad = [...html.matchAll(/(?<![A-Za-z])(?:[A-Z]{1,2})?\$\s?\d[\d.,]*/g)].map((m) => m[0]).filter((s) => !s.startsWith("US$"));
-    assert.deepEqual(bad, [], "amounts without the US$ label");
-    assert.ok(!html.includes("J$"), "no J$ label anywhere, including the scripts that draw the figures");
+    assert.ok(!html.includes("J$"), "no J$ anywhere, including the scripts that draw the figures");
+    assert.deepEqual([...html.matchAll(/US\$\s?\d[\d.,]*\s?M\b/g)].map((m) => m[0]), [], "no US$ on a sample amount in millions");
   });
 }
