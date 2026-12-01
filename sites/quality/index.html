@@ -315,7 +315,8 @@ header .wrap.nav{max-width:1180px}@media(max-width:1030px){header .nav>nav{displ
  const data=base.map((b,r)=>M.map((m,c)=>Math.max(1.2,+(b+seed[(c+r)%12]*1.6+(r===3&&c>=6?2.4:0)+(r===2&&c>=8?1.6:0)).toFixed(1))));
  const recur=(r,c)=>(r===3&&c>=8)||(r===2&&c>=10);
  const hm=document.getElementById('hm'), tip=document.getElementById('tip');
- hm.innerHTML='<div role="row" style="display:contents"><span></span>'+M.map(m=>`<span class="h" role="columnheader">${m}</span>`).join('')+'</div>'+data.map((row,r)=>`<div role="row" style="display:contents"><span class="rl" data-row="${r}" role="rowheader"></span>`+row.map((v,c)=>{const [col,name]=band(v);return `<span class="cell${recur(r,c)?' recur':''}" tabindex="0" role="gridcell" data-r="${r}" data-c="${c}" style="background:${col}" aria-label="${M[c]}: ${v}% defect rate, ${name}${recur(r,c)?', recurring finding':''}"></span>`}).join('')+'</div>').join('');
+ const narrow=matchMedia('(max-width:600px)').matches; // cells under 24px wide are not separate Tab stops on a phone
+ hm.innerHTML='<div role="row" style="display:contents"><span></span>'+M.map(m=>`<span class="h" role="columnheader">${m}</span>`).join('')+'</div>'+data.map((row,r)=>`<div role="row" style="display:contents"><span class="rl" data-row="${r}" role="rowheader"></span>`+row.map((v,c)=>{const [col,name]=band(v);return `<span class="cell${recur(r,c)?' recur':''}"${narrow?'':' tabindex="0"'} role="gridcell" data-r="${r}" data-c="${c}" style="background:${col}" aria-label="${M[c]}: ${v}% defect rate, ${name}${recur(r,c)?', recurring finding':''}"></span>`}).join('')+'</div>').join('');
  function hmLabels(){document.querySelectorAll('.rl').forEach((el,i)=>el.textContent=`${S[cur].unit} ${String.fromCharCode(65+i)}`);}
  const rng=document.getElementById('hmr');
  function upto(n){rng.value=n;document.getElementById('hmm').textContent=M[n-1];hm.querySelectorAll('.cell').forEach(el=>el.classList.toggle('shown',+el.dataset.c<n));}

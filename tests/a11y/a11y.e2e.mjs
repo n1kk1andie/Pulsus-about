@@ -23,7 +23,7 @@ import { chromium, devices } from "playwright";
 
 const require = createRequire(import.meta.url);
 const AXE = readFileSync(require.resolve("axe-core/axe.min.js"), "utf8");
-const TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"];
+const TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
 const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 
 // Steps a demonstration has not reached yet, drawn faded on purpose.
