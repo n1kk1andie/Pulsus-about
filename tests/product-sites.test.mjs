@@ -153,16 +153,19 @@ test("cash: every price statement agrees, and the worked example adds up", () =>
   assert.ok(plans.includes('aria-live="polite">US$947</output>'), "estimator default");
 });
 
-// Pulsus Cash and Pulsus CX link their privacy policy and terms (served by
-// each app) from the footer of every page, in English and Spanish.
-for (const app of ["cash", "cx"]) {
+// Pulsus Cash, CX, Connect, Risk, Quality and Tech link their privacy policy
+// and terms (served by each app) from the footer of every page, in English and
+// Spanish. Connect serves them as .html pages.
+const legalExt = { connect: ".html" };
+for (const app of ["cash", "cx", "connect", "risk", "quality", "tech"]) {
+  const ext = legalExt[app] ?? "";
   const pages = ["", "plans/", "compare/", "es/", "es/plans/", "es/compare/"].filter((p) => existsSync(new URL(`sites/${app}/${p}index.html`, ROOT)));
   for (const p of pages) {
     test(`${app}/${p}: footer links the privacy policy and terms`, () => {
       const legal = readFileSync(new URL(`sites/${app}/${p}index.html`, ROOT), "utf8").match(/<div class="legal">.*?<\/div>/s)?.[0] ?? "";
       const es = p.startsWith("es/");
-      assert.ok(legal.includes(`<a href="https://${app}.pulsus.tech/privacy">${es ? "Privacidad" : "Privacy"}</a>`), "privacy link");
-      assert.ok(legal.includes(`<a href="https://${app}.pulsus.tech/terms">${es ? "Términos" : "Terms"}</a>`), "terms link");
+      assert.ok(legal.includes(`<a href="https://${app}.pulsus.tech/privacy${ext}">${es ? "Privacidad" : "Privacy"}</a>`), "privacy link");
+      assert.ok(legal.includes(`<a href="https://${app}.pulsus.tech/terms${ext}">${es ? "Términos" : "Terms"}</a>`), "terms link");
     });
   }
 }
