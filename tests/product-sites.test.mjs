@@ -169,3 +169,14 @@ for (const app of ["cash", "cx", "connect", "risk", "quality", "tech"]) {
     });
   }
 }
+
+// Pulsus Panorama has no legal pages of its own: its footer links the
+// Platform's public privacy policy and terms, in English and Spanish.
+for (const p of ["", "plans/", "compare/", "es/", "es/plans/", "es/compare/"]) {
+  test(`panorama/${p}: footer links the Platform's privacy policy and terms`, () => {
+    const legal = readFileSync(new URL(`sites/panorama/${p}index.html`, ROOT), "utf8").match(/<div class="legal">.*?<\/div>/s)?.[0] ?? "";
+    const es = p.startsWith("es/");
+    assert.ok(legal.includes(`<a href="https://executive.pulsus.tech/legal/privacy">${es ? "Privacidad" : "Privacy"}</a>`), "privacy link");
+    assert.ok(legal.includes(`<a href="https://executive.pulsus.tech/legal/terms">${es ? "Términos" : "Terms"}</a>`), "terms link");
+  });
+}
