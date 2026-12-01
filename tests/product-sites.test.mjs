@@ -191,3 +191,13 @@ for (const p of ["", "plans/", "compare/", "es/", "es/plans/", "es/compare/"]) {
     assert.deepEqual([...html.matchAll(/US\$\s?\d[\d.,]*\s?M\b/g)].map((m) => m[0]), [], "no US$ on a sample amount in millions");
   });
 }
+
+// Pulsus Accord follows the Platform's terms: its footer links the Platform's
+// public privacy policy and terms on every page.
+for (const p of ["", "plans/", "compare/"]) {
+  test(`accord/${p}: footer links the Platform's privacy policy and terms`, () => {
+    const legal = readFileSync(new URL(`sites/accord/${p}index.html`, ROOT), "utf8").match(/<div class="legal">.*?<\/div>/s)?.[0] ?? "";
+    assert.ok(legal.includes('<a href="https://executive.pulsus.tech/legal/privacy">Privacy</a>'), "privacy link");
+    assert.ok(legal.includes('<a href="https://executive.pulsus.tech/legal/terms">Terms</a>'), "terms link");
+  });
+}
