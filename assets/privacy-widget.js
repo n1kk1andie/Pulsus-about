@@ -116,13 +116,10 @@
       essential: [
         ["pz_analytics", "Cookie", "Remembers that you turned Analytics off. Set only if you do, for 1 year."],
         ["th_access", "Cookie", "Unlocks the SIGNAL reports you have bought."],
-        ["nx_session", "Cookie", "Keeps you signed in to Nexus."],
-        ["__Host-trust_admin", "Cookie", "Keeps Trust Center administrators signed in."],
-        ["nx:*", "Local storage", "Remembers your Nexus settings, such as the theme."]
+        ["__Host-trust_admin", "Cookie", "Keeps Trust Center administrators signed in."]
       ],
       services: [
         ["Vercel", "Hosts this website."],
-        ["Lemon Squeezy", "Takes payments on its own checkout page."],
         ["Resend", "Emails us what you send through the contact form."]
       ]
     }
