@@ -212,7 +212,6 @@
     var ess = cfg.essential.map(function (e) {
       return "<li><code>" + esc(e[0]) + "</code> <span>(" + esc(e[1]) + ")</span>: " + esc(e[2]) + "</li>";
     }).join("");
-    var svc = cfg.services.map(function (s) { return "<li><b>" + esc(s[0]) + "</b>: " + esc(s[1]) + "</li>"; }).join("");
     return '<button class="fab" type="button" aria-label="Privacy &amp; Trust" aria-expanded="false" aria-controls="pt-panel" aria-haspopup="dialog">' + COOKIE_ICON +
       '<span class="tip" aria-hidden="true">Privacy &amp; Trust</span></button>' +
       '<div class="panel" id="pt-panel" role="dialog" aria-modal="true" aria-labelledby="pt-title" hidden>' +
@@ -225,7 +224,6 @@
       '<button class="sw" type="button" role="switch" aria-checked="' + on + '" aria-labelledby="pt-an" aria-describedby="pt-an-d"></button></div>' +
       '<p class="dim" id="pt-an-d">Our own Pulsus visit counter counts page views and where visits come from. It sets no cookies and does not store your IP address.</p>' +
       '<p class="note" role="status" aria-live="polite"></p>' +
-      "<h4>Services we use</h4><ul>" + svc + "</ul>" +
       '<p style="margin-top:8px"><a class="go" href="' + esc(cfg.privacy) + '">Read the privacy notice</a></p></section>' +
       '<section aria-labelledby="pt-s2"><h3 id="pt-s2">Trust Center</h3>' +
       '<p class="dim">How Tumblehill keeps your data secure, private and available.</p>' +
