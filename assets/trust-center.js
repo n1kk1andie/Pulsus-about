@@ -209,9 +209,9 @@
         el("span", null, [str(legend.intro, 200) || ""]),
         el("span", null, [badge("internal"), " " + (str(legend.internal, 200) || "")]),
         el("span", null, [badge("independent"), " " + (str(legend.independent, 200) || "")]),
-        el("span", null, [badge("planned"), " " + (str(legend.planned, 200) || "")])
+        str(legend.planned, 200) ? el("span", null, [badge("planned"), " " + str(legend.planned, 200)]) : null
       ]),
-      el("p", { class: "tc-small" }, [(str(f.verificationNote, 300) || "") + " Last reviewed ",
+      el("p", { class: "tc-small" }, [(str(f.verificationNote, 300) ? str(f.verificationNote, 300) + " " : "") + "Last reviewed ",
         el("time", { datetime: typeof reviewed.iso === "string" && /^\d{4}-\d{2}-\d{2}$/.test(reviewed.iso) ? reviewed.iso : null }, [str(reviewed.text, 40) || ""]), "."])
     ]);
 
