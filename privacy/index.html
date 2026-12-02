@@ -71,7 +71,7 @@
 </section>
 
 <main class="pv">
-  <p class="meta">Version 1.0 · 2 December 2026</p>
+  <p class="meta">Version 1.1 · 2 December 2026</p>
 
   <h2 id="who">1. Who we are and what this covers</h2>
   <p>The Pulsus websites are run by Tumblehill Labs, a product studio of Tumblehill Holdings LLC (&ldquo;we&rdquo;, &ldquo;our&rdquo;, &ldquo;us&rdquo;). This notice covers the public Pulsus websites: <b>pulsus.tech</b>, <b>about.pulsus.tech</b> and the product pages at <b>about&lt;product&gt;.pulsus.tech</b> (for example aboutrisk.pulsus.tech).</p>
@@ -80,7 +80,7 @@
 
   <h2 id="summary">2. In short</h2>
   <ul class="sum">
-    <li>These pages set <b>no cookies</b> of their own.</li>
+    <li>These pages set <b>no cookies</b> of their own, unless you turn Analytics off: then one cookie, <code>pz_analytics</code>, remembers that choice (<a href="#turn-off">section 3</a>).</li>
     <li>We count visits with our own visit counter. It uses no cookies and does not store your IP address. It may record the name of the organisation whose network you visit from (<a href="#counter">section 3</a>).</li>
     <li>The pages load typefaces from <b>Google Fonts</b>, so your browser connects to Google (<a href="#fonts">section 4</a>).</li>
     <li>If you have registered to view the Pulsus demos, your browser sends a demo-access cookie, <code>pz_demo</code>, to these pages (<a href="#demo-cookie">section 5</a>).</li>
@@ -119,12 +119,15 @@
   <p>When you follow a link from these pages to another Pulsus site, such as a demo, the counter adds the visit&rsquo;s campaign tags and the referring site&rsquo;s name to that link, so the visit is counted under where it came from.</p>
   <p>Search engines, link previews and automated browsers are not counted.</p>
 
+  <h3 id="turn-off">Turning the counter off</h3>
+  <p>The visit counter is on by default. To turn it off, open <b>Privacy &amp; Trust</b> (the round cookie button in the bottom-left corner of these pages) and switch <b>Analytics</b> off. The pages then set one cookie, <code>pz_analytics</code>, for all of <code>pulsus.tech</code>, so the counter stays off on every Pulsus website, including the product pages. It holds only the word &ldquo;off&rdquo; and lasts 1 year. Switching Analytics back on deletes it.</p>
+
   <h2 id="fonts">4. Fonts from Google</h2>
   <p>The pages use the Sora, IBM Plex and Caveat typefaces, loaded from Google Fonts (<code>fonts.googleapis.com</code> and <code>fonts.gstatic.com</code>). To fetch them, your browser connects to Google, which receives your IP address and the information every browser sends, such as its type and the page that asked for the font. Google&rsquo;s handling of this is described in its <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a>.</p>
 
   <h2 id="demo-cookie">5. The demo-access cookie (pz_demo)</h2>
   <p>To view the Pulsus demos, you register once at <code>executive.pulsus.tech</code>. The Pulsus Platform then sets a cookie named <code>pz_demo</code> for all of <code>pulsus.tech</code>, so your browser also sends it to these pages. It is a signed token that says you have registered. It is marked Secure and HttpOnly (page scripts cannot read it) and lasts 180 days.</p>
-  <p>These pages set no cookie of their own. When you open a demo link, our hosting only checks whether <code>pz_demo</code> is present, to take you straight to the demo instead of the registration page.</p>
+  <p>Apart from <code>pz_analytics</code> (<a href="#turn-off">section 3</a>), these pages set no cookie of their own. When you open a demo link, our hosting only checks whether <code>pz_demo</code> is present, to take you straight to the demo instead of the registration page.</p>
   <p>The details you give when you register, and what the demos record, are covered by the <a href="https://executive.pulsus.tech/legal/privacy">Pulsus Platform Privacy Policy</a>.</p>
 
   <h2 id="form">6. Asking for a demo</h2>
@@ -149,6 +152,7 @@
         <tr><th scope="row">Your IP address</th><td>Not stored by the counter</td><td>Only while the visit is counted</td></tr>
         <tr><th scope="row"><code>pzt:v</code>, <code>pzt:f</code></th><td>Your browser&rsquo;s session storage</td><td>Until you close the tab</td></tr>
         <tr><th scope="row"><code>pulsus-cl-autorotate</code></th><td>Your browser&rsquo;s local storage</td><td>Until you clear it</td></tr>
+        <tr><th scope="row"><code>pz_analytics</code> cookie (only if you turn Analytics off)</th><td>Your browser, for all of pulsus.tech</td><td>1 year, or until you switch Analytics back on</td></tr>
         <tr><th scope="row"><code>pz_demo</code> cookie</th><td>Your browser, set by the Pulsus Platform</td><td>180 days</td></tr>
         <tr><th scope="row">Demo requests</th><td>Our support mailbox</td><td>As long as needed to arrange the demo</td></tr>
       </tbody>
@@ -169,7 +173,7 @@
   <p>Security, privacy and reliability across every product are set out in the <a href="https://www.tumblehillholdings.com/trust">Tumblehill Trust Center</a>.</p>
 
   <h2 id="rights">12. Your choices and rights</h2>
-  <p>You can block the visit counter or the fonts with your browser or a content blocker; the pages still work. Turning on Do Not Track or Global Privacy Control stops the company lookup.</p>
+  <p>You can turn the visit counter off in <b>Privacy &amp; Trust</b> (<a href="#turn-off">section 3</a>), or block it or the fonts with your browser or a content blocker; the pages still work. Turning on Do Not Track or Global Privacy Control stops the company lookup.</p>
   <p>Subject to applicable law, you may have the right to:</p>
   <ul>
     <li>request information about how your personal data is used;</li>
@@ -210,6 +214,7 @@
 
 <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
   <!-- Visit counter (no cookies; no IP address is kept) -->
-  <script src="https://executive.pulsus.tech/t.js" async></script>
+  <script>/* Pulsus visit counter (executive.pulsus.tech/t.js). Not loaded if Analytics was turned off in the Privacy & Trust panel: cookie pz_analytics=off, see privacy-widget.js. */(function(d){if(/(?:^|;\s*)pz_analytics=off(?:;|$)/.test(d.cookie))return;var s=d.createElement("script");s.src="https://executive.pulsus.tech/t.js";s.async=true;d.head.appendChild(s)})(document);</script>
+  <script src="/assets/privacy-widget.js" data-site="pulsus" defer></script>
 </body>
 </html>

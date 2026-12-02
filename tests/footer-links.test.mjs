@@ -70,7 +70,7 @@ test("/privacy/ is the Pulsus websites' notice: version, entity, contact, and wh
   assert.ok(html.includes('<link rel="canonical" href="https://about.pulsus.tech/privacy/">'));
   assert.equal(html.match(/<h1\b/g).length, 1);
   for (const s of [
-    "Version 1.0 · 2 December 2026",
+    "Version 1.1 · 2 December 2026",
     "Tumblehill Labs, a product studio of Tumblehill Holdings LLC",
     "mailto:nexus@tumblehillholdings.com",
     "executive.pulsus.tech/t.js", "<code>pzt:v</code>", "<code>pzt:f</code>", "utm_source", "reverse DNS",
@@ -79,5 +79,6 @@ test("/privacy/ is the Pulsus websites' notice: version, entity, contact, and wh
     "<code>pz_demo</code>", "180 days", "pulsus-cl-autorotate", "Resend",
   ]) assert.ok(html.includes(s), s);
   assert.ok(!/lawyer|counsel|review(ed)? by legal|draft/i.test(html), "no internal review note on the page");
-  assert.ok(html.includes('src="https://executive.pulsus.tech/t.js"'), "the visit counter stays on");
+  // The counter now loads through the opt-out loader (tests/privacy-trust.test.mjs).
+  assert.ok(html.includes('s.src="https://executive.pulsus.tech/t.js"'), "the visit counter stays on");
 });
