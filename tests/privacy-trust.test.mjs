@@ -1,9 +1,10 @@
 // Privacy & Trust: the floating panel on the suite pages, and the Analytics
 // opt-out that every page honours.
 //  - assets/privacy-widget.js is the same file as public/privacy-widget.js in
-//    kemar2019/tumblehill-holdings (see the SYNC NOTE at its top). Both repos
-//    pin the same SHA-256 below; set PRIVACY_TRUST_OTHER=<path to the other
-//    copy> to compare the two files directly.
+//    kemar2019/tumblehill-holdings and n1kk1andie/HomeGeoATM, and
+//    apps/ev-home/public/privacy-widget.js in n1kk1andie/GEOATM (see the SYNC
+//    NOTE at its top). All four repos pin the same SHA-256 below; set
+//    PRIVACY_TRUST_OTHER=<path to another copy> to compare two files directly.
 //  - Every page that counts visits loads executive.pulsus.tech/t.js through
 //    the same small loader, which skips it when the cookie pz_analytics=off is
 //    present. The cookie is set for all of pulsus.tech, so a choice made on
@@ -18,7 +19,7 @@ import vm from "node:vm";
 
 const ROOT = new URL("../", import.meta.url);
 const WIDGET_PATH = "assets/privacy-widget.js";
-const PRIVACY_TRUST_SHA256 = "298f67a64582811264f1f4b967cd5d64bac1831286f676d1d6bd8901693ba592";
+const PRIVACY_TRUST_SHA256 = "123219e81e001b4416bec6fbcdf691e2f792efff6db967cc254c2a98d277d89c";
 const LOADER =
   '<script>/* Pulsus visit counter (executive.pulsus.tech/t.js). Not loaded if Analytics was turned off in the Privacy & Trust panel: cookie pz_analytics=off, see privacy-widget.js. */(function(d){if(/(?:^|;\\s*)pz_analytics=off(?:;|$)/.test(d.cookie))return;var s=d.createElement("script");s.src="https://executive.pulsus.tech/t.js";s.async=true;d.head.appendChild(s)})(document);</script>';
 const WIDGET_TAG = '<script src="/assets/privacy-widget.js" data-site="pulsus" defer></script>';
@@ -37,11 +38,13 @@ function pages(dir = "") {
 const counted = pages().filter((p) => readFileSync(new URL(p, ROOT), "utf8").includes("executive.pulsus.tech/t.js"));
 
 // ── The shared file ─────────────────────────────────────────────────────────
-test("privacy-widget.js matches the pinned copy shared with tumblehill-holdings", () => {
+test("privacy-widget.js matches the pinned copy shared with tumblehill-holdings, HomeGeoATM and GEOATM", () => {
   const sha = createHash("sha256").update(readFileSync(new URL(WIDGET_PATH, ROOT))).digest("hex");
-  assert.equal(sha, PRIVACY_TRUST_SHA256, "changed? copy it to tumblehill-holdings public/privacy-widget.js and update the pin in both repos");
+  assert.equal(sha, PRIVACY_TRUST_SHA256, "changed? copy it to the other three repos (see its SYNC NOTE) and update the pin in all four");
   assert.match(widgetSrc, /SYNC NOTE/);
   assert.match(widgetSrc, /kemar2019\/tumblehill-holdings {2}public\/privacy-widget\.js/);
+  assert.match(widgetSrc, /n1kk1andie\/HomeGeoATM {10}public\/privacy-widget\.js/);
+  assert.match(widgetSrc, /n1kk1andie\/GEOATM {14}apps\/ev-home\/public\/privacy-widget\.js/);
   const other = process.env.PRIVACY_TRUST_OTHER;
   if (other) assert.equal(readFileSync(other, "utf8"), widgetSrc, `${other} differs from ${WIDGET_PATH}`);
 });
@@ -49,7 +52,7 @@ test("privacy-widget.js matches the pinned copy shared with tumblehill-holdings"
 test("privacy-widget.js has no dependencies and spells Trust Center", () => {
   assert.doesNotMatch(widgetSrc, /\bimport\s*\(|^import |\brequire\(|createElement\("(?:script|link)"\)/m);
   const hosts = new Set([...widgetSrc.matchAll(/https:\/\/([a-z0-9.-]+)/g)].map((m) => m[1]));
-  assert.deepEqual([...hosts].sort(), ["executive.pulsus.tech", "www.tumblehillholdings.com"]);
+  assert.deepEqual([...hosts].sort(), ["executive.pulsus.tech", "www.geoatm.app", "www.geoev.app", "www.tumblehillholdings.com"]);
   assert.doesNotMatch(widgetSrc, /Trust Centre/);
   assert.match(widgetSrc, /https:\/\/www\.tumblehillholdings\.com\/trust/);
 });
@@ -170,7 +173,8 @@ test("the widget and the loader read the cookie the same way", () => {
   }
 });
 
-test("the status line reads the public status answer", () => {
+test("the status line reads the public status answer, which CORS now allows from pulsus.tech", () => {
+  assert.match(widgetSrc, /pulsus: \{\n\s+privacy: "\/privacy\/",\n\s+scope: "all Pulsus websites",\n\s+liveStatus: true,/);
   const pt = loadWidget();
   const comp = (n, bad = 0) => Array.from({ length: n }, (_, i) => ({ state: i < bad ? "degraded" : "operational" }));
   assert.equal(pt.statusLine({ components: comp(21) }), "All 21 services operational");

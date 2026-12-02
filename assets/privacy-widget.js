@@ -1,11 +1,14 @@
-/* Privacy & Trust: the floating privacy and Trust Center panel. Version 1, 2 December 2026.
+/* Privacy & Trust: the floating privacy and Trust Center panel. Version 2, 2 December 2026.
  *
- * SYNC NOTE. This one file is copied, byte for byte, into two repositories:
+ * SYNC NOTE. This one file is copied, byte for byte, into four repositories:
  *   kemar2019/tumblehill-holdings  public/privacy-widget.js   (www.tumblehillholdings.com)
  *   n1kk1andie/Pulsus-about        assets/privacy-widget.js   (pulsus.tech, about.pulsus.tech)
- * Change it in one, copy it to the other, and update PRIVACY_TRUST_SHA256 in
- * both repositories' tests (src/lib/__tests__/privacyTrust.test.ts and
- * tests/privacy-trust.test.mjs). The tests fail until both copies match.
+ *   n1kk1andie/HomeGeoATM          public/privacy-widget.js   (home.geoatm.app)
+ *   n1kk1andie/GEOATM              apps/ev-home/public/privacy-widget.js   (home.geoev.app)
+ * Change it in one, copy it to the others, and update PRIVACY_TRUST_SHA256 in
+ * every repository's tests (src/lib/__tests__/privacyTrust.test.ts,
+ * tests/privacy-trust.test.mjs, test/privacy-trust.test.ts and
+ * tests/ev-home-privacy-trust.test.ts). The tests fail until the copies match.
  *
  * What it does. A small round cookie button in the bottom-left corner (no
  * visible text; its name, "Privacy & Trust", is read out and shown as a
@@ -15,8 +18,10 @@
  * banner. The one switch, Analytics, is on until the visitor turns it off.
  * Turning it off sets the first-party cookie pz_analytics=off (for all of
  * pulsus.tech on the Pulsus websites, for tumblehillholdings.com on the
- * Tumblehill website). The visit counter loader on every page checks that
- * cookie and then does not load executive.pulsus.tech/t.js. Turning it back on
+ * Tumblehill website, for geoatm.app and geoev.app on the Geo home pages). The
+ * visit counter loader on every page checks that cookie and then does not load
+ * executive.pulsus.tech/t.js; the Geo home pages also leave out Vercel Web
+ * Analytics. Turning it back on
  * deletes the cookie. If the counter had already loaded on the page, what it
  * would still send from that page is dropped too. Do Not Track and Global
  * Privacy Control are handled by t.js itself, as before.
@@ -39,11 +44,13 @@
   var STATUS_API = "https://executive.pulsus.tech/api/public/status";
 
   // ── The analytics choice ──────────────────────────────────────────────────
-  /** The cookie's domain: every Pulsus site, or every Tumblehill site; none elsewhere (localhost). */
+  /** The cookie's domain: every Pulsus, Tumblehill, GeoATM or GeoEV site; none elsewhere (localhost). */
   function cookieDomain(host) {
     host = String(host || "").toLowerCase();
     if (/(^|\.)pulsus\.tech$/.test(host)) return "pulsus.tech";
     if (/(^|\.)tumblehillholdings\.com$/.test(host)) return "tumblehillholdings.com";
+    if (/(^|\.)geoatm\.app$/.test(host)) return "geoatm.app";
+    if (/(^|\.)geoev\.app$/.test(host)) return "geoev.app";
     return "";
   }
   /** The Set-Cookie string for the choice: off keeps it for a year; on deletes it. */
@@ -93,11 +100,17 @@
   }
 
   // ── Each site's content ───────────────────────────────────────────────────
+  // liveStatus: the status endpoint's CORS allows this site's address (n1kk1andie/Ops,
+  // app/api/public/status/route.ts: www.tumblehillholdings.com, pulsus.tech,
+  // home.geoatm.app, home.geoev.app). analytics: what the switch covers, if
+  // more than the visit counter.
+  var COUNTER_ONLY = "Our own Pulsus visit counter counts page views and where visits come from. It sets no cookies and does not store your IP address.";
+  var COUNTER_AND_VERCEL = "Our own Pulsus visit counter and Vercel Web Analytics count page views and where visits come from. Neither sets cookies or stores your IP address.";
   var SITES = {
     pulsus: {
       privacy: "/privacy/",
       scope: "all Pulsus websites",
-      liveStatus: false, // the status endpoint allows only www.tumblehillholdings.com
+      liveStatus: true,
       essential: [
         ["pz_analytics", "Cookie", "Remembers that you turned Analytics off. Set only if you do, for all pulsus.tech websites, for 1 year."],
         ["pz_demo", "Cookie", "Set by the Pulsus Platform when you register for the demos, so demo links open straight away. 180 days."],
@@ -122,6 +135,26 @@
         ["Vercel", "Hosts this website."],
         ["Resend", "Emails us what you send through the contact form."]
       ]
+    },
+    geoatm: {
+      privacy: "https://www.geoatm.app/privacy",
+      scope: "all geoatm.app websites",
+      liveStatus: true,
+      analytics: COUNTER_AND_VERCEL,
+      essential: [
+        ["pz_analytics", "Cookie", "Remembers that you turned Analytics off. Set only if you do, for all geoatm.app websites, for 1 year."],
+        ["tl-lang", "Cookie and local storage", "Remembers the language you pick. Set only if you pick one, for all geoatm.app websites, for 1 year."]
+      ]
+    },
+    geoev: {
+      privacy: "https://www.geoev.app/privacy",
+      scope: "all geoev.app websites",
+      liveStatus: true,
+      analytics: COUNTER_AND_VERCEL,
+      essential: [
+        ["pz_analytics", "Cookie", "Remembers that you turned Analytics off. Set only if you do, for all geoev.app websites, for 1 year."],
+        ["tl-lang", "Cookie and local storage", "Remembers the language you pick. Set only if you pick one, for all geoev.app websites, for 1 year."]
+      ]
     }
   };
 
@@ -132,9 +165,15 @@
     "--bg:#fff;--tx:#1c1416;--dim:#5e5350;--ac:#b80022;--ac-ink:#fff;--ln:#8a7f7b;--soft:#f3ede9;--ck:#e4012b;--chip:#fff;--ring:#fff;--tip:#071a33;--tip-tx:#fff;--ok:#1e7a3c;--warn:#8a4b00}",
     ":host([data-site=tumblehill]){--f:var(--font-syne),system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--fh:var(--f);",
     "--bg:#fff;--tx:#0d1b2a;--dim:#3d5163;--ac:#006b51;--ac-ink:#fff;--ln:#7d8e9c;--soft:#eef2f4;--ck:#00c896;--chip:#0d1b2a;--ring:#0d1b2a;--tip:#0d1b2a;--tip-tx:#fff;--ok:#006b51;--warn:#8a4b00}",
+    // GeoATM: navy and red. GeoEV: green. Both pages use IBM Plex Sans and Sora.
+    ":host([data-site=geoatm]),:host([data-site=geoev]){--f:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--fh:'Sora',var(--f)}",
+    ":host([data-site=geoatm]){--bg:#fff;--tx:#122036;--dim:#525c6b;--ac:#b80022;--ac-ink:#fff;--ln:#7b8494;--soft:#eef0f4;--ck:#e4012b;--chip:#fff;--ring:#fff;--tip:#122036;--tip-tx:#fff;--ok:#1e7a3c;--warn:#8a4b00}",
+    ":host([data-site=geoev]){--bg:#fff;--tx:#0b1626;--dim:#4f5c66;--ac:#076326;--ac-ink:#fff;--ln:#768680;--soft:#eaf3ee;--ck:#0a7a2f;--chip:#fff;--ring:#fff;--tip:#0b1626;--tip-tx:#fff;--ok:#0a7a2f;--warn:#8a4b00}",
     "@media (prefers-color-scheme:dark){",
     ":host([data-site=pulsus]){--bg:#0c2748;--tx:#eaf1fa;--dim:#a9bdd4;--ac:#ff8fa0;--ac-ink:#0c2748;--ln:#6b7f99;--soft:#12305a;--ck:#e4012b;--chip:#fff;--ring:#fff;--tip:#eaf1fa;--tip-tx:#071a33;--ok:#4ec98a;--warn:#f2b25c}",
-    ":host([data-site=tumblehill]){--bg:#0f2030;--tx:#fff;--dim:#a9bfcc;--ac:#00c896;--ac-ink:#0d1b2a;--ln:#5d7487;--soft:#14283c;--ck:#00c896;--chip:#0d1b2a;--ring:#fff;--tip:#fff;--tip-tx:#0d1b2a;--ok:#00c896;--warn:#f2b25c}}",
+    ":host([data-site=tumblehill]){--bg:#0f2030;--tx:#fff;--dim:#a9bfcc;--ac:#00c896;--ac-ink:#0d1b2a;--ln:#5d7487;--soft:#14283c;--ck:#00c896;--chip:#0d1b2a;--ring:#fff;--tip:#fff;--tip-tx:#0d1b2a;--ok:#00c896;--warn:#f2b25c}",
+    ":host([data-site=geoatm]){--bg:#0e1a2e;--tx:#eef2f8;--dim:#abb6c6;--ac:#ff8fa0;--ac-ink:#0e1a2e;--ln:#6c7b92;--soft:#18263f;--ck:#e4012b;--chip:#fff;--ring:#fff;--tip:#eef2f8;--tip-tx:#0e1a2e;--ok:#4ec98a;--warn:#f2b25c}",
+    ":host([data-site=geoev]){--bg:#0b1626;--tx:#eef5f1;--dim:#a8bab1;--ac:#3ddc6e;--ac-ink:#0b1626;--ln:#5f7a6d;--soft:#13261f;--ck:#0a7a2f;--chip:#fff;--ring:#fff;--tip:#eef5f1;--tip-tx:#0b1626;--ok:#3ddc6e;--warn:#f2b25c}}",
     "*{box-sizing:border-box}",
     "button,a{font:inherit}",
     ":focus-visible{outline:3px solid var(--ac);outline-offset:2px}",
@@ -222,7 +261,7 @@
       "<details><summary>What is stored (" + cfg.essential.length + ")</summary><ul>" + ess + "</ul></details>" +
       '<div class="sub"><div class="row"><span class="nm" id="pt-an">Analytics</span>' +
       '<button class="sw" type="button" role="switch" aria-checked="' + on + '" aria-labelledby="pt-an" aria-describedby="pt-an-d"></button></div>' +
-      '<p class="dim" id="pt-an-d">Our own Pulsus visit counter counts page views and where visits come from. It sets no cookies and does not store your IP address.</p>' +
+      '<p class="dim" id="pt-an-d">' + esc(cfg.analytics || COUNTER_ONLY) + "</p>" +
       '<p class="note" role="status" aria-live="polite"></p></div>' +
       '<p class="sub"><a class="go" href="' + esc(cfg.privacy) + '">Read the privacy notice</a></p></section>' +
       '<section aria-labelledby="pt-s2"><h3 id="pt-s2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>Trust Center</h3>' +
