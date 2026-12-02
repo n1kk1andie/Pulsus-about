@@ -159,12 +159,15 @@
     ".panel[hidden]{display:none}",
     ".hd{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 6px}",
     "h2{font-family:var(--fh);font-size:17px;font-weight:700;margin:0;color:var(--tx)}",
-    "h3{font-family:var(--fh);font-size:14px;font-weight:700;margin:0 0 6px;color:var(--tx)}",
+    "h3{font-family:var(--fh);font-size:15px;font-weight:700;margin:0 0 10px;color:var(--tx);display:flex;align-items:center;gap:8px}",
+    "h3 .ic{flex:none;width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;background:var(--ac);color:var(--ac-ink)}",
+    "h3 .ic svg{width:16px;height:16px}",
     "h4{font-size:13px;font-weight:700;margin:12px 0 4px;color:var(--tx)}",
     "p{margin:0 0 6px}",
     ".x{width:36px;height:36px;border:1px solid var(--ln);border-radius:8px;background:transparent;color:var(--tx);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}",
     ".x svg{width:16px;height:16px}",
-    "section{border-top:1px solid var(--ln);padding:12px 0 10px}",
+    "section{border:1px solid var(--ln);border-radius:10px;padding:12px 12px 10px;margin:10px 0 0;background:color-mix(in srgb,var(--tx) 4%,var(--bg))}",
+    ".sub{border-top:1px solid var(--ln);margin-top:10px;padding-top:10px}",
     ".dim{color:var(--dim);font-size:13px}",
     ".row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 2px}",
     ".nm{font-weight:700}",
@@ -213,19 +216,19 @@
       '<span class="tip" aria-hidden="true">Privacy &amp; Trust</span></button>' +
       '<div class="panel" id="pt-panel" role="dialog" aria-modal="true" aria-labelledby="pt-title" hidden>' +
       '<div class="hd"><h2 id="pt-title">Privacy &amp; Trust</h2><button class="x" type="button" aria-label="Close">' + CROSS + "</button></div>" +
-      '<section aria-labelledby="pt-s1"><h3 id="pt-s1">Privacy preferences</h3>' +
+      '<section aria-labelledby="pt-s1"><h3 id="pt-s1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>Privacy preferences</h3>' +
       '<div class="row"><span class="nm" id="pt-ess">Essential</span><span class="tag">Always on</span></div>' +
       '<p class="dim">Needed for the site to work. Some are set only when you sign in, buy or change a setting.</p>' +
       "<details><summary>What is stored (" + cfg.essential.length + ")</summary><ul>" + ess + "</ul></details>" +
-      '<div class="row"><span class="nm" id="pt-an">Analytics</span>' +
+      '<div class="sub"><div class="row"><span class="nm" id="pt-an">Analytics</span>' +
       '<button class="sw" type="button" role="switch" aria-checked="' + on + '" aria-labelledby="pt-an" aria-describedby="pt-an-d"></button></div>' +
       '<p class="dim" id="pt-an-d">Our own Pulsus visit counter counts page views and where visits come from. It sets no cookies and does not store your IP address.</p>' +
-      '<p class="note" role="status" aria-live="polite"></p>' +
-      '<p style="margin-top:8px"><a class="go" href="' + esc(cfg.privacy) + '">Read the privacy notice</a></p></section>' +
-      '<section aria-labelledby="pt-s2"><h3 id="pt-s2">Trust Center</h3>' +
+      '<p class="note" role="status" aria-live="polite"></p></div>' +
+      '<p class="sub"><a class="go" href="' + esc(cfg.privacy) + '">Read the privacy notice</a></p></section>' +
+      '<section aria-labelledby="pt-s2"><h3 id="pt-s2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>Trust Center</h3>' +
       '<p class="dim">How Tumblehill keeps your data secure, private and available.</p>' +
       '<a class="go" href="' + TRUST + '">Visit the Trust Center</a></section>' +
-      '<section aria-labelledby="pt-s3"><h3 id="pt-s3">System Status</h3>' +
+      '<section aria-labelledby="pt-s3"><h3 id="pt-s3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span>System Status</h3>' +
       '<p class="live" hidden><span class="dot" aria-hidden="true"></span><span class="lt"></span></p>' +
       '<a class="go" href="' + STATUS_PAGE + '">See system status</a></section>' +
       "</div>";
