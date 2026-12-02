@@ -138,7 +138,8 @@
   // app/api/public/status/route.ts: www.tumblehillholdings.com, pulsus.tech,
   // home.geoatm.app, home.geoev.app). status: which of its groups and services
   // the line counts, how it words them (statusRead) and the status page's
-  // section for them (#grp-<group>). analytics: what the switch covers, if
+  // view of only that brand's services (link: ?for=<brand>; the Geo sites share
+  // ?for=geo, both Geo products; none = every service). analytics: what the switch covers, if
   // more than the visit counter.
   var COUNTER_ONLY = "Our own Pulsus visit counter counts page views and where visits come from. It sets no cookies and does not store your IP address.";
   var COUNTER_AND_VERCEL = "Our own Pulsus visit counter and Vercel Web Analytics count page views and where visits come from. Neither sets cookies or stores your IP address.";
@@ -147,7 +148,7 @@
       privacy: "/privacy/",
       scope: "all Pulsus websites",
       liveStatus: true,
-      status: { name: "Pulsus", groups: ["pulsus"], ids: ["pulsus-site"], anchor: "#grp-pulsus" },
+      status: { name: "Pulsus", groups: ["pulsus"], ids: ["pulsus-site"], link: "?for=pulsus" },
       essential: [
         ["pz_analytics", "Cookie", "Remembers that you turned Analytics off. Set only if you do, for all pulsus.tech websites, for 1 year."],
         ["pz_demo", "Cookie", "Set by the Pulsus Platform when you register for the demos, so demo links open straight away. 180 days."],
@@ -178,7 +179,7 @@
       privacy: "https://www.geoatm.app/privacy",
       scope: "all geoatm.app websites",
       liveStatus: true,
-      status: { name: "GeoATM", one: true, ids: ["geoatm", "geoatm-home"], anchor: "#grp-geo" },
+      status: { name: "GeoATM", one: true, ids: ["geoatm", "geoatm-home"], link: "?for=geo" },
       analytics: COUNTER_AND_VERCEL,
       essential: [
         ["pz_analytics", "Cookie", "Remembers that you turned Analytics off. Set only if you do, for all geoatm.app websites, for 1 year."],
@@ -189,7 +190,7 @@
       privacy: "https://www.geoev.app/privacy",
       scope: "all geoev.app websites",
       liveStatus: true,
-      status: { name: "GeoEV", one: true, ids: ["geoev", "geoev-home"], anchor: "#grp-geo" },
+      status: { name: "GeoEV", one: true, ids: ["geoev", "geoev-home"], link: "?for=geo" },
       analytics: COUNTER_AND_VERCEL,
       essential: [
         ["pz_analytics", "Cookie", "Remembers that you turned Analytics off. Set only if you do, for all geoev.app websites, for 1 year."],
@@ -309,7 +310,7 @@
       '<a class="go" href="' + TRUST + '">Visit the Trust Center</a></section>' +
       '<section aria-labelledby="pt-s3"><h3 id="pt-s3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span>System Status</h3>' +
       '<p class="live" hidden><span class="dot" aria-hidden="true"></span><span class="lt"></span></p>' +
-      '<a class="go" href="' + esc(STATUS_PAGE + ((cfg.status && cfg.status.anchor) || "")) + '">See system status</a></section>' +
+      '<a class="go" href="' + esc(STATUS_PAGE + ((cfg.status && cfg.status.link) || "")) + '">See system status</a></section>' +
       "</div>";
   }
 
