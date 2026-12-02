@@ -19,7 +19,7 @@ import vm from "node:vm";
 
 const ROOT = new URL("../", import.meta.url);
 const WIDGET_PATH = "assets/privacy-widget.js";
-const PRIVACY_TRUST_SHA256 = "123219e81e001b4416bec6fbcdf691e2f792efff6db967cc254c2a98d277d89c";
+const PRIVACY_TRUST_SHA256 = "aa66d158eeb7a6f904df6e246f0114c511940b10e0c47b413b604fd19fb68e33";
 const LOADER =
   '<script>/* Pulsus visit counter (executive.pulsus.tech/t.js). Not loaded if Analytics was turned off in the Privacy & Trust panel: cookie pz_analytics=off, see privacy-widget.js. */(function(d){if(/(?:^|;\\s*)pz_analytics=off(?:;|$)/.test(d.cookie))return;var s=d.createElement("script");s.src="https://executive.pulsus.tech/t.js";s.async=true;d.head.appendChild(s)})(document);</script>';
 const WIDGET_TAG = '<script src="/assets/privacy-widget.js" data-site="pulsus" defer></script>';
@@ -38,6 +38,18 @@ function pages(dir = "") {
 const counted = pages().filter((p) => readFileSync(new URL(p, ROOT), "utf8").includes("executive.pulsus.tech/t.js"));
 
 // ── The shared file ─────────────────────────────────────────────────────────
+// The status answer's real shape (groups and component ids as /api/public/status sends them).
+const STATUS_IDS = [
+  ...["platform", "panorama", "risk", "quality", "tech", "accord", "talent", "cash", "recon", "communique", "cx", "connect", "track", "explore"].map((id) => [id, "pulsus"]),
+  ["geoatm", "geo"], ["geoev", "geo"],
+  ...["corporate", "pulsus-site", "geoatm-home", "geoev-home", "astrum"].map((id) => [id, "websites"]),
+];
+const answer = (down = [], stale = false) => ({
+  groups: [{ id: "pulsus", name: "Pulsus apps" }, { id: "geo", name: "Geo apps" }, { id: "websites", name: "Websites" }],
+  components: STATUS_IDS.map(([id, group]) => ({ id, group, state: down.includes(id) ? "down" : "operational" })),
+  stale,
+});
+
 test("privacy-widget.js matches the pinned copy shared with tumblehill-holdings, HomeGeoATM and GEOATM", () => {
   const sha = createHash("sha256").update(readFileSync(new URL(WIDGET_PATH, ROOT))).digest("hex");
   assert.equal(sha, PRIVACY_TRUST_SHA256, "changed? copy it to the other three repos (see its SYNC NOTE) and update the pin in all four");
@@ -176,12 +188,33 @@ test("the widget and the loader read the cookie the same way", () => {
 test("the status line reads the public status answer, which CORS now allows from pulsus.tech", () => {
   assert.match(widgetSrc, /pulsus: \{\n\s+privacy: "\/privacy\/",\n\s+scope: "all Pulsus websites",\n\s+liveStatus: true,/);
   const pt = loadWidget();
-  const comp = (n, bad = 0) => Array.from({ length: n }, (_, i) => ({ state: i < bad ? "degraded" : "operational" }));
-  assert.equal(pt.statusLine({ components: comp(21) }), "All 21 services operational");
-  assert.equal(pt.statusLine({ components: comp(21, 2) }), "2 of 21 services have issues");
-  assert.equal(pt.statusLine({ components: comp(21), stale: true }), "Status may be out of date");
-  assert.equal(pt.statusLine(null), "");
-  assert.equal(pt.statusLine({ components: [] }), "");
+  const L = (site, down = [], stale = false) => pt.statusLine(answer(down, stale), site);
+  // pulsus.tech: the Pulsus apps and the Pulsus website.
+  assert.equal(L("pulsus"), "All Pulsus services operational");
+  assert.equal(L("pulsus", ["risk", "cx"]), "2 Pulsus services have issues");
+  assert.equal(L("pulsus", ["pulsus-site"]), "1 Pulsus service has issues");
+  assert.equal(L("pulsus", ["geoatm", "corporate"]), "All Pulsus services operational");
+  // home.geoatm.app and home.geoev.app: their app and their website.
+  assert.equal(L("geoatm"), "GeoATM is operational");
+  assert.equal(L("geoatm", ["geoatm-home"]), "GeoATM has issues");
+  assert.equal(L("geoatm", ["geoev", "risk"]), "GeoATM is operational");
+  assert.equal(L("geoev"), "GeoEV is operational");
+  assert.equal(L("geoev", ["geoev"]), "GeoEV has issues");
+  assert.equal(L("geoev", ["geoatm", "geoatm-home"]), "GeoEV is operational");
+  // www.tumblehillholdings.com: by brand, no number.
+  assert.equal(L("tumblehill"), "Pulsus \u00b7 Geo \u00b7 Websites: all operational");
+  assert.equal(L("tumblehill", ["geoev"]), "Issues: Geo");
+  assert.equal(L("tumblehill", ["risk", "astrum"]), "Issues: Pulsus, Websites");
+  for (const site of ["pulsus", "geoatm", "geoev", "tumblehill"]) {
+    assert.doesNotMatch(L(site), /\d/, site);
+    assert.equal(L(site, [], true), "Status may be out of date", site);
+    assert.equal(pt.statusLine({ nope: 1 }, site), "", site);
+    assert.equal(pt.statusLine(null, site), "", site);
+  }
+  assert.equal(L("nope"), "");
+  // The full status page, at the site's own section where it has one.
+  for (const [site, href] of [["pulsus", "#grp-pulsus"], ["geoatm", "#grp-geo"], ["geoev", "#grp-geo"]]) assert.ok(widgetSrc.includes(`anchor: "${href}"`) && new RegExp(`\\n    ${site}: \\{[^}]*anchor: "${href}"`).test(widgetSrc), site);
+  assert.ok(widgetSrc.includes(`'<a class="go" href="' + esc(STATUS_PAGE + ((cfg.status && cfg.status.anchor) || "")) + '">See system status</a>`));
 });
 
 // ── The privacy notice ──────────────────────────────────────────────────────

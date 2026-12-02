@@ -88,21 +88,57 @@
     }
   }
 
-  /** One line for the status endpoint's answer, or "" if it doesn't read. */
-  function statusLine(j) {
-    var c = j && Array.isArray(j.components) ? j.components : null;
-    if (!c || !c.length) return "";
-    var bad = 0;
-    for (var i = 0; i < c.length; i++) if (!c[i] || c[i].state !== "operational") bad++;
-    var n = c.length;
-    if (j.stale === true) return "Status may be out of date";
-    return bad ? bad + " of " + n + " services have issues" : "All " + n + " services operational";
+  // The status endpoint's answer, read for one site: only the services that
+  // matter there (cfg.status: groups and component ids from the answer), in
+  // one line. { line: "", ok } if it doesn't read or nothing matches.
+  function statusRead(j, site) {
+    var cfg = SITES[site] && SITES[site].status;
+    var all = j && Array.isArray(j.components) ? j.components : null;
+    if (!cfg || !all) return { line: "", ok: true };
+    function pick(groups, ids) {
+      var out = [];
+      for (var i = 0; i < all.length; i++) {
+        var c = all[i];
+        if (c && (groups.indexOf(c.group) >= 0 || (ids || []).indexOf(c.id) >= 0)) out.push(c);
+      }
+      return out;
+    }
+    function bad(list) {
+      var n = 0;
+      for (var i = 0; i < list.length; i++) if (list[i].state !== "operational") n++;
+      return n;
+    }
+    var line = "", issues = 0;
+    if (cfg.brands) {
+      var names = [], hit = [];
+      for (var b = 0; b < cfg.brands.length; b++) {
+        var list = pick([cfg.brands[b][1]]);
+        if (!list.length) continue;
+        names.push(cfg.brands[b][0]);
+        if (bad(list)) hit.push(cfg.brands[b][0]);
+      }
+      if (!names.length) return { line: "", ok: true };
+      issues = hit.length;
+      line = issues ? "Issues: " + hit.join(", ") : names.join(" \u00b7 ") + ": all operational";
+    } else {
+      var mine = pick(cfg.groups || [], cfg.ids);
+      if (!mine.length) return { line: "", ok: true };
+      issues = bad(mine);
+      if (cfg.one) line = cfg.name + (issues ? " has issues" : " is operational");
+      else line = issues ? issues + " " + cfg.name + (issues === 1 ? " service has issues" : " services have issues") : "All " + cfg.name + " services operational";
+    }
+    if (j.stale === true) return { line: "Status may be out of date", ok: false };
+    return { line: line, ok: !issues };
   }
+  /** The one line for a site (see statusRead), or "". */
+  function statusLine(j, site) { return statusRead(j, site).line; }
 
   // ── Each site's content ───────────────────────────────────────────────────
   // liveStatus: the status endpoint's CORS allows this site's address (n1kk1andie/Ops,
   // app/api/public/status/route.ts: www.tumblehillholdings.com, pulsus.tech,
-  // home.geoatm.app, home.geoev.app). analytics: what the switch covers, if
+  // home.geoatm.app, home.geoev.app). status: which of its groups and services
+  // the line counts, how it words them (statusRead) and the status page's
+  // section for them (#grp-<group>). analytics: what the switch covers, if
   // more than the visit counter.
   var COUNTER_ONLY = "Our own Pulsus visit counter counts page views and where visits come from. It sets no cookies and does not store your IP address.";
   var COUNTER_AND_VERCEL = "Our own Pulsus visit counter and Vercel Web Analytics count page views and where visits come from. Neither sets cookies or stores your IP address.";
@@ -111,6 +147,7 @@
       privacy: "/privacy/",
       scope: "all Pulsus websites",
       liveStatus: true,
+      status: { name: "Pulsus", groups: ["pulsus"], ids: ["pulsus-site"], anchor: "#grp-pulsus" },
       essential: [
         ["pz_analytics", "Cookie", "Remembers that you turned Analytics off. Set only if you do, for all pulsus.tech websites, for 1 year."],
         ["pz_demo", "Cookie", "Set by the Pulsus Platform when you register for the demos, so demo links open straight away. 180 days."],
@@ -126,6 +163,7 @@
       privacy: "https://www.tumblehillholdings.com/privacy",
       scope: "this website",
       liveStatus: true,
+      status: { brands: [["Pulsus", "pulsus"], ["Geo", "geo"], ["Websites", "websites"]] },
       essential: [
         ["pz_analytics", "Cookie", "Remembers that you turned Analytics off. Set only if you do, for 1 year."],
         ["th_access", "Cookie", "Unlocks the SIGNAL reports you have bought."],
@@ -140,6 +178,7 @@
       privacy: "https://www.geoatm.app/privacy",
       scope: "all geoatm.app websites",
       liveStatus: true,
+      status: { name: "GeoATM", one: true, ids: ["geoatm", "geoatm-home"], anchor: "#grp-geo" },
       analytics: COUNTER_AND_VERCEL,
       essential: [
         ["pz_analytics", "Cookie", "Remembers that you turned Analytics off. Set only if you do, for all geoatm.app websites, for 1 year."],
@@ -150,6 +189,7 @@
       privacy: "https://www.geoev.app/privacy",
       scope: "all geoev.app websites",
       liveStatus: true,
+      status: { name: "GeoEV", one: true, ids: ["geoev", "geoev-home"], anchor: "#grp-geo" },
       analytics: COUNTER_AND_VERCEL,
       essential: [
         ["pz_analytics", "Cookie", "Remembers that you turned Analytics off. Set only if you do, for all geoev.app websites, for 1 year."],
@@ -269,7 +309,7 @@
       '<a class="go" href="' + TRUST + '">Visit the Trust Center</a></section>' +
       '<section aria-labelledby="pt-s3"><h3 id="pt-s3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span>System Status</h3>' +
       '<p class="live" hidden><span class="dot" aria-hidden="true"></span><span class="lt"></span></p>' +
-      '<a class="go" href="' + STATUS_PAGE + '">See system status</a></section>' +
+      '<a class="go" href="' + esc(STATUS_PAGE + ((cfg.status && cfg.status.anchor) || "")) + '">See system status</a></section>' +
       "</div>";
   }
 
@@ -324,7 +364,8 @@
   }
 
   function loadStatus() {
-    if (statusDone || !SITES[host.getAttribute("data-site")].liveStatus || !w.fetch) return;
+    var site = host.getAttribute("data-site");
+    if (statusDone || !SITES[site].liveStatus || !w.fetch) return;
     statusDone = true;
     var live = q(".live");
     var ctl = w.AbortController ? new AbortController() : null;
@@ -333,10 +374,10 @@
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (j) {
         clearTimeout(t);
-        var line = statusLine(j);
-        if (!line || !root) return;
-        q(".lt").textContent = line;
-        if (!/^All /.test(line)) live.className = "live bad";
+        var st = statusRead(j, site);
+        if (!st.line || !root) return;
+        q(".lt").textContent = st.line;
+        if (!st.ok) live.className = "live bad";
         live.hidden = false;
       })
       .catch(function () { clearTimeout(t); });
