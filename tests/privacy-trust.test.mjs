@@ -19,7 +19,7 @@ import vm from "node:vm";
 
 const ROOT = new URL("../", import.meta.url);
 const WIDGET_PATH = "assets/privacy-widget.js";
-const PRIVACY_TRUST_SHA256 = "932312fb1225756dadef82ebb1e45fa7905eceb2676f9753ac7063d5e754ab1f";
+const PRIVACY_TRUST_SHA256 = "b87ad521fe999bff4a9f45ca5de4ede6209986bc6c1887f1929f0c14f412c89d";
 const LOADER =
   '<script>/* Pulsus visit counter (executive.pulsus.tech/t.js). Not loaded if Analytics was turned off in the Privacy & Trust panel: cookie pz_analytics=off, see privacy-widget.js. */(function(d){if(/(?:^|;\\s*)pz_analytics=off(?:;|$)/.test(d.cookie))return;var s=d.createElement("script");s.src="https://executive.pulsus.tech/t.js";s.async=true;d.head.appendChild(s)})(document);</script>';
 const WIDGET_TAG = '<script src="/assets/privacy-widget.js" data-site="pulsus" defer></script>';
@@ -212,9 +212,17 @@ test("the status line reads the public status answer, which CORS now allows from
     assert.equal(pt.statusLine(null, site), "", site);
   }
   assert.equal(L("nope"), "");
-  // The status page filtered to the brand's services (?for=<brand>; both Geo sites share ?for=geo).
-  for (const [site, href] of [["pulsus", "?for=pulsus"], ["geoatm", "?for=geo"], ["geoev", "?for=geo"]]) assert.ok(widgetSrc.includes(`link: "${href}"`) && new RegExp(`\\n    ${site}: \\{[^}]*link: "\\${href}"`).test(widgetSrc), site);
-  assert.ok(widgetSrc.includes(`'<a class="go" href="' + esc(STATUS_PAGE + ((cfg.status && cfg.status.link) || "")) + '">See system status</a>`));
+  // Each brand's panel links its own site's Trust Center and status pages (same site, same tab);
+  // the Tumblehill website (none set) links the Tumblehill Trust Center and its whole status page.
+  const block = (name) => widgetSrc.match(new RegExp(`\\n    ${name}: \\{\\n([\\s\\S]*?)\\n    \\}`))?.[1] ?? "";
+  for (const [name, trust, status] of [["pulsus", "/trust/", "/status/"], ["geoatm", "/trust", "/status"], ["geoev", "/trust", "/status"]]) {
+    assert.ok(block(name).includes(`trust: "${trust}",`), name);
+    assert.ok(block(name).includes(`statusPage: "${status}",`), name);
+  }
+  assert.doesNotMatch(block("tumblehill"), /trust:|statusPage:|link:/);
+  assert.doesNotMatch(widgetSrc, /link: "\?for=/);
+  assert.ok(widgetSrc.includes(`'<a class="go" href="' + esc(cfg.trust || TRUST) + '">Visit the Trust Center</a>`));
+  assert.ok(widgetSrc.includes(`'<a class="go" href="' + esc(cfg.statusPage || STATUS_PAGE) + '">See system status</a>`));
 });
 
 // ── The privacy notice ──────────────────────────────────────────────────────

@@ -140,6 +140,8 @@ function checkRobots(robots, host) {
 
 // Connect's pages were published after the 2026-11-16 refresh of the others.
 const LASTMOD = { aboutconnect: "2026-11-29", aboutrisk: "2026-11-29", abouttech: "2026-11-29", aboutquality: "2026-11-29", aboutaccord: "2026-11-29", aboutcommunique: "2026-11-29", aboutcx: "2026-11-29", abouttalent: "2026-11-29", aboutpanorama: "2026-11-29", aboutcash: "2026-11-29", aboutrecon: "2026-11-29" };
+// The Pulsus Trust Center and status pages were published on 2026-12-02.
+const PAGE_LASTMOD = { "https://about.pulsus.tech/trust/": "2026-12-02", "https://about.pulsus.tech/status/": "2026-12-02" };
 const SITEMAPS = [["about", "about.pulsus.tech"], ...APPS.map((a) => [`about${a}`, `about${a}.pulsus.tech`])];
 test("no robots.txt or sitemap.xml at the root, where it would answer for every host", () => {
   assert.ok(!existsSync(new URL("robots.txt", ROOT)) && !existsSync(new URL("sitemap.xml", ROOT)));
@@ -160,7 +162,7 @@ for (const [key, host] of SITEMAPS) {
     for (const u of urls) {
       const loc = u.match(/<loc>(.*?)<\/loc>/)[1];
       assert.ok(loc.startsWith(`https://${host}/`), loc);
-      assert.ok(u.includes(`<lastmod>${LASTMOD[key] ?? "2026-11-16"}</lastmod>`));
+      assert.ok(u.includes(`<lastmod>${PAGE_LASTMOD[loc] ?? LASTMOD[key] ?? "2026-11-16"}</lastmod>`), loc);
       const path = new URL(loc).pathname;
       const routed = vercel.rewrites.find((x) => (x.source === path || x.source === path.replace(/\/$/, "")) && x.has?.[0]?.type === "host" && x.has[0].value === host)?.destination;
       const file = routed ? routed.slice(1) : key === "about" ? `${path.slice(1)}index.html` : `sites/${key.slice(5)}/${path.slice(1)}index.html`;

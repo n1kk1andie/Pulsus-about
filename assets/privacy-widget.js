@@ -1,4 +1,4 @@
-/* Privacy & Trust: the floating privacy and Trust Center panel. Version 2, 2 December 2026.
+/* Privacy & Trust: the floating privacy and Trust Center panel. Version 3, 2 December 2026.
  *
  * SYNC NOTE. This one file is copied, byte for byte, into four repositories:
  *   kemar2019/tumblehill-holdings  public/privacy-widget.js   (www.tumblehillholdings.com)
@@ -14,7 +14,10 @@
  * visible text; its name, "Privacy & Trust", is read out and shown as a
  * tooltip on hover or focus) opens a panel with
  * the site's privacy preferences, a link to the Trust Center and a link to
- * System Status. Everything stays on by default: there is no pop-up and no
+ * System Status. On the brand sites both links stay on the site, at its own
+ * /trust and /status pages (fed from the Tumblehill Trust Center); the
+ * Tumblehill website links its own Trust Center. Everything stays on by
+ * default: there is no pop-up and no
  * banner. The one switch, Analytics, is on until the visitor turns it off.
  * Turning it off sets the first-party cookie pz_analytics=off (for all of
  * pulsus.tech on the Pulsus websites, for tumblehillholdings.com on the
@@ -138,8 +141,9 @@
   // app/api/public/status/route.ts: www.tumblehillholdings.com, pulsus.tech,
   // home.geoatm.app, home.geoev.app). status: which of its groups and services
   // the line counts, how it words them (statusRead) and the status page's
-  // view of only that brand's services (link: ?for=<brand>; the Geo sites share
-  // ?for=geo, both Geo products; none = every service). analytics: what the switch covers, if
+  // the brand's own services. trust, statusPage: the site's own Trust Center
+  // and status pages, same site, same tab (none: the Tumblehill Trust Center
+  // and its status page, every service). analytics: what the switch covers, if
   // more than the visit counter.
   var COUNTER_ONLY = "Our own Pulsus visit counter counts page views and where visits come from. It sets no cookies and does not store your IP address.";
   var COUNTER_AND_VERCEL = "Our own Pulsus visit counter and Vercel Web Analytics count page views and where visits come from. Neither sets cookies or stores your IP address.";
@@ -148,7 +152,9 @@
       privacy: "/privacy/",
       scope: "all Pulsus websites",
       liveStatus: true,
-      status: { name: "Pulsus", groups: ["pulsus"], ids: ["pulsus-site"], link: "?for=pulsus" },
+      status: { name: "Pulsus", groups: ["pulsus"], ids: ["pulsus-site"] },
+      trust: "/trust/",
+      statusPage: "/status/",
       essential: [
         ["pz_analytics", "Cookie", "Remembers that you turned Analytics off. Set only if you do, for all pulsus.tech websites, for 1 year."],
         ["pz_demo", "Cookie", "Set by the Pulsus Platform when you register for the demos, so demo links open straight away. 180 days."],
@@ -179,7 +185,9 @@
       privacy: "https://www.geoatm.app/privacy",
       scope: "all geoatm.app websites",
       liveStatus: true,
-      status: { name: "GeoATM", one: true, ids: ["geoatm", "geoatm-home"], link: "?for=geo" },
+      status: { name: "GeoATM", one: true, ids: ["geoatm", "geoatm-home"] },
+      trust: "/trust",
+      statusPage: "/status",
       analytics: COUNTER_AND_VERCEL,
       essential: [
         ["pz_analytics", "Cookie", "Remembers that you turned Analytics off. Set only if you do, for all geoatm.app websites, for 1 year."],
@@ -190,7 +198,9 @@
       privacy: "https://www.geoev.app/privacy",
       scope: "all geoev.app websites",
       liveStatus: true,
-      status: { name: "GeoEV", one: true, ids: ["geoev", "geoev-home"], link: "?for=geo" },
+      status: { name: "GeoEV", one: true, ids: ["geoev", "geoev-home"] },
+      trust: "/trust",
+      statusPage: "/status",
       analytics: COUNTER_AND_VERCEL,
       essential: [
         ["pz_analytics", "Cookie", "Remembers that you turned Analytics off. Set only if you do, for all geoev.app websites, for 1 year."],
@@ -307,10 +317,10 @@
       '<p class="sub"><a class="go" href="' + esc(cfg.privacy) + '">Read the privacy notice</a></p></section>' +
       '<section aria-labelledby="pt-s2"><h3 id="pt-s2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>Trust Center</h3>' +
       '<p class="dim">How Tumblehill keeps your data secure, private and available.</p>' +
-      '<a class="go" href="' + TRUST + '">Visit the Trust Center</a></section>' +
+      '<a class="go" href="' + esc(cfg.trust || TRUST) + '">Visit the Trust Center</a></section>' +
       '<section aria-labelledby="pt-s3"><h3 id="pt-s3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span>System Status</h3>' +
       '<p class="live" hidden><span class="dot" aria-hidden="true"></span><span class="lt"></span></p>' +
-      '<a class="go" href="' + esc(STATUS_PAGE + ((cfg.status && cfg.status.link) || "")) + '">See system status</a></section>' +
+      '<a class="go" href="' + esc(cfg.statusPage || STATUS_PAGE) + '">See system status</a></section>' +
       "</div>";
   }
 

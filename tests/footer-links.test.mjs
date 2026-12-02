@@ -1,5 +1,5 @@
 // Every page's footer links Privacy, Terms, the Trust Center and Status, to the
-// right places: the suite pages and the about<app>.pulsus.tech product sites
+// right places (the Trust Center and Status are the Pulsus site's own pages): the suite pages and the about<app>.pulsus.tech product sites
 // alike. On the suite pages Privacy is this site's own notice (/privacy/). On a
 // product site Privacy and Terms are the app's own where it has them, else the
 // Pulsus Platform's, and "Website privacy" is this site's notice.
@@ -9,8 +9,12 @@ import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 
 const ROOT = new URL("../", import.meta.url);
-const TRUST = "https://www.tumblehillholdings.com/trust";
-const STATUS = "https://www.tumblehillholdings.com/trust/status";
+// The site's own Trust Center and status pages (fed from the Tumblehill Trust
+// Center): relative on the suite pages, at about.pulsus.tech on the product sites.
+const TRUST = "/trust/";
+const STATUS = "/status/";
+const TRUST_ABS = "https://about.pulsus.tech/trust/";
+const STATUS_ABS = "https://about.pulsus.tech/status/";
 const PRIVACY = "https://about.pulsus.tech/privacy/";
 const PLATFORM_TERMS = "https://executive.pulsus.tech/legal/terms";
 const OWN_TERMS = {
@@ -58,8 +62,8 @@ for (const p of all) {
     assert.equal(l[privacy], app ? OWN_PRIVACY[app] ?? PLATFORM_PRIVACY : "/privacy/", "Privacy");
     if (app) assert.equal(l[site], PRIVACY, "Website privacy");
     assert.equal(l[terms], app ? OWN_TERMS[app] ?? PLATFORM_TERMS : PLATFORM_TERMS, "Terms");
-    assert.equal(l["Trust Center"], TRUST, "Trust Center");
-    assert.equal(l[status], STATUS, "Status");
+    assert.equal(l["Trust Center"], app ? TRUST_ABS : TRUST, "Trust Center");
+    assert.equal(l[status], app ? STATUS_ABS : STATUS, "Status");
     assert.ok(!/Trust Centre/.test(html), "spelled Trust Center");
   });
 }
