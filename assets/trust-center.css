@@ -25,13 +25,14 @@
   overflow-wrap: break-word;
 }
 
-/* ---------- Hero (the navy .shero from site.css) ---------- */
-.tc-hero .wrap { padding-top: 56px; padding-bottom: 48px; }
-.tc-hero .tc-lede { color: #c9d8ea; font-size: 17.5px; max-width: 70ch; margin-top: 14px; }
-.tc-hero .tc-partof { color: #c9d8ea; margin-top: 18px; font-size: 15px; }
+/* ---------- Hero (the page hero .phero from home-shell.css) ---------- */
+.tc-hero .tc-lede { color: #e6ecf7; max-width: 70ch; margin-top: 14px; }
+.tc-hero .tc-partof { color: #c9d8ea; margin-top: 18px; font-size: 15px; max-width: none; }
 .tc-hero .tc-partof a { color: #fff; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
 .tc-hero a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; border-radius: 4px; }
-.tc-intro { margin-bottom: 8px; }
+.tc-intro { margin-bottom: 8px; background: #fff; border: 1px solid var(--tc-line); border-radius: 16px; padding: clamp(18px, 2.6vw, 26px); box-shadow: 0 14px 30px -24px rgba(28,20,22,.35); }
+.tc-intro .tc-big { margin-top: 0; }
+.tc-intro > :last-child { margin-bottom: 0; }
 .tc-big { font-size: 18px; color: var(--tc-ink); }
 .tc-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 6px; font-size: 14px; color: var(--tc-dim); }
 .tc-legend > span { display: inline-flex; align-items: center; gap: 8px; }
@@ -43,11 +44,18 @@
 .tc a:hover { text-decoration-thickness: 2px; }
 .tc a:focus-visible, .tc [tabindex]:focus-visible { outline: 3px solid var(--tc-accent); outline-offset: 2px; border-radius: 4px; }
 
+/* ---------- The shared shell's element rules, undone inside the content ----------
+   home-shell.css pads every <section> as a page band and pins every <header>
+   as the site bar; the script builds both inside the Trust Center. */
+.tc section { padding: 0; }
+.tc header { position: static; z-index: auto; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.tc [id] { scroll-margin-top: 116px; }
+
 /* ---------- Layout ---------- */
 .tc-body { padding-top: 36px; padding-bottom: 56px; }
 .tc-layout + .tc-body, .tc-body + .tc-layout { padding-top: 8px; }
 .tc-layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 48px; padding-top: 40px; padding-bottom: 72px; align-items: start; }
-.tc-toc { position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow: auto; font-size: 14px; padding-right: 4px; }
+.tc-toc { position: sticky; top: 120px; max-height: calc(100vh - 140px); background: #fff; border: 1px solid var(--tc-line); border-radius: 16px; padding: 18px; box-shadow: 0 14px 30px -24px rgba(28,20,22,.35); overflow: auto; font-size: 14px; }
 .tc-toc-title { font-family: var(--sora); font-weight: 700; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--tc-dim); margin-bottom: 12px; }
 .tc-toc-part { margin-bottom: 18px; }
 .tc-toc-head { display: block; font-family: var(--sora); font-weight: 700; color: var(--tc-ink); margin-bottom: 6px; }
@@ -60,14 +68,14 @@
 
 /* ---------- Parts and sections ---------- */
 .tc-part + .tc-part { margin-top: 56px; }
-.tc-part-head { background: var(--tc-soft); border: 1px solid var(--tc-line); border-radius: var(--tc-radius); padding: 22px 24px; margin-bottom: 8px; }
+.tc .tc-part-head { background: var(--tc-soft); box-shadow: inset 3px 0 0 var(--tc-accent), 0 14px 30px -24px rgba(28,20,22,.35); border: 1px solid var(--tc-line); border-radius: var(--tc-radius); padding: 22px 24px; margin-bottom: 8px; }
 .tc-part-head h2 { font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; letter-spacing: -.6px; margin: 4px 0 8px; }
 .tc-kicker { font-family: var(--sora); font-weight: 700; font-size: 12.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--tc-link); }
-.tc-section { padding-top: 34px; scroll-margin-top: 20px; }
+.tc .tc-section { padding-top: 34px; }
 .tc-section h3, .tc-request h2 { font-size: clamp(21px, 2.2vw, 26px); font-weight: 800; letter-spacing: -.4px; margin: 4px 0 12px; }
 .tc-h4 { font-size: 17px; font-weight: 700; margin: 22px 0 8px; }
 .tc-p { font-size: 16px; line-height: 1.6; color: var(--tc-ink); margin: 0 0 12px; max-width: 75ch; }
-.tc-request { margin-top: 48px; border-top: 1px solid var(--tc-line); }
+.tc .tc-request { margin-top: 48px; border-top: 1px solid var(--tc-line); }
 
 /* ---------- Claims, cards, lists ---------- */
 .tc-claims { list-style: none; display: grid; gap: 10px; margin: 0 0 12px; }
@@ -118,7 +126,8 @@
 .tc-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 /* ---------- Status ---------- */
-.st-banner { border: 1px solid var(--tc-line); border-radius: var(--tc-radius); padding: 18px 20px; background: var(--tc-soft); }
+.st-banner { border: 1px solid var(--tc-line); border-radius: 16px; padding: 20px 22px; background: var(--tc-soft); box-shadow: inset 3px 0 0 var(--tc-accent), 0 14px 30px -24px rgba(28,20,22,.35); }
+.st-banner > :last-child { margin-bottom: 0; }
 .st-overall { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-family: var(--sora); font-size: 20px; font-weight: 700; }
 .st-state { display: inline-flex; align-items: center; gap: 7px; font-family: var(--plex); font-size: 14px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: #fff; border: 1px solid var(--tc-line); }
 .st-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--tc-none); }
@@ -129,7 +138,7 @@
 .st-group { margin-top: 34px; }
 .st-group h2 { font-size: clamp(20px, 2.2vw, 24px); font-weight: 800; margin-bottom: 12px; }
 .st-list { padding: 0; margin: 0; list-style: none; display: grid; gap: 12px; }
-.st-item { border: 1px solid var(--tc-line); border-radius: var(--tc-radius); padding: 14px 16px; background: #fff; min-width: 0; }
+.st-item { border: 1px solid var(--tc-line); border-radius: var(--tc-radius); padding: 16px 18px; background: #fff; min-width: 0; box-shadow: 0 14px 30px -24px rgba(28,20,22,.35); }
 .st-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; }
 .st-name { font-weight: 700; font-size: 16px; }
 .st-uptime { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 10px 0; font-size: 14px; color: var(--tc-dim); }
@@ -155,9 +164,7 @@
   .tc-toc-part { display: inline-block; vertical-align: top; width: 100%; }
 }
 @media (max-width: 640px) {
-  .tc-hero .wrap { padding-top: 40px; padding-bottom: 36px; }
-  .tc-hero .tc-lede { font-size: 16px; }
-  .tc-part-head { padding: 18px 16px; }
+  .tc .tc-part-head { padding: 18px 16px; }
   .tc-claims li { padding: 12px; }
   /* A phone shows the last 30 days. */
   .st-bar:nth-last-child(n + 31) { display: none; }
