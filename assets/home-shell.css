@@ -267,3 +267,55 @@ a.wcard:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .dot{width:10px;height:10px;border-radius:50%;flex:none}
 .d-g{background:#4ec98a}.d-a{background:#e8b84b}.d-r{background:var(--red)}
 @media(max-width:480px){ .jump a small{display:none} }
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   Part three: added for /explore/, /privacy/, /trust/ and /status/. New class
+   names only, so nothing above (and none of the pages built on it) changes.
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+/* An application's own lockup above the hero headline (Explore). */
+.phero .app-logo{display:block;height:clamp(44px,5vw,56px);width:auto;margin:0 0 22px}
+
+/* Key numbers under the hero, in the same white band as the jump strip. */
+.statbar{list-style:none;margin:0;padding:0;background:linear-gradient(180deg,#ffffff 0%,#eef1f6 100%);color:#0f1a33;border-radius:16px;
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.statbar li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 14px;align-items:start;padding:22px}
+.statbar li + li{border-left:1px solid #dde2ea}
+.statbar .ic{grid-row:span 3;color:var(--red);padding-top:2px}
+.statbar b{font:800 clamp(28px,3vw,38px)/1 var(--sora);letter-spacing:-.03em}
+.statbar span{font:700 15.5px/1.25 var(--sora);letter-spacing:-.01em;margin-top:6px}
+.statbar small{font-size:13px;line-height:1.4;color:#5a6072;margin-top:3px}
+@media(max-width:1000px){ .statbar{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .statbar li:nth-child(odd){border-left:0} .statbar li:nth-child(n+3){border-top:1px solid #dde2ea} }
+@media(max-width:480px){ .statbar li{grid-template-columns:minmax(0,1fr);padding:16px 14px}
+  .statbar .ic{grid-row:auto;padding:0;margin-bottom:6px} .statbar .ic svg{width:26px;height:26px} .statbar span{font-size:14.5px} }
+
+/* A feature card with the screens first and the words second. */
+.feature.flip > .txt{order:2}
+@media(max-width:860px){ .feature.flip > .txt{order:0} }
+.stack > * + *{margin-top:16px}
+
+/* Small source cards and a row of dashed "coming next" chips. */
+.wcard.src{padding:18px 20px;font-size:14px;line-height:1.55;color:var(--muted)}
+.wcard.src > b{font-size:16px;color:var(--ink);margin-bottom:4px}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{font-size:13.5px;color:var(--muted);border:1px dashed #d6cbc6;border-radius:99px;padding:6px 13px;background:var(--paper)}
+
+/* A long document: a contents list beside one reading column of cards. */
+.doc{display:grid;grid-template-columns:250px minmax(0,780px);gap:clamp(28px,4vw,52px);justify-content:center;align-items:start}
+.doc-toc{position:sticky;top:120px;max-height:calc(100vh - 140px);overflow:auto;background:var(--white);border:1px solid var(--line);
+  border-radius:16px;padding:18px 18px 14px;font-size:14px;box-shadow:0 14px 30px -24px rgba(28,20,22,.35)}
+.doc-toc .t{font:600 11.5px/1 var(--plex);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.doc-toc ol{list-style:none;margin:0;padding:0}
+.doc-toc li{break-inside:avoid}
+.doc-toc a{display:block;padding:5px 0 5px 12px;border-left:2px solid var(--line);color:#4c4340;text-decoration:none;line-height:1.35}
+.doc-toc a:hover{color:var(--red);border-left-color:var(--red)}
+.doc-toc a:focus-visible{outline:3px solid var(--red);outline-offset:2px;border-radius:4px}
+.doc-sec{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,34px);
+  box-shadow:0 14px 30px -24px rgba(28,20,22,.35);min-width:0}
+.doc-sec + .doc-sec{margin-top:16px}
+.doc-sec.lead{border-color:#f0b9c3;box-shadow:inset 3px 0 0 var(--red),0 14px 30px -24px rgba(28,20,22,.35)}
+.doc [id]{scroll-margin-top:116px}
+@media(max-width:960px){ .doc{grid-template-columns:minmax(0,1fr)} .doc-toc{position:static;max-height:none}
+  .doc-toc ol{columns:2;column-gap:24px} }
+@media(max-width:560px){ .doc-toc ol{columns:1} }

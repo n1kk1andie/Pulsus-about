@@ -17,8 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/pages.css">
+<link rel="stylesheet" href="/assets/home-shell.css">
 <link rel="stylesheet" href="/assets/sitemap.css">
 <link rel="canonical" href="https://about.pulsus.tech/explore/">
 <style>
@@ -121,6 +120,15 @@
   .xs-chip small{display:none}
   .xs-cap{font-size:13px}
 }
+/* In the shared page hero (home-shell.css): keep the showcase's own small type. */
+.phero .xs{width:100%;margin-top:clamp(8px,2vw,20px)}
+.phero .xs p{max-width:none}
+.phero p.xs-key{font:500 12px/1 var(--plex);color:#8ea6c2;letter-spacing:.02em}
+.phero p.xs-cap{font-size:14px;line-height:1.5;color:#b9cde5}
+@media (max-width:700px){
+  .phero p.xs-key{font-size:11px}
+  .phero p.xs-cap{font-size:13px}
+}
 @media (prefers-reduced-motion:reduce){
   .xs-float,.xs-pt i::before,.xs-pt i::after{animation:none}
   .xs-pt i::before{transform:scale(2.2);opacity:.45}
@@ -135,29 +143,32 @@
 
 <header>
   <div class="wrap nav">
-    <a href="/" class="wordmark"><span class="wm">PULS<span class="u">U</span>S</span><small>INTELLIGENCE SUITE</small></a>
+    <a href="/" class="lockup" aria-label="Pulsus Platform, Live. Signal. Clarity."><span class="wm">PULS<span class="u">U</span>S</span> <span class="plat"><span>PLATFORM</span></span> <span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
     <nav>
-      <a href="/explore/" aria-current="page" style="color:#fff">Explore</a>
-      <a href="/how-it-works/">How it works</a>
-      <a href="/products/">Products</a>
+      <a href="/#capabilities">Products</a>
       <a href="/compare/">Compare</a>
+      <a href="/#solutions">Solutions</a>
+      <a href="/#brief">Insights</a>
       <a href="/#about">About</a>
     </nav>
-    <a class="btn btn-primary" href="https://explore.pulsus.tech">Open Explore <span class="arw">→</span></a>
+    <a class="btn btn-primary" href="/demo">Try Demo</a>
   </div>
 </header>
 
-<section id="main" class="pg-hero stack">
+<main id="main">
+<section class="phero solo">
   <div class="wrap">
+    <div class="ptext">
       <img class="app-logo" src="/img/explore/lockup-night.webp" width="530" height="165" alt="Pulsus Explore — Live. Signal. Clarity.">
       <p class="kick"><b>Free</b> · Pulsus <span class="red">Platform</span></p>
-      <h1>How healthy is your sector, <span>where you are?</span></h1>
+      <h1>How healthy is your sector, <span class="hl">where you are?</span></h1>
       <p class="lede">Explore turns a growing set of public data streams into one clear reading of how banks, credit unions, insurers, hospitals and government agencies are holding up — across the United States, Colombia and Europe, plus the United Kingdom for complaints-based Operational Health, refreshed every quarter, and free to use.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://explore.pulsus.tech">Open Explore <span class="arw">→</span></a>
-        <a class="btn btn-outline" href="/how-it-works/">How it works <span class="arw">→</span></a>
+        <a class="btn btn-ghost" href="/how-it-works/">How it works <span class="arw">→</span></a>
       </div>
       <p class="note">No sign-up to look around. Works on any phone, tablet or browser.</p>
+    </div>
     <figure class="xs" aria-label="Explore on a laptop, a tablet and a phone, touring the regions it covers">
       <div class="xs-stage">
         <div class="xs-clip" aria-hidden="true"><div class="xs-map"><img src="/img/explore/hero/world-dots.svg" width="185" height="91" alt=""></div></div>
@@ -188,25 +199,26 @@
       <figcaption class="xs-foot"><p class="xs-cap"><b>Europe</b> · the largest banks, from European Banking Authority data</p><button type="button" class="xs-pause" aria-label="Pause the tour" hidden><svg viewBox="0 0 12 12" aria-hidden="true"><path fill="currentColor" d="M2 1h3v10H2zM7 1h3v10H7z"/></svg></button></figcaption>
     </figure>
   </div>
-</section>
-
-<section class="stats" aria-label="Explore in numbers">
-  <div class="wrap">
-    <div class="stat"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></div><b>12,642</b><span>Organisations</span><small>Scored on one consistent scale</small></div>
-    <div class="stat"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg></div><b>50</b><span>Geographic coverage</span><small>US states, plus DC, Puerto Rico, Colombia and Europe-wide</small></div>
-    <div class="stat"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><b>9</b><span>Public data streams (sources)</span><small>And growing, with more on the way</small></div>
-    <div class="stat"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><b>5 years</b><span>Of history</span><small>Quarterly readings since Q3 2021</small></div>
+  <div class="wrap jump-wrap">
+    <ul class="statbar" aria-label="Explore in numbers">
+      <li><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></div><b>12,642</b><span>Organisations</span><small>Scored on one consistent scale</small></li>
+      <li><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg></div><b>50</b><span>Geographic coverage</span><small>US states, plus DC, Puerto Rico, Colombia and Europe-wide</small></li>
+      <li><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><b>9</b><span>Public data streams (sources)</span><small>And growing, with more on the way</small></li>
+      <li><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><b>5 years</b><span>Of history</span><small>Quarterly readings since Q3 2021</small></li>
+    </ul>
   </div>
 </section>
 
-<section class="sec">
+
+<section class="band-paper" id="what">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="shead"><div>
       <p class="eyebrow">What you can do</p>
       <h2>One map. Every sector. Every place.</h2>
-      <p>Start with the whole picture, then tap into a country or a state to see what's behind the number.</p>
-    </div>
-    <div class="row">
+      <p class="sub">Start with the whole picture, then tap into a country or a state to see what's behind the number.</p>
+    </div></div>
+    <div class="stack">
+    <div class="wcard feature">
       <div class="txt">
         <p class="q">The overview</p>
         <h3>The headline, in one glance.</h3>
@@ -215,7 +227,7 @@
       </div>
       <div class="dev-row" style="margin-top:0"><div class="laptop"><div class="lid"><img src="/img/explore/sections/l-overview.webp" width="1440" height="900" alt="Explore's overview on a laptop: the world at a glance at 71 out of 100 across 12,642 organisations, and a card for each sector — banks, credit unions, insurance, government and hospitals." loading="lazy"></div><div class="base"></div></div><div class="phone"><img src="/img/explore/sections/p-overview.webp" width="480" height="817" alt="Explore's overview on a phone: the headline Organisational Health score across the United States, Europe and Colombia." loading="lazy"></div></div>
     </div>
-    <div class="row flip">
+    <div class="wcard feature flip">
       <div class="txt">
         <p class="q">Watch it move</p>
         <h3>Press play and watch the years go by.</h3>
@@ -223,7 +235,7 @@
       </div>
       <div class="phones"><div class="phone"><img src="/img/explore/sections/p-map-2023.webp" width="480" height="817" alt="The banks map replayed to Q2 2023: US states scoring differently from today, and Colombia's banks at 31." loading="lazy"></div><div class="phone"><img src="/img/explore/sections/p-map-latest.webp" width="480" height="817" alt="The same map at the latest filing, with Colombia's banks back up to 59." loading="lazy"></div></div>
     </div>
-    <div class="row">
+    <div class="wcard feature">
       <div class="txt">
         <p class="q">The directory</p>
         <h3>Every place, ranked fairly.</h3>
@@ -231,43 +243,46 @@
       </div>
       <div class="dev-row" style="margin-top:0"><div class="tablet"><img src="/img/explore/sections/t-directory.webp" width="620" height="892" alt="The directory on a tablet, showing countries: European regions, Italy, Spain, France, the US sectors and Colombia, ranked by score." loading="lazy"></div><div class="phone"><img src="/img/explore/sections/p-directory.webp" width="480" height="817" alt="The directory on a phone: banks everywhere, with Southern Europe and US states listed by Organisational Health score." loading="lazy"></div></div>
     </div>
+    </div>
   </div>
 </section>
 
-<section class="sec alt" id="numbers">
+<section class="band-warm" id="numbers">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="shead"><div>
       <p class="eyebrow">How the numbers are made</p>
       <h2>Fixed rules. The same answer every time.</h2>
-      <p>Operational Health and Organisational Health are calculated using fixed rules on our servers. The same inputs always produce the same results, making every figure consistent, verifiable and reproducible.</p>
+      <p class="sub">Operational Health and Organisational Health are calculated using fixed rules on our servers. The same inputs always produce the same results, making every figure consistent, verifiable and reproducible.</p>
+    </div></div>
+    <div class="grid g2">
+    <div class="wcard"><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:6px"><span style="font-size:13.5px;color:var(--muted)">0</span><span aria-hidden="true" style="display:inline-block;width:min(320px,60vw);height:12px;border-radius:6px;background:linear-gradient(90deg,#e23a5a,#d99a12,#17a86b)"></span><span style="font-size:13.5px;color:var(--muted)">100</span></div>
+    <p style="color:#4c4340;font-size:15px;margin-top:18px;max-width:72ch">Every score is shown as a number out of 100, coloured on one smooth scale from red at 0 to green at 100. The scores themselves are never sorted into bands or categories. What each average does show is how many institutions it is based on.</p></div>
+    <div class="wcard"><p style="color:var(--muted);font-size:13.5px;margin-top:0">Averages appear from 10 institutions, each labelled with its count: Limited sample (10 to 19), Moderate sample (20 to 49) or Broad sample (50 or more). Fewer than 10 show only the count. Places with fewer than 20 are shown but not ranked or compared, so a handful of filers can't top a list. These are Pulsus readings — not official ratings.</p></div>
     </div>
-    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:6px"><span style="font-size:13.5px;color:var(--muted)">0</span><span aria-hidden="true" style="display:inline-block;width:min(320px,60vw);height:12px;border-radius:6px;background:linear-gradient(90deg,#e23a5a,#d99a12,#17a86b)"></span><span style="font-size:13.5px;color:var(--muted)">100</span></div>
-    <p style="color:#4c4340;font-size:15px;margin-top:18px;max-width:72ch">Every score is shown as a number out of 100, coloured on one smooth scale from red at 0 to green at 100. The scores themselves are never sorted into bands or categories. What each average does show is how many institutions it is based on.</p>
-    <p style="color:var(--muted);font-size:13.5px;margin-top:10px">Averages appear from 10 institutions, each labelled with its count: Limited sample (10 to 19), Moderate sample (20 to 49) or Broad sample (50 or more). Fewer than 10 show only the count. Places with fewer than 20 are shown but not ranked or compared, so a handful of filers can't top a list. These are Pulsus readings — not official ratings.</p>
   </div>
 </section>
 
-<section class="sec">
+<section class="band-paper" id="sources">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="shead"><div>
       <p class="eyebrow">Data streams (sources) · nine today</p>
       <h2>A growing set of public data streams. One intelligence engine.</h2>
-      <p>Pulsus reads every stream through the same fixed rules, so each score and movement can be traced and reproduced. No news or social media — only data published by regulators and governments.</p>
+      <p class="sub">Pulsus reads every stream through the same fixed rules, so each score and movement can be traced and reproduced. No news or social media — only data published by regulators and governments.</p>
+    </div></div>
+    <div class="grid g3">
+      <div class="wcard src"><b>US banks</b>FDIC (US bank regulator)</div>
+      <div class="wcard src"><b>US credit unions</b>NCUA (US credit union regulator)</div>
+      <div class="wcard src"><b>Europe's largest banks</b>European Banking Authority</div>
+      <div class="wcard src"><b>Colombian banks</b>Superintendencia Financiera de Colombia</div>
+      <div class="wcard src"><b>Colombian insurers</b>Superintendencia Financiera de Colombia</div>
+      <div class="wcard src"><b>US hospitals</b>CMS (Medicare cost reports)</div>
+      <div class="wcard src"><b>US federal agencies</b>USAspending.gov (US Treasury) and FOIA.gov (US Justice Department)</div>
+      <div class="wcard src"><b>US bank and credit union complaints</b>Consumer Financial Protection Bureau, Consumer Complaint Database (public domain). Not affiliated with or endorsed by the CFPB.</div>
+      <div class="wcard src"><b>UK bank and insurer complaints</b>Financial Conduct Authority, firm-level complaints data. Contains public sector information licensed under the Open Government Licence v3.0.</div>
     </div>
-    <div class="srcs">
-      <div class="src"><b>US banks</b>FDIC (US bank regulator)</div>
-      <div class="src"><b>US credit unions</b>NCUA (US credit union regulator)</div>
-      <div class="src"><b>Europe's largest banks</b>European Banking Authority</div>
-      <div class="src"><b>Colombian banks</b>Superintendencia Financiera de Colombia</div>
-      <div class="src"><b>Colombian insurers</b>Superintendencia Financiera de Colombia</div>
-      <div class="src"><b>US hospitals</b>CMS (Medicare cost reports)</div>
-      <div class="src"><b>US federal agencies</b>USAspending.gov (US Treasury) and FOIA.gov (US Justice Department)</div>
-      <div class="src"><b>US bank and credit union complaints</b>Consumer Financial Protection Bureau, Consumer Complaint Database (public domain). Not affiliated with or endorsed by the CFPB.</div>
-      <div class="src"><b>UK bank and insurer complaints</b>Financial Conduct Authority, firm-level complaints data. Contains public sector information licensed under the Open Government Licence v3.0.</div>
-    </div>
-    <div class="next">
+    <div class="wcard" style="margin-top:16px">
       <p class="eyebrow">Coming next</p>
-      <ul>
+      <ul class="chips">
         <li>Universities in the United States and the United Kingdom</li>
         <li>Banks and credit unions in Canada and Australia</li>
         <li>The financial condition of the UK’s largest banks and insurers</li>
@@ -277,37 +292,55 @@
   </div>
 </section>
 
-<section class="sec dark endcta">
+<section class="band-warm tight">
   <div class="wrap">
-    <h2>See where you stand. Then see inside.</h2>
-    <p>Explore shows your sector. Pulsus <span class="red">Platform</span> shows your organisation — the same rules, run on your own data.</p>
-    <div class="cta">
+    <div class="wcard lead endcard">
+      <div>
+        <h2>See where you stand. Then see inside.</h2>
+        <p class="muted">Explore shows your sector. Pulsus <span class="inline-red">Platform</span> shows your organisation — the same rules, run on your own data.</p>
+      </div>
+      <div class="cta">
       <a class="btn btn-primary" href="https://explore.pulsus.tech">Open Explore <span class="arw">→</span></a>
-      <a class="btn btn-outline" href="/demo/">Take a peek at the Platform <span class="arw">→</span></a>
+      <a class="btn btn-line" href="/demo/">Take a peek at the Platform <span class="arw">→</span></a>
+      </div>
     </div>
   </div>
 </section>
-<footer>
-  <div class="wrap">
-    <div class="frow">
-      <div>
-        <span class="wordmark"><span class="wm">PULS<span class="u">U</span>S</span><small>INTELLIGENCE SUITE</small></span>
-        <p>Pulsus is developed by Tumblehill Labs, the product studio of Tumblehill Holdings LLC.</p>
-        <div class="socials" aria-label="Social links">
-          <a href="https://www.facebook.com/profile.php?id=61595043167041" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H7v3h3v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1Z"/></svg></a>
-          <a href="https://www.instagram.com/tumblehill.labs/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
-          <a href="https://www.linkedin.com/company/tumblehillholdings/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 8H4v11h2.5V8ZM5.2 3.5A1.5 1.5 0 1 0 5.2 6.5 1.5 1.5 0 0 0 5.2 3.5ZM20 19h-2.5v-5.5c0-1.4-.9-2-1.7-2s-1.8.6-1.8 2V19H11.5V8H14v1.3c.4-.7 1.5-1.5 2.9-1.5 2 0 3.1 1.4 3.1 4V19Z"/></svg></a>
-        </div>
+</main>
+
+<footer class="close dark" id="contact">
+  <div class="wrap closerow">
+    <div>
+      <p class="eyebrow">Let’s talk</p>
+      <h2>See your institution as it is actually running.</h2>
+      <p style="max-width:58ch">Discover how Pulsus brings your operations, performance, risk and controls into one continuous
+        picture of institutional health, with the intelligence to identify what needs attention and recommend what to do next.</p>
+      <div class="cta" style="margin-top:20px">
+        <a class="btn btn-primary" href="/demo">Explore the platform <span class="arw">→</span></a>
+        <a class="btn btn-ghost" href="/walkthrough/">Book a guided walkthrough</a>
       </div>
+      <p class="cta-note">The demo is a fictional organisation, frozen on 30 October 2026, so every visitor sees the same story. Prefer to talk first? Book a guided walkthrough and we'll reply personally.</p>
+    </div>
+    <div class="fbrand">
+      <span class="wordmark"><span class="wm">PULS<span class="u">U</span>S</span><small>INTELLIGENCE SUITE</small></span>
+      <p>Pulsus is developed by Tumblehill Labs,<br>a product studio of Tumblehill Holdings LLC.</p>
+      <div class="socials" aria-label="Social links">
+        <a href="https://www.facebook.com/profile.php?id=61595043167041" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H7v3h3v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1Z"/></svg></a>
+        <a href="https://www.instagram.com/tumblehill.labs/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.linkedin.com/company/tumblehillholdings/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 8H4v11h2.5V8ZM5.2 3.5A1.5 1.5 0 1 0 5.2 6.5 1.5 1.5 0 0 0 5.2 3.5ZM20 19h-2.5v-5.5c0-1.4-.9-2-1.7-2s-1.8.6-1.8 2V19H11.5V8H14v1.3c.4-.7 1.5-1.5 2.9-1.5 2 0 3.1 1.4 3.1 4V19Z"/></svg></a>
+      </div>
+      <a class="msbadge" style="margin-top:18px" href="https://appsource.microsoft.com/en-us/product/web-apps/tumblehill.pulsus-platform?tab=Overview" target="_blank" rel="noopener noreferrer"><img src="/assets/marketplace/pulsus-platform/badge-light.png" width="217" height="56" alt="Pulsus Platform is available on Microsoft Marketplace" loading="lazy" decoding="async"></a>
+    </div>
+  </div>
+  <div class="wrap sitemap-row">
       <nav class="sitemap" aria-label="Site links">
         <div><b>Pulsus Platform</b><a href="/explore/">Explore</a><a href="/how-it-works/">How it works</a><a href="/products/">Products</a><a href="/compare/">Compare</a><a href="/demo/">Try Demo</a></div>
         <div><b>Solutions</b><a href="/#capabilities">Applications</a><a href="/#solutions">Solutions</a><a href="/#brief">Insights</a></div>
         <div><b>Company</b><a href="/#about">About</a><a href="/walkthrough/">Book a walkthrough</a></div>
         <div><b>Legal</b><a href="/privacy/">Privacy</a><a href="https://executive.pulsus.tech/legal/terms">Terms</a><a href="/trust/">Trust Center</a><a href="/status/">Status</a></div>
       </nav>
-    </div>
-    <div class="legal">© <span id="yr">2026</span> Tumblehill Holdings LLC. All rights reserved. Application imagery is illustrative.</div>
   </div>
+  <div class="wrap legal" style="margin-top:28px">© <span id="yr">2026</span> Tumblehill Holdings LLC. All rights reserved. Application imagery is illustrative.</div>
 </footer>
 
 <script>

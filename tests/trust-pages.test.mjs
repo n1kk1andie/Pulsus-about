@@ -50,7 +50,7 @@ for (const [page, h1, central] of [
     assert.match(html, /<noscript>[\s\S]*href="https:\/\/www\.tumblehillholdings\.com\/trust[^"]*"[\s\S]*<\/noscript>/);
     assert.ok(html.includes('<script src="/assets/trust-center.js" defer></script>'));
     assert.ok(html.includes('<link rel="stylesheet" href="/assets/trust-center.css">'));
-    assert.ok(html.includes('<a href="/" class="wordmark">'), "the site's header");
+    assert.ok(html.includes('<a href="/" class="lockup"'), "the site's header");
     assert.ok(read("seo/about/sitemap.xml").includes(`<loc>https://about.pulsus.tech/${page}/</loc>`), "in the sitemap");
   });
 }
