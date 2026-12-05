@@ -32,19 +32,25 @@ function pages(dir = "") {
 const all = pages();
 const withCor = all.filter((p) => /executive\.pulsus\.tech\/cor\.js/.test(read(p)));
 
-test("Cor is on every Pulsus Cash page, once, in public mode, in the site's accent", () => {
-  const cash = all.filter((p) => p.startsWith("sites/cash/"));
-  assert.deepEqual(cash.sort(), ["sites/cash/compare/index.html", "sites/cash/index.html", "sites/cash/plans/index.html"]);
-  for (const p of cash) {
-    const html = read(p);
-    assert.equal(html.split(COR_LINE).length - 1, 1, `${p}: the Cor line, exactly once`);
-    assert.match(html, /--red:#c8102e/, `${p}: the accent is the site's red`);
-    assert.ok(html.indexOf(COR_LINE) > html.lastIndexOf("<main") && html.indexOf(COR_LINE) < html.indexOf("</body>"), `${p}: at the end of the body`);
+const SITES = ["accord", "cash", "communique", "connect", "cx", "panorama", "quality", "recon", "risk", "talent", "tech"];
+const lineFor = (p) => `<script src="https://executive.pulsus.tech/cor.js" data-product="${p}" data-mode="public" data-answers="/cor.json" data-accent="#c8102e" defer></script>`;
+
+test("Cor is on every English page of every Pulsus product site, once, in public mode, for its own product", () => {
+  for (const site of SITES) {
+    const pagesOf = all.filter((p) => p.startsWith(`sites/${site}/`) && !p.includes("/es/"));
+    assert.ok(pagesOf.length >= 3, `${site}: home, plans and compare`);
+    for (const p of pagesOf) {
+      const html = read(p);
+      assert.equal(html.split(lineFor(site)).length - 1, 1, `${p}: the Cor line for ${site}, exactly once`);
+      assert.match(html, /--red:#c8102e/, `${p}: the accent is the site's red`);
+      assert.ok(html.indexOf(lineFor(site)) > html.lastIndexOf("<main") && html.indexOf(lineFor(site)) < html.indexOf("</body>"), `${p}: at the end of the body`);
+    }
   }
 });
 
-test("Cor appears on the Cash pages only: never beside the cookie button, never on Geo or Astrum", () => {
-  assert.deepEqual(withCor.sort(), ["sites/cash/compare/index.html", "sites/cash/index.html", "sites/cash/plans/index.html"]);
+test("Cor appears on the product sites' English pages only: never beside the cookie button, never on Geo or Astrum", () => {
+  for (const p of withCor) assert.match(p, /^sites\/[a-z]+\/(?!es\/)/, `${p}: a product site page`);
+  assert.ok(!withCor.some((p) => p.includes("/es/")), "the answers are in English: no Cor on Spanish pages yet");
   for (const p of all) {
     const html = read(p);
     if (/privacy-widget\.js"/.test(html) && /<script[^>]+src="[^"]*privacy-widget\.js"/.test(html)) assert.ok(!/cor\.js/.test(html), `${p} has the cookie button and Cor`);
