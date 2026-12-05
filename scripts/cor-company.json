@@ -77,7 +77,7 @@
     {
       "subject": "product",
       "q": "What makes {name} different?",
-      "a": "See how {name} compares with the other options, side by side.",
+      "a": "{different} Learn more on the comparison page.",
       "more": "{site}compare/",
       "keywords": [
         "different",
@@ -119,5 +119,18 @@
         "cor"
       ]
     }
-  ]
+  ],
+  "different": {
+    "accord": "Every service commitment in one place, internal, to customers and from suppliers, with an owner for each result and a second person to approve it. You start from the spreadsheet you keep today, with published prices and a 14-day free trial.",
+    "cash": "One live position across every till, vault, ATM and cash order, with every break owned and closed by a second person. It reads the reports your core banking system already produces, so there is nothing to replace, and you can start with a 14-day free trial.",
+    "communique": "Approved letters on your letterhead, released only by a second person, with every recipient reconciled and a certificate anyone can check. It works with the email, post room and print partners you already use, with a 14-day free trial.",
+    "connect": "Every payment raised with its documents, checked and authorised by different people, routed under your rules and tracked to the beneficiary. It works alongside the payment channels and core platform you already use.",
+    "cx": "Customer experience measured across every location and channel, with an owner for every follow-up and an independent check before it closes. Published prices, unlimited responses and a 14-day free trial.",
+    "panorama": "Your board's strategy map scored from the figures each department, branch or campus enters, showing how every score was reached. Upload your scorecard from Excel and start with a 14-day free trial.",
+    "quality": "Frontline inspections at every site, on your own checklists, with every finding followed to an independently verified fix. Bring your sites, people and open actions across from Excel, and start with a 14-day free trial.",
+    "recon": "Enterprise-grade reconciliation without an enterprise implementation project. Every file is proved before it is matched, every break has an owner, and a second person signs off the day. Run your first reconciliation the same day.",
+    "risk": "One live register showing where each risk sits against the board's appetite, which findings are overdue and who owns them, across every branch and department. Start from the spreadsheets you keep today, with a 14-day free trial.",
+    "talent": "Performance from goals to appraisal, calibration, development and succession, without replacing your HR system. Individual goals can link to the organisation's scorecard, and every feature is included.",
+    "tech": "Not only what is failing, ageing or exposed, but which business services are affected, who is accountable and what to do next. It reads from the tools you already run, with no sales call needed and a 14-day free trial."
+  }
 }
