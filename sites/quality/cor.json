@@ -1,0 +1,239 @@
+{
+  "product": "quality",
+  "name": "Pulsus Quality",
+  "site": "https://aboutquality.pulsus.tech/",
+  "greeting": "Hi, I’m Cor. I can help you explore Pulsus Quality, find answers to common questions and get started.",
+  "actions": {
+    "trial": "https://quality.pulsus.tech/signup",
+    "demo": "https://executive.pulsus.tech/demo/register?app=quality&next=https%3A%2F%2Fdemo-quality.pulsus.tech%2F",
+    "contact": "https://about.pulsus.tech/walkthrough/?app=Quality#ask"
+  },
+  "questions": [
+    {
+      "subject": "product",
+      "q": "What is Pulsus Quality?",
+      "a": "Pulsus Quality helps you manage inspections, defects and corrective actions across your organisation. Inspectors carry out reviews on mobile devices, supervisors approve them, and management can monitor defect, resolution and recurrence rates across sites and processes. You can configure your own Operational Standard scorecard and track corrective and preventive actions to verified closure.",
+      "more": "https://aboutquality.pulsus.tech/plans/#faq",
+      "keywords": [
+        "quality management",
+        "defect tracking",
+        "inspections",
+        "audits",
+        "overview",
+        "what does it do"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What are the main features of Pulsus Quality?",
+      "a": "Six screens: Pulse (defect, resolution and recurring rates), Register, Reviews (on a phone, with an approval queue), Insights (watchlist, resolution gap, repeats), Actions (corrective and preventive, verified) and an Executive report that prints to PDF, with exports.",
+      "more": "https://aboutquality.pulsus.tech/plans/#features",
+      "keywords": [
+        "features",
+        "screens",
+        "defect rate",
+        "reviews",
+        "actions",
+        "executive report",
+        "dashboard"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Can inspectors carry out reviews on a phone?",
+      "a": "Yes. A review is saved on the device as you type, signed off on the spot and submitted to the approval queue; nobody approves their own review. Once a review is open, it continues to work without a signal.",
+      "more": "https://aboutquality.pulsus.tech/plans/#faq",
+      "keywords": [
+        "mobile",
+        "phone",
+        "inspection app",
+        "offline",
+        "review",
+        "tablet"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "How are corrective actions handled?",
+      "a": "Each corrective or preventive action has a root cause, an owner, a due date and, if you choose, a named verifier. The site records the action taken, supported by evidence and photos, and someone who did not raise, submit or own the action verifies it before it closes.",
+      "more": "https://aboutquality.pulsus.tech/plans/#flow",
+      "keywords": [
+        "corrective action",
+        "capa",
+        "preventive action",
+        "root cause",
+        "verification",
+        "evidence"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What is coming next in Pulsus Quality?",
+      "a": "In development and not yet available: league tables, a full offline app, webhooks and sending defects to Pulsus Risk. The live demo shows the product as it is today.",
+      "more": "https://aboutquality.pulsus.tech/plans/#coming",
+      "keywords": [
+        "roadmap",
+        "coming soon",
+        "new features",
+        "offline app",
+        "api",
+        "scheduling"
+      ]
+    },
+    {
+      "subject": "suits",
+      "q": "Who is Pulsus Quality for?",
+      "a": "Pulsus Quality is used by financial institutions, and suits government agencies, hospitals and health systems, universities and any organisation with many sites. Roles are admin, supervisor, inspector, site manager and viewer, and access can be limited to some sites.",
+      "more": "https://aboutquality.pulsus.tech/plans/#people",
+      "keywords": [
+        "who is it for",
+        "industries",
+        "government",
+        "healthcare",
+        "banks",
+        "multi-site",
+        "roles"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "How much does Pulsus Quality cost?",
+      "a": "US$500 a month, including 5 users; extra users are US$50 each a month. All prices are in US dollars. For a larger organisation, speak with our team.",
+      "more": "https://aboutquality.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "how much",
+        "per user",
+        "monthly"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "Can we buy Pulsus Quality together with Pulsus Risk?",
+      "a": "Yes. Pulsus Quality and Pulsus Risk together, as Pulsus Assurance, are US$1,450 a month.",
+      "more": "https://aboutquality.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "bundle",
+        "pulsus assurance",
+        "risk",
+        "together",
+        "package"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "Is there a free trial of Pulsus Quality?",
+      "a": "Yes. You can start a 14-day free trial with no credit card required and access to every feature from day one. You can also open the live demo to explore a sample organisation's sites, reviews and actions.",
+      "more": "https://aboutquality.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "free trial",
+        "trial",
+        "try",
+        "demo",
+        "test",
+        "no credit card"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "What does Pulsus Quality connect with?",
+      "a": "The product works with Pulsus Platform, Microsoft sign-in through Microsoft Entra ID, the API, and the executive report (PDF) with exports such as CSV and Excel. Webhooks and sending defects to Pulsus Risk are listed as coming.",
+      "more": "https://aboutquality.pulsus.tech/plans/#integrations",
+      "keywords": [
+        "integrations",
+        "microsoft",
+        "entra",
+        "export",
+        "csv",
+        "excel",
+        "api"
+      ]
+    },
+    {
+      "subject": "setup",
+      "q": "How do we get started with Pulsus Quality?",
+      "a": "You don’t need a lengthy implementation project or software installation. Start a free trial, configure your sites, process areas and scorecard, and invite your inspectors. If you need assistance with a larger rollout or migrating historical reviews, speak with our team.",
+      "more": "https://aboutquality.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "get started",
+        "setup",
+        "onboarding",
+        "install",
+        "implementation",
+        "import"
+      ]
+    },
+    {
+      "subject": "trust",
+      "q": "Is Pulsus Quality secure, and where is our data stored?",
+      "a": "For security, privacy, data location, availability and certification information, please visit the Pulsus Trust Center. Pulsus Quality's own controls are described in the Compliance section of its plans page (https://aboutquality.pulsus.tech/plans/#compliance), and its privacy notice is at https://quality.pulsus.tech/privacy; live service status is at https://about.pulsus.tech/status/.",
+      "more": "https://about.pulsus.tech/trust/",
+      "keywords": [
+        "security",
+        "privacy",
+        "where is data stored",
+        "certification",
+        "uptime",
+        "auditors"
+      ]
+    },
+    {
+      "subject": "support",
+      "q": "How do I get help with Pulsus Quality?",
+      "a": "You can reach our support team at support@pulsus.tech. You can also send us a question through \"Ask us directly\" on the plans page. If you are already a customer, sign in at https://quality.pulsus.tech/login.",
+      "more": "mailto:support@pulsus.tech?subject=Pulsus%20Quality",
+      "keywords": [
+        "help",
+        "support",
+        "contact",
+        "email",
+        "problem",
+        "sign in",
+        "login"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Can we schedule inspections and sign them off on the spot?",
+      "a": "Yes. Pulsus Quality schedules inspections across every site, and reviews are signed off on the spot. Ready-made templates for your sector get you started.",
+      "more": "https://aboutquality.pulsus.tech/plans/",
+      "keywords": [
+        "schedule",
+        "scheduling",
+        "signature",
+        "sign",
+        "templates",
+        "sector",
+        "checklist"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Does Pulsus Quality work offline?",
+      "a": "Yes. Once a review is open it carries on with no signal, and syncs the moment you are back online.",
+      "more": "https://aboutquality.pulsus.tech/plans/",
+      "keywords": [
+        "offline",
+        "no signal",
+        "internet",
+        "connection",
+        "sync"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "Does Pulsus Quality have an API?",
+      "a": "Yes. Read your reviews, findings and actions from your own systems through the API.",
+      "more": "https://aboutquality.pulsus.tech/plans/",
+      "keywords": [
+        "api",
+        "integration",
+        "connect",
+        "systems",
+        "export"
+      ]
+    }
+  ]
+}

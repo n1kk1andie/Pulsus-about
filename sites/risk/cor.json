@@ -1,0 +1,200 @@
+{
+  "product": "risk",
+  "name": "Pulsus Risk",
+  "site": "https://aboutrisk.pulsus.tech/",
+  "greeting": "Hi, I’m Cor. I can help you explore Pulsus Risk, find answers to common questions and get started.",
+  "actions": {
+    "trial": "https://risk.pulsus.tech/signup",
+    "demo": "https://executive.pulsus.tech/demo/register?app=risk&next=https%3A%2F%2Fdemo-risk.pulsus.tech%2F",
+    "contact": "https://about.pulsus.tech/walkthrough/?app=Risk#ask"
+  },
+  "questions": [
+    {
+      "subject": "product",
+      "q": "What is Pulsus Risk?",
+      "a": "Pulsus Risk brings your enterprise risks, audit and regulatory findings, compliance reviews, key risk indicators (KRIs) and controls into one register. You can assess them against your risk appetite and produce committee reporting in PDF and Excel.",
+      "more": "https://aboutrisk.pulsus.tech/plans/#faq",
+      "keywords": [
+        "risk register",
+        "risk management",
+        "erm",
+        "audit findings",
+        "kri",
+        "overview"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "How are findings tracked and resolved?",
+      "a": "A finding is raised with an owner and a due date; the owner gives a management response and an action plan, adds evidence (including photos from their phone) and submits. Only the person who raised it, or the validator named for it, can validate and close it, never the owner. Reminders are sent before, on and after the due date, then escalate to the owner's manager and the executive sponsor.",
+      "more": "https://aboutrisk.pulsus.tech/plans/#flow",
+      "keywords": [
+        "findings",
+        "audit findings",
+        "follow-up",
+        "validation",
+        "remediation",
+        "reminders",
+        "escalation"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "How do key risk indicators work?",
+      "a": "Every indicator has its own target, tolerance and limit, and each month's value is judged automatically as on target, within tolerance, outside tolerance or limit breach, with twelve months of history. An indicator that exceeds tolerance is reflected in its category’s risk appetite assessment, so the committee sees which risk categories are approaching or exceeding their limits.",
+      "more": "https://aboutrisk.pulsus.tech/#appetite",
+      "keywords": [
+        "kri",
+        "key risk indicators",
+        "tolerance",
+        "limit",
+        "risk appetite",
+        "thresholds"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Does Pulsus Risk cover control testing, incidents and compliance obligations?",
+      "a": "Yes. Every plan includes incidents and loss events, risk and control self-assessment, controls and control testing, compliance obligations, policies, risk acceptances, scenarios, and third parties and business services.",
+      "more": "https://aboutrisk.pulsus.tech/plans/#more",
+      "keywords": [
+        "control testing",
+        "rcsa",
+        "incidents",
+        "loss events",
+        "obligations",
+        "policies",
+        "third parties"
+      ]
+    },
+    {
+      "subject": "suits",
+      "q": "Who is Pulsus Risk for?",
+      "a": "Pulsus Risk is used by banks and financial institutions, and suits government agencies, hospitals and health systems, universities and any organisation with many sites. Sector packs set up the matrix (3×3 to 5×5), its terminology, the sources of findings and the event types, and can be customised to your requirements.",
+      "more": "https://aboutrisk.pulsus.tech/plans/#people",
+      "keywords": [
+        "who is it for",
+        "banks",
+        "credit unions",
+        "government",
+        "healthcare",
+        "universities",
+        "sector pack"
+      ]
+    },
+    {
+      "subject": "suits",
+      "q": "Which roles use Pulsus Risk?",
+      "a": "Each user is assigned a role: risk admin, risk officer, auditor, owner, contributor, viewer and committee viewer. Access can be limited to the sites, branches or departments a person covers, and finding owners can respond directly from a mobile device.",
+      "more": "https://aboutrisk.pulsus.tech/plans/#people",
+      "keywords": [
+        "roles",
+        "users",
+        "auditor",
+        "risk officer",
+        "owner",
+        "permissions"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "How much does Pulsus Risk cost?",
+      "a": "US$1,200 a month, including 5 users; extra users are US$75 each a month. All prices are in US dollars. For volume pricing or your own hosting, speak with our team about Enterprise.",
+      "more": "https://aboutrisk.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "how much",
+        "per user",
+        "monthly",
+        "enterprise"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "Can we buy Pulsus Risk together with Pulsus Quality?",
+      "a": "Yes. Pulsus Risk and Pulsus Quality together, as Pulsus Assurance, are US$1,450 a month.",
+      "more": "https://aboutrisk.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "bundle",
+        "pulsus assurance",
+        "quality",
+        "together",
+        "package"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "Is there a free trial of Pulsus Risk?",
+      "a": "Yes. You can start a 14-day free trial with no credit card required and access to every feature from day one. You can also register in a minute for the live demo and explore a sample organisation's risks, findings and indicators.",
+      "more": "https://aboutrisk.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "free trial",
+        "trial",
+        "try",
+        "demo",
+        "test",
+        "no credit card"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "What does Pulsus Risk connect with?",
+      "a": "The product works with Pulsus Platform, Microsoft sign-in through Microsoft Entra ID, the committee pack (PDF and Excel), Excel import templates, a REST API with a company API key (read the registers, push KRI readings), and email notices. Webhooks are listed as coming.",
+      "more": "https://aboutrisk.pulsus.tech/plans/#integrations",
+      "keywords": [
+        "integrations",
+        "api",
+        "rest api",
+        "excel",
+        "microsoft",
+        "entra",
+        "webhooks"
+      ]
+    },
+    {
+      "subject": "setup",
+      "q": "How do we get our risk register into Pulsus Risk?",
+      "a": "You don’t need a lengthy implementation project or software installation. Add risks, findings and indicators directly, or use the Excel templates to import risks, controls, findings and KRI readings with column mapping. You can also migrate the earlier Pulsus Risk workbook. Speak with our team if you need help with a larger rollout or migrating your register.",
+      "more": "https://aboutrisk.pulsus.tech/plans/#faq",
+      "keywords": [
+        "get started",
+        "setup",
+        "import",
+        "excel template",
+        "migration",
+        "onboarding"
+      ]
+    },
+    {
+      "subject": "trust",
+      "q": "Is Pulsus Risk secure, and where is our data stored?",
+      "a": "For security, privacy, data location, availability and certification information, please visit the Pulsus Trust Center. Pulsus Risk's own controls are described in the Compliance section of its plans page (https://aboutrisk.pulsus.tech/plans/#compliance), and its privacy notice is at https://risk.pulsus.tech/privacy; live service status is at https://about.pulsus.tech/status/.",
+      "more": "https://about.pulsus.tech/trust/",
+      "keywords": [
+        "security",
+        "privacy",
+        "where is data stored",
+        "certification",
+        "uptime",
+        "regulators"
+      ]
+    },
+    {
+      "subject": "support",
+      "q": "How do I get help with Pulsus Risk?",
+      "a": "You can reach our support team at support@pulsus.tech. You can also send us a question through \"Ask us directly\" on the plans page. If you are already a customer, sign in at https://risk.pulsus.tech/login.",
+      "more": "mailto:support@pulsus.tech?subject=Pulsus%20Risk",
+      "keywords": [
+        "help",
+        "support",
+        "contact",
+        "email",
+        "problem",
+        "sign in",
+        "login"
+      ]
+    }
+  ]
+}

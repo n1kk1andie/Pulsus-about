@@ -1,0 +1,227 @@
+{
+  "product": "connect",
+  "name": "Pulsus Connect",
+  "site": "https://aboutconnect.pulsus.tech/",
+  "greeting": "Hi, I’m Cor. I can help you explore Pulsus Connect, find answers to common questions and get started.",
+  "actions": {
+    "trial": null,
+    "demo": "https://demo-connect.pulsus.tech/",
+    "contact": "mailto:sales@pulsus.tech?subject=Pulsus%20Connect%20Enterprise"
+  },
+  "questions": [
+    {
+      "subject": "product",
+      "q": "What is Pulsus Connect?",
+      "a": "Pulsus Connect manages the payment journey from initiation and authorisation through routing and settlement. Branch staff raise a payment request once, attach the signed mandate and follow it through a controlled process. Customers can track the payment to the beneficiary using one reference.",
+      "more": "https://aboutconnect.pulsus.tech/plans/#faq",
+      "keywords": [
+        "payment orchestration",
+        "payments",
+        "wire",
+        "transfer",
+        "overview",
+        "what does it do"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "How are payments approved in Pulsus Connect?",
+      "a": "Payment initiation, verification and authorisation are performed by three separate people, with the signed mandate attached. Nobody approves their own request, role permissions are enforced on the server, and the audit trail records who performed each step and when.",
+      "more": "https://aboutconnect.pulsus.tech/#keys",
+      "keywords": [
+        "approval",
+        "authorise",
+        "dual control",
+        "maker checker",
+        "mandate",
+        "audit trail",
+        "segregation"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Can our customers track their payments?",
+      "a": "Yes. Customers get a text and an email at each step with their reference and a link that opens a tracking page, with nothing to download and no sign-in. The page never shows an amount, account, beneficiary or staff names, and customers never pay to track.",
+      "more": "https://aboutconnect.pulsus.tech/#member",
+      "keywords": [
+        "customer tracking",
+        "track payment",
+        "sms",
+        "notification",
+        "status",
+        "where is my payment"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Does Pulsus Connect replace our payment channels?",
+      "a": "No. Connect works alongside your channels: the payments team enters the payment into the appropriate channel and marks it paid, or, with a custom integration, Connect links to your payment network or core banking directly.",
+      "more": "https://aboutconnect.pulsus.tech/#route",
+      "keywords": [
+        "replace",
+        "rtgs",
+        "ach",
+        "swift",
+        "existing channels",
+        "core banking"
+      ]
+    },
+    {
+      "subject": "suits",
+      "q": "Who is Pulsus Connect for?",
+      "a": "Banks, credit unions and other organisations that pay out on others' behalf, and enterprises and treasury teams bringing requests, approvals and outgoing payments from every entity into one journey.",
+      "more": "https://aboutconnect.pulsus.tech/#platform",
+      "keywords": [
+        "who is it for",
+        "banks",
+        "credit unions",
+        "treasury",
+        "enterprises",
+        "industries"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "How much does Pulsus Connect cost?",
+      "a": "Three editions, each an annual licence billed monthly: Essential US$33,000 a year (US$2,750 a month), Professional US$50,000 a year (US$4,166.67 a month), and Enterprise by custom quote. Each plan also has a minimum monthly payment volume; there are no per-branch charges, and all prices are in US dollars.",
+      "more": "https://aboutconnect.pulsus.tech/plans/#editions",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "how much",
+        "licence",
+        "annual",
+        "editions",
+        "enterprise"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "What is the difference between Essential and Professional?",
+      "a": "Essential includes 5 users (then US$50 per extra user a month) and 500 payments a month (US$500, then US$1 per payment), with approvals, imports and exports, customer tracking and audit trail, and no custom integrations. Professional includes 10 users (then US$40) and 1,000 payments a month (US$1,000, then US$0.90 per payment), adds advanced controls, reporting and routing, and can add custom integrations.",
+      "more": "https://aboutconnect.pulsus.tech/plans/#editions",
+      "keywords": [
+        "essential",
+        "professional",
+        "compare editions",
+        "users",
+        "payments included",
+        "difference"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "How are custom integrations charged?",
+      "a": "With Professional, a one-time US$12,000 covers your first 3 custom integrations, then US$5,000 each for the 4th to 6th and US$4,500 each from the 7th; each connection is charged once. Essential has no custom integrations, Enterprise integrations are quoted, and third-party service charges are separate.",
+      "more": "https://aboutconnect.pulsus.tech/plans/#on-top",
+      "keywords": [
+        "integration cost",
+        "setup fee",
+        "connection fee",
+        "one-time",
+        "custom integration"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "When does a payment count?",
+      "a": "A payment counts once, when its instruction is authorised in Connect, whether you export it or send it through an integration. Payments that are not approved, or are rejected, never count; the monthly minimum is not a cap, and unused payments expire each month.",
+      "more": "https://aboutconnect.pulsus.tech/plans/#faq",
+      "keywords": [
+        "payment count",
+        "per payment",
+        "volume",
+        "minimum",
+        "billing",
+        "overage"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "Is there a free trial of Pulsus Connect?",
+      "a": "Pulsus Connect has no free trial. You can explore the actual product through a live demo with sample data and a narrated tour of about four and a half minutes, or speak with our team.",
+      "more": "https://aboutconnect.pulsus.tech/plans/#see-it",
+      "keywords": [
+        "free trial",
+        "trial",
+        "demo",
+        "try",
+        "tour",
+        "walkthrough"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "Do we need an integration to use Pulsus Connect?",
+      "a": "No. Every edition can operate without a custom integration: raise, approve and track payments, import and export them, then key or upload them at your bank as you do today. Custom integrations with RTGS, ACH, SWIFT, an international wire gateway, your core banking system or your bank's acknowledgement feed come with Professional (paid separately) and Enterprise.",
+      "more": "https://aboutconnect.pulsus.tech/plans/#connections",
+      "keywords": [
+        "integration",
+        "rtgs",
+        "ach",
+        "swift",
+        "core banking",
+        "bank feed",
+        "export"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "What is included in every edition without an integration?",
+      "a": "SWIFT gpi tracking (switch it on yourself in Settings), Microsoft Entra ID sign-in, email, SMS, document reading (OCR) and customer tracking are included in every edition and never count as a custom integration.",
+      "more": "https://aboutconnect.pulsus.tech/plans/#connections",
+      "keywords": [
+        "swift gpi",
+        "microsoft entra",
+        "sms",
+        "ocr",
+        "email",
+        "included"
+      ]
+    },
+    {
+      "subject": "setup",
+      "q": "How do we get started with Pulsus Connect?",
+      "a": "Start by exploring the live demo with your payments team. You can then get started with Essential or Professional, or speak with our sales team about Enterprise. Custom integrations are scoped and tested before going live. Each company operates one edition at a time.",
+      "more": "https://aboutconnect.pulsus.tech/plans/#see-it",
+      "keywords": [
+        "get started",
+        "setup",
+        "sign up",
+        "onboarding",
+        "implementation",
+        "go live"
+      ]
+    },
+    {
+      "subject": "trust",
+      "q": "Is Pulsus Connect secure, and where is our data stored?",
+      "a": "For security, privacy, data location, availability and certification information, please visit the Pulsus Trust Center. Pulsus Connect's privacy notice is at https://connect.pulsus.tech/privacy.html, and live service status is at https://about.pulsus.tech/status/.",
+      "more": "https://about.pulsus.tech/trust/",
+      "keywords": [
+        "security",
+        "privacy",
+        "where is data stored",
+        "certification",
+        "uptime"
+      ]
+    },
+    {
+      "subject": "support",
+      "q": "How do I get help with Pulsus Connect?",
+      "a": "You can reach our support team at support@pulsus.tech, for example to switch edition, or sales@pulsus.tech to talk about Enterprise. If you are already a customer, sign in at https://connect.pulsus.tech/.",
+      "more": "mailto:support@pulsus.tech?subject=Pulsus%20Connect",
+      "keywords": [
+        "help",
+        "support",
+        "contact",
+        "email",
+        "problem",
+        "sales",
+        "switch edition",
+        "sign in"
+      ]
+    }
+  ]
+}

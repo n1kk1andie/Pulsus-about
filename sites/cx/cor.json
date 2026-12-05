@@ -1,0 +1,216 @@
+{
+  "product": "cx",
+  "name": "Pulsus CX",
+  "site": "https://aboutcx.pulsus.tech/",
+  "greeting": "Hi, I’m Cor. I can help you explore Pulsus CX, find answers to common questions and get started.",
+  "actions": {
+    "trial": "https://cx.pulsus.tech/signup",
+    "demo": "https://executive.pulsus.tech/demo/register?app=cx&next=https%3A%2F%2Fdemo-cx.pulsus.tech%2F",
+    "contact": "mailto:support@pulsus.tech?subject=Pulsus%20CX"
+  },
+  "questions": [
+    {
+      "subject": "product",
+      "q": "What is Pulsus CX?",
+      "a": "Pulsus CX helps you measure customer experience using Net Promoter Score (NPS), customer satisfaction (CSAT) and customer effort (CES). You can identify where experience is deteriorating across locations and channels and track whether follow-up actions are effective.",
+      "more": "https://aboutcx.pulsus.tech/plans/#faq",
+      "keywords": [
+        "customer experience",
+        "nps",
+        "csat",
+        "ces",
+        "survey",
+        "feedback",
+        "overview"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What are the main features of Pulsus CX?",
+      "a": "Six screens, the same as the app's menu: Pulse, Listen, Channels, Loyalty, Actions and Insights. Reports export to Excel and print to PDF.",
+      "more": "https://aboutcx.pulsus.tech/plans/#features",
+      "keywords": [
+        "features",
+        "screens",
+        "dashboard",
+        "channels",
+        "loyalty",
+        "insights",
+        "reports"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "How do we collect customer feedback?",
+      "a": "You can create a survey (NPS, CSAT, CES, a short questionnaire or a pulse) and collect responses through shareable link, QR code, website embed, manual entry or spreadsheet import. Responses can be anonymous, or identified with consent.",
+      "more": "https://aboutcx.pulsus.tech/#escuchar",
+      "keywords": [
+        "collect",
+        "survey",
+        "qr code",
+        "link",
+        "embed",
+        "questionnaire",
+        "responses"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "How does follow-up on negative feedback work?",
+      "a": "Negative feedback is assigned a follow-up action with an owner, priority, due date and evidence: contact, acknowledge, investigate, arrange recovery, refer, close. Neither the person who raised the follow-up nor its owner can close it. Closure requires independent review.",
+      "more": "https://aboutcx.pulsus.tech/#ciclo",
+      "keywords": [
+        "close the loop",
+        "follow-up",
+        "complaints",
+        "actions",
+        "recovery",
+        "root cause"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "How is NPS calculated, and does it use AI?",
+      "a": "NPS is promoters (9–10) minus detractors (0–6), as a percentage, and enterprise NPS is calculated from combined response counts, never averaged location scores; small samples are flagged. No AI is used: themes are classified manually or using predefined rules, and key observations come from fixed rules.",
+      "more": "https://aboutcx.pulsus.tech/plans/#faq",
+      "keywords": [
+        "nps calculation",
+        "net promoter score",
+        "ai",
+        "themes",
+        "small sample",
+        "methodology"
+      ]
+    },
+    {
+      "subject": "suits",
+      "q": "Who is Pulsus CX for?",
+      "a": "Any organisation that serves customers: banks, credit unions and retailers with many branches, hospitals and clinics, public offices, plants and service centres, and small and mid-sized organisations that want full value from a spreadsheet.",
+      "more": "https://aboutcx.pulsus.tech/plans/#people",
+      "keywords": [
+        "who is it for",
+        "industries",
+        "banks",
+        "hospitals",
+        "retail",
+        "public sector",
+        "small business"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "How much does Pulsus CX cost?",
+      "a": "US$249 a month includes your first survey point and 5 users; each extra survey point (a branch or a channel) is US$49 a month, and each extra user US$15 a month. View-only users are free and responses are unlimited (fair use). With more than 25 survey points or 50 users, talk to us for an Enterprise quotation.",
+      "more": "https://aboutcx.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "how much",
+        "survey point",
+        "per user",
+        "enterprise"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "What is a survey point?",
+      "a": "Every place and every channel where you measure the experience counts as one survey point: a branch, an office, the mobile app, online banking, the contact centre. For example, 16 branches and 5 channels are 21 survey points: US$249 + 20 × US$49 = US$1,229 a month.",
+      "more": "https://aboutcx.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "survey point",
+        "branch",
+        "channel",
+        "location",
+        "example",
+        "calculate"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "Is there a free trial of Pulsus CX?",
+      "a": "Yes. You can start a 14-day free trial with no credit card required. You can also try the demo with a sample financial organisation's data; it needs only a short registration.",
+      "more": "https://aboutcx.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "free trial",
+        "trial",
+        "try",
+        "demo",
+        "test",
+        "no credit card"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "Do we need integrations to use Pulsus CX?",
+      "a": "No. Pulsus CX can work directly with your existing survey data: import an Excel or CSV export of responses with a downloadable template, mapped and validated before anything is written. Pulsus Platform and Microsoft sign-in are available today; a REST and file connector, CRM linking and email/SMS distribution are planned and not yet available.",
+      "more": "https://aboutcx.pulsus.tech/plans/#integrations",
+      "keywords": [
+        "integrations",
+        "excel",
+        "csv",
+        "crm",
+        "api",
+        "microsoft",
+        "sms",
+        "email"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "Does Pulsus CX replace our complaints register?",
+      "a": "No. You can link the case ID from your complaints system: Pulsus CX records the follow-up, it does not replace the complaints register.",
+      "more": "https://aboutcx.pulsus.tech/plans/#faq",
+      "keywords": [
+        "complaints register",
+        "complaints system",
+        "case id",
+        "replace",
+        "crm"
+      ]
+    },
+    {
+      "subject": "setup",
+      "q": "How do we get started with Pulsus CX?",
+      "a": "You don’t need a lengthy implementation project or software installation. Start a free trial and configure your locations, channels and surveys, or import existing survey responses from Excel or CSV. Pulsus CX supports English and Spanish.",
+      "more": "https://aboutcx.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "get started",
+        "setup",
+        "onboarding",
+        "install",
+        "spanish",
+        "language"
+      ]
+    },
+    {
+      "subject": "trust",
+      "q": "Is Pulsus CX secure, and where is our data stored?",
+      "a": "For security, privacy, data location, availability and certification information, please visit the Pulsus Trust Center. Pulsus CX's own controls are described in the Security & control section of its plans page (https://aboutcx.pulsus.tech/plans/#security), and its privacy notice is at https://cx.pulsus.tech/privacy; live service status is at https://about.pulsus.tech/status/.",
+      "more": "https://about.pulsus.tech/trust/",
+      "keywords": [
+        "security",
+        "privacy",
+        "where is data stored",
+        "certification",
+        "uptime",
+        "anonymous"
+      ]
+    },
+    {
+      "subject": "support",
+      "q": "How do I get help with Pulsus CX?",
+      "a": "Email support@pulsus.tech (\"Write to us\" on the plans page). If you are already a customer, sign in at https://cx.pulsus.tech/login.",
+      "more": "mailto:support@pulsus.tech?subject=Pulsus%20CX",
+      "keywords": [
+        "help",
+        "support",
+        "contact",
+        "email",
+        "problem",
+        "sign in",
+        "login"
+      ]
+    }
+  ]
+}

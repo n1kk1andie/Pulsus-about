@@ -1,0 +1,202 @@
+{
+  "product": "recon",
+  "name": "Pulsus Recon",
+  "site": "https://aboutrecon.pulsus.tech/",
+  "greeting": "Hi, I’m Cor. I can help you explore Pulsus Recon, find answers to common questions and get started.",
+  "actions": {
+    "trial": "https://recon.pulsus.tech/signup",
+    "demo": "https://executive.pulsus.tech/demo/register?app=recon&next=https%3A%2F%2Fdemo-recon.pulsus.tech%2F",
+    "contact": "https://about.pulsus.tech/walkthrough/?app=Recon#ask"
+  },
+  "questions": [
+    {
+      "subject": "product",
+      "q": "What is Pulsus Recon?",
+      "a": "Pulsus Recon helps you reconcile bank accounts, ATM cash, securities, cards and other financial records. It validates source files against their own totals, matches records and tracks every reconciliation break with an assigned owner and reason. Preparation, review, approval and closure are managed in one place.",
+      "more": "https://aboutrecon.pulsus.tech/plans/#faq",
+      "keywords": [
+        "reconciliation",
+        "bank reconciliation",
+        "atm",
+        "card",
+        "matching",
+        "overview"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What can Pulsus Recon reconcile?",
+      "a": "Bank accounts (statements against general-ledger detail), ATM cash machine by machine, securities positions against the custodian, and any custom reconciliation, two- way or three-way, including card-scheme and card-processor reports. The Recon Monitor shows what is due, missing and open, and the day is signed off.",
+      "more": "https://aboutrecon.pulsus.tech/plans/#features",
+      "keywords": [
+        "bank",
+        "atm cash",
+        "securities",
+        "custodian",
+        "card settlement",
+        "three-way",
+        "intercompany"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What happens if a file doesn't add up?",
+      "a": "Every file is checked against its own stated totals first. If a file fails validation against its control totals, it is rejected with an explanation and excluded from matching; an unreadable amount is flagged rather than treated as zero, and if a sender changes a layout Pulsus stops and asks you to configure the new layout.",
+      "more": "https://aboutrecon.pulsus.tech/#proof",
+      "keywords": [
+        "file proof",
+        "totals",
+        "validation",
+        "refused",
+        "layout change",
+        "data quality"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Can someone approve their own reconciliation?",
+      "a": "No. The preparer submits and a different person reviews and approves; the manager signs off the day only when every reconciliation due is approved. Every step is in an audit trail, each entry sealed to the one before, and an audit pack downloads as one ZIP.",
+      "more": "https://aboutrecon.pulsus.tech/plans/#faq",
+      "keywords": [
+        "maker checker",
+        "approval",
+        "sign-off",
+        "four eyes",
+        "audit trail",
+        "audit pack"
+      ]
+    },
+    {
+      "subject": "suits",
+      "q": "Who is Pulsus Recon for?",
+      "a": "Financial institutions and finance teams of any size, wherever two records of the same money have to agree: banking and financial services, insurance, card and payments operations, and corporate finance.",
+      "more": "https://aboutrecon.pulsus.tech/plans/#people",
+      "keywords": [
+        "who is it for",
+        "banks",
+        "insurance",
+        "card operations",
+        "corporate finance",
+        "industries"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "How much does Pulsus Recon cost?",
+      "a": "You pay per reconciliation process a month, in graduated bands: the 1st to 5th at US$500 each, the 6th to 20th at US$400 each and the 21st to 50th at US$300 each; more than 50 is an Enterprise quotation. Five users are included, extra users are US$50 each a month, and view-only users do not count towards the user charge. For example, 8 processes and 7 users come to US$3,800 a month.",
+      "more": "https://aboutrecon.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "how much",
+        "per process",
+        "per user",
+        "bands",
+        "enterprise"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "What counts as a reconciliation process?",
+      "a": "One reconciliation as you set it up, with its own sources, matching rules and tolerance, reconciliation currency and sign-off, however many accounts or files it covers and however often it runs. An ATM estate reconciled to one general-ledger control is one process; twenty ledger accounts reconciled and approved separately are twenty. At least one process is charged.",
+      "more": "https://aboutrecon.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "process",
+        "what counts",
+        "definition",
+        "accounts",
+        "currency",
+        "billing unit"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "Is there a free trial of Pulsus Recon?",
+      "a": "Yes. You can start a 14-day free trial with no credit card required, using your own files. You can also open the live demo after a short registration to explore a sample group's reconciliations, breaks and obligations.",
+      "more": "https://aboutrecon.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "free trial",
+        "trial",
+        "try",
+        "demo",
+        "test",
+        "no credit card"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "What file formats can Pulsus Recon read?",
+      "a": "SWIFT MT940, MT942 and MT950; ISO 20022 camt.052, camt.053 and camt.054; BAI2; card-industry reports such as Visa VSS, Fiserv R16 and Vision Plus general-ledger extracts; your own Excel or CSV layouts, configured once; text reports (.txt, .prn, .rpt); and PDFs, with built-in OCR for scanned pages. For Mastercard files, talk to us and we'll set them up with you.",
+      "more": "https://aboutrecon.pulsus.tech/#ingest",
+      "keywords": [
+        "file formats",
+        "mt940",
+        "camt.053",
+        "bai2",
+        "csv",
+        "excel",
+        "pdf ocr",
+        "visa"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "What else does Pulsus Recon connect with?",
+      "a": "Pulsus Platform, Microsoft sign-in, and exports of working papers to Excel and PDF, breaks to CSV and the whole trail as one ZIP. Once a file layout is configured, it can be read automatically, including through the ingest API with no one at the screen.",
+      "more": "https://aboutrecon.pulsus.tech/plans/#integrations",
+      "keywords": [
+        "integrations",
+        "api",
+        "ingest api",
+        "microsoft",
+        "export",
+        "pulsus platform"
+      ]
+    },
+    {
+      "subject": "setup",
+      "q": "How quickly can we start with Pulsus Recon?",
+      "a": "You don’t need a lengthy implementation project or software installation. Sign up, follow the Getting started checklist and you can run your first reconciliation the same day. During the trial, configure your first two file layouts and identify outstanding breaks with assigned owners. Our team can help with file layouts and schedules if needed.",
+      "more": "https://aboutrecon.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "get started",
+        "setup",
+        "how long",
+        "same day",
+        "onboarding",
+        "implementation"
+      ]
+    },
+    {
+      "subject": "trust",
+      "q": "Is Pulsus Recon secure, and where is our data stored?",
+      "a": "For security, privacy, data location, availability and certification information, please visit the Pulsus Trust Center. Pulsus Recon's own controls are described in the Trust & controls section of its plans page (https://aboutrecon.pulsus.tech/plans/#compliance), and its privacy notice is at https://executive.pulsus.tech/legal/privacy; live service status is at https://about.pulsus.tech/status/.",
+      "more": "https://about.pulsus.tech/trust/",
+      "keywords": [
+        "security",
+        "privacy",
+        "where is data stored",
+        "certification",
+        "uptime",
+        "own hosting"
+      ]
+    },
+    {
+      "subject": "support",
+      "q": "How do I get help with Pulsus Recon?",
+      "a": "You can reach our support team at support@pulsus.tech. You can also send us a question through \"Ask us directly\" on the plans page. If you are already a customer, sign in at https://recon.pulsus.tech/login and see your plan, usage and invoices on Plan & billing in Pulsus.",
+      "more": "mailto:support@pulsus.tech?subject=Pulsus%20Recon",
+      "keywords": [
+        "help",
+        "support",
+        "contact",
+        "email",
+        "problem",
+        "sign in",
+        "billing",
+        "invoices"
+      ]
+    }
+  ]
+}
