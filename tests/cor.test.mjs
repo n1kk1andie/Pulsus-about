@@ -17,7 +17,7 @@ const ROOT = new URL("../", import.meta.url);
 const read = (p) => readFileSync(new URL(p, ROOT), "utf8");
 const vercel = JSON.parse(read("vercel.json"));
 const COR_LINE = '<script src="https://executive.pulsus.tech/cor.js" data-product="cash" data-mode="public" data-answers="/cor.json" data-accent="#c8102e" defer></script>';
-const SUBJECTS = ["product", "suits", "pricing", "integrations", "setup", "trust", "support"];
+const SUBJECTS = ["product", "suits", "pricing", "integrations", "setup", "trust", "support", "company"];
 
 function pages(dir = "") {
   const out = [];
@@ -93,4 +93,16 @@ test("about<product>.pulsus.tech/cor.json is served from the site's own folder",
     assert.equal(r[0].destination, `/sites/${p}/cor.json`);
   }
   assert.ok(!vercel.rewrites.some((x) => x.source === "/cor.json" && (!x.has || x.has[0].value === "about.pulsus.tech")), "not on the suite site");
+});
+
+test("Cor's company answers: brief, on every product site, never about a named person or the other Tumblehill products", () => {
+  for (const p of ["accord", "cash", "communique", "connect", "cx", "panorama", "quality", "recon", "risk", "talent", "tech"]) {
+    const d = JSON.parse(read(`sites/${p}/cor.json`));
+    const company = d.questions.filter((q) => q.subject === "company");
+    assert.ok(company.length >= 5, `${p}: the company answers are there`);
+    const all = JSON.stringify(d);
+    assert.doesNotMatch(all, /Nicola|Anderson|founder|GeoATM|GeoEV|Astrum/i, `${p}: no named people, no other Tumblehill products`);
+    for (const q of company) assert.ok(q.a.length <= 220, `${p}: "${q.q}" is brief`);
+    assert.ok(d.questions.some((q) => q.q === `What makes ${d.name} different?` && q.more.endsWith("/compare/")), `${p}: "different" points to the compare page`);
+  }
 });

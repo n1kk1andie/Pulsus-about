@@ -209,6 +209,116 @@
         "sign in",
         "login"
       ]
+    },
+    {
+      "subject": "company",
+      "q": "What is Tumblehill Holdings?",
+      "a": "An independent research and strategy advisory firm that helps complex institutions make their blindspots visible.",
+      "more": "https://www.tumblehillholdings.com/about",
+      "keywords": [
+        "tumblehill",
+        "holdings",
+        "company",
+        "who are you",
+        "advisory",
+        "firm",
+        "about"
+      ]
+    },
+    {
+      "subject": "company",
+      "q": "Who makes Pulsus?",
+      "a": "Pulsus is built by Tumblehill Labs, the applied intelligence research and engineering arm of Tumblehill Holdings LLC.",
+      "more": "https://www.tumblehillholdings.com/research/labs",
+      "keywords": [
+        "who makes",
+        "who built",
+        "owner",
+        "owns",
+        "developer",
+        "vendor",
+        "behind",
+        "company",
+        "labs"
+      ]
+    },
+    {
+      "subject": "company",
+      "q": "What is Tumblehill Labs?",
+      "a": "Tumblehill's applied intelligence research and engineering arm. It turns Tumblehill's research into products such as Pulsus.",
+      "more": "https://www.tumblehillholdings.com/research/labs",
+      "keywords": [
+        "labs",
+        "research",
+        "engineering",
+        "studio"
+      ]
+    },
+    {
+      "subject": "company",
+      "q": "Does Tumblehill publish research?",
+      "a": "Yes: the SIGNAL executive research series, and research papers on Zenodo.",
+      "more": "https://www.tumblehillholdings.com/research",
+      "keywords": [
+        "research",
+        "signal",
+        "zenodo",
+        "papers",
+        "publications",
+        "frameworks",
+        "patent"
+      ]
+    },
+    {
+      "subject": "company",
+      "q": "How can I contact Tumblehill?",
+      "a": "Write to nexus@tumblehillholdings.com.",
+      "more": "mailto:nexus@tumblehillholdings.com",
+      "keywords": [
+        "contact",
+        "email",
+        "corporate",
+        "tumblehill",
+        "reach",
+        "write"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What makes Pulsus Panorama different?",
+      "a": "See how Pulsus Panorama compares with the other options, side by side.",
+      "more": "https://aboutpanorama.pulsus.tech/compare/",
+      "keywords": [
+        "different",
+        "difference",
+        "compare",
+        "comparison",
+        "competitors",
+        "alternatives",
+        "versus",
+        "vs",
+        "why",
+        "better",
+        "unique"
+      ]
+    },
+    {
+      "subject": "company",
+      "q": "Are you an AI?",
+      "a": "On this website, I use approved product and company information to answer your questions. If I don't have what you need, I can help you send your question to our team.",
+      "more": "https://aboutpanorama.pulsus.tech/",
+      "keywords": [
+        "ai",
+        "artificial intelligence",
+        "bot",
+        "robot",
+        "human",
+        "person",
+        "real",
+        "chatgpt",
+        "who are you",
+        "cor"
+      ]
     }
   ]
 }
