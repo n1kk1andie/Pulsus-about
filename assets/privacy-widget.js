@@ -145,8 +145,8 @@
   // and status pages, same site, same tab (none: the Tumblehill Trust Center
   // and its status page, every service). analytics: what the switch covers, if
   // more than the visit counter.
-  var COUNTER_ONLY = "Our own Pulsus visit counter counts page views and where visits come from. It sets no cookies and does not store your IP address.";
-  var COUNTER_AND_VERCEL = "Our own Pulsus visit counter and Vercel Web Analytics count page views and where visits come from. Neither sets cookies or stores your IP address.";
+  var COUNTER_ONLY = "Our own visit counter counts page views and where visits come from. It sets no cookies and does not store your IP address.";
+  var COUNTER_AND_VERCEL = "Our own visit counter and Vercel Web Analytics count page views and where visits come from. Neither sets cookies or stores your IP address.";
   var SITES = {
     pulsus: {
       privacy: "/privacy/",

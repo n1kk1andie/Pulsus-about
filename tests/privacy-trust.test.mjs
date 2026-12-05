@@ -19,7 +19,7 @@ import vm from "node:vm";
 
 const ROOT = new URL("../", import.meta.url);
 const WIDGET_PATH = "assets/privacy-widget.js";
-const PRIVACY_TRUST_SHA256 = "b87ad521fe999bff4a9f45ca5de4ede6209986bc6c1887f1929f0c14f412c89d";
+const PRIVACY_TRUST_SHA256 = "ac0ea80896c2bee0098ae7c994c2980c14102c02f65f987a19e58cb88b224930";
 const LOADER =
   '<script>/* Pulsus visit counter (executive.pulsus.tech/t.js). Not loaded if Analytics was turned off in the Privacy & Trust panel: cookie pz_analytics=off, see privacy-widget.js. */(function(d){if(/(?:^|;\\s*)pz_analytics=off(?:;|$)/.test(d.cookie))return;var s=d.createElement("script");s.src="https://executive.pulsus.tech/t.js";s.async=true;d.head.appendChild(s)})(document);</script>';
 const WIDGET_TAG = '<script src="/assets/privacy-widget.js" data-site="pulsus" defer></script>';
