@@ -1,0 +1,269 @@
+{
+  "product": "communique",
+  "name": "Pulsus Communiqué",
+  "site": "https://aboutcommunique.pulsus.tech/",
+  "greeting": "Hi, I’m Cor. I can help you explore Pulsus Communiqué, find answers to common questions and get started.",
+  "actions": {
+    "trial": "https://letters.pulsus.tech/signup",
+    "demo": "https://demo-letters.pulsus.tech/",
+    "contact": "https://about.pulsus.tech/walkthrough/?app=Communiqu%C3%A9#ask"
+  },
+  "questions": [
+    {
+      "subject": "product",
+      "q": "What is Pulsus Communiqué?",
+      "a": "Pulsus Communiqué helps organisations create, personalise, approve, issue and track customer correspondence at scale, by email and post. It is designed for organisations that need a clear record of what they sent, how it was sent and when.",
+      "more": "https://aboutcommunique.pulsus.tech/plans/#faq",
+      "keywords": [
+        "correspondence",
+        "letters",
+        "customer letters",
+        "mail merge",
+        "overview",
+        "what does it do"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "How does Pulsus Communiqué work?",
+      "a": "You import a spreadsheet, generate one letter per row from an approved template, have a second person approve the batch, send it by email or print & post, and reconcile every recipient. A certificate records what was sent, how and when.",
+      "more": "https://aboutcommunique.pulsus.tech/#lifecycle",
+      "keywords": [
+        "how it works",
+        "process",
+        "batch",
+        "approval",
+        "maker checker",
+        "send",
+        "template"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What are the main features of Pulsus Communiqué?",
+      "a": "Four integrated capabilities: Correspondence Studio (templates, CSV and Excel import, letterhead and signers), Governance & Control (maker–checker approval, locked versioned templates, audit trail), Dispatch Operations (bulk email with secure expiring links, print-ready PDFs) and Correspondence Intelligence (delivery events, recipient- level reconciliation, certificates). Everything is included in every plan.",
+      "more": "https://aboutcommunique.pulsus.tech/plans/#features",
+      "keywords": [
+        "features",
+        "templates",
+        "studio",
+        "dispatch",
+        "reconciliation",
+        "certificates",
+        "audit trail"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Does Communiqué show that a letter was received or read?",
+      "a": "No. Communiqué distinguishes between the evidence of dispatch, delivery and access. Acceptance by a recipient’s mail server does not establish receipt, posting does not establish delivery, and opening a link does not prove that the letter was read. There is no tracking pixel.",
+      "more": "https://aboutcommunique.pulsus.tech/#evidence",
+      "keywords": [
+        "delivery",
+        "received",
+        "read receipt",
+        "tracking",
+        "proof",
+        "evidence",
+        "opened"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "How does anyone check a Communiqué certificate?",
+      "a": "Anyone holding a certificate can check it at https://letters.pulsus.tech/verify, without revealing the recipient’s identity. SHA-256 fingerprints let you check a PDF against its certificate in the browser.",
+      "more": "https://aboutcommunique.pulsus.tech/plans/#faq",
+      "keywords": [
+        "certificate",
+        "verify",
+        "proof of sending",
+        "fingerprint",
+        "sha-256",
+        "audit"
+      ]
+    },
+    {
+      "subject": "suits",
+      "q": "Who is Pulsus Communiqué for?",
+      "a": "Teams that send letters they may later have to account for, to a customer, an auditor or a regulator: banking and financial services, insurance, government and public sector, and corporate operations, at any size.",
+      "more": "https://aboutcommunique.pulsus.tech/plans/#sectors",
+      "keywords": [
+        "who is it for",
+        "banks",
+        "insurance",
+        "government",
+        "public sector",
+        "hr letters",
+        "industries"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "How much does Pulsus Communiqué cost?",
+      "a": "US$750 a month, including 5 users, 1,000 letters a month and 3 custom templates. Extra users are US$50 each a month, extra letters US$20 for each block of 1,000, and extra custom templates US$15 each a month; postage is not included. For volume pricing, speak with us about an Enterprise plan.",
+      "more": "https://aboutcommunique.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "how much",
+        "per letter",
+        "per user",
+        "templates",
+        "enterprise"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "What counts as a letter, and what if we send more than 1,000?",
+      "a": "Each letter in a file you save (one PDF, one Word document, or one letter inside a zip) counts once, and each person emailed counts once; resends, previews and data checks never count again. If you exceed 1,000 letters in a month, your service continues: extra letters are billed in blocks of 1,000 at US$20 a block.",
+      "more": "https://aboutcommunique.pulsus.tech/plans/#faq",
+      "keywords": [
+        "letter count",
+        "overage",
+        "limit",
+        "allowance",
+        "extra letters",
+        "usage"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "Is postage included?",
+      "a": "No. Print & post produces print-ready PDFs with address-window carrier pages and records the dispatch your post room carries out. You can also connect your own Lob or PostGrid account (Stannp and ClickSend connect in Settings too) to have approved letters printed and posted automatically.",
+      "more": "https://aboutcommunique.pulsus.tech/plans/#faq",
+      "keywords": [
+        "postage",
+        "post",
+        "printing",
+        "mail",
+        "lob",
+        "postgrid",
+        "print and post"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "Is there a free trial, and what happens after it?",
+      "a": "Yes. You can start a 14-day free trial with no credit card required, using your own letterhead and a starter letter. After the trial, choose the plan from your company page on Pulsus; if you don't, your existing library is retained and you can resume work when you activate a plan.",
+      "more": "https://aboutcommunique.pulsus.tech/plans/#faq",
+      "keywords": [
+        "free trial",
+        "trial",
+        "after trial",
+        "subscribe",
+        "buy",
+        "plan",
+        "no credit card"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "What does Pulsus Communiqué integrate with?",
+      "a": "You can use a REST API and signed webhooks (OpenAPI 3.1), file drops from your own SFTP server or S3 bucket, import presets for common core banking exports, Power Automate and Salesforce, Teams and Slack notices, printing partners, archive delivery to SharePoint / OneDrive, SFTP or S3, and your own sending domain. Sign-in is with your Pulsus account.",
+      "more": "https://aboutcommunique.pulsus.tech/plans/#integrations",
+      "keywords": [
+        "integrations",
+        "api",
+        "webhooks",
+        "sftp",
+        "s3",
+        "salesforce",
+        "power automate",
+        "sharepoint"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "What files can we import and export?",
+      "a": "Import CSV or Excel files; checks catch blanks, bad emails, dates, amounts and duplicates, and column mappings are saved. Letters come out as PDF, Word or a zip of PDFs.",
+      "more": "https://aboutcommunique.pulsus.tech/plans/#features",
+      "keywords": [
+        "csv",
+        "excel",
+        "import",
+        "file format",
+        "pdf",
+        "word",
+        "zip"
+      ]
+    },
+    {
+      "subject": "setup",
+      "q": "How quickly can we start sending with Communiqué?",
+      "a": "You don’t need a lengthy implementation project or software installation. Start a free trial, add your letterhead and choose from seven starter letters. You can prepare your first batch for dispatch the same day. If you need a custom template, higher volumes or assistance configuring approvals and your sending domain, speak with our team.",
+      "more": "https://aboutcommunique.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "get started",
+        "setup",
+        "how long",
+        "onboarding",
+        "first batch",
+        "starter letters",
+        "install"
+      ]
+    },
+    {
+      "subject": "trust",
+      "q": "Is Pulsus Communiqué secure, and where is our data stored?",
+      "a": "For security, privacy, data location, availability and certification information, please visit the Pulsus Trust Center. Communiqué also has its own Security & Governance page (https://letters.pulsus.tech/security) and Trust centre (https://letters.pulsus.tech/trust) for your security and procurement review; live service status is at https://about.pulsus.tech/status/.",
+      "more": "https://about.pulsus.tech/trust/",
+      "keywords": [
+        "security",
+        "privacy",
+        "where is data stored",
+        "certification",
+        "uptime",
+        "procurement",
+        "encryption"
+      ]
+    },
+    {
+      "subject": "support",
+      "q": "How do I get help with Pulsus Communiqué?",
+      "a": "You can reach our support team at support@pulsus.tech, or see the Communiqué Help pages at https://letters.pulsus.tech/help (developers: https://letters.pulsus.tech/developers). You can also send us a question through \"Ask us directly\" on the plans page.",
+      "more": "mailto:support@pulsus.tech?subject=Pulsus%20Communiqu%C3%A9",
+      "keywords": [
+        "help",
+        "support",
+        "contact",
+        "email",
+        "problem",
+        "help centre",
+        "developers",
+        "documentation"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Can Pulsus Communiqué send letters by SMS or in accessible formats?",
+      "a": "Yes. Alongside email and print, Communiqué sends by SMS and through a secure recipient portal, and produces large print, audio and Braille (Grade 1) letters.",
+      "more": "https://aboutcommunique.pulsus.tech/plans/",
+      "keywords": [
+        "sms",
+        "text",
+        "portal",
+        "braille",
+        "audio",
+        "large print",
+        "accessible",
+        "accessibility"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Can Communiqué help draft letters, and in other languages?",
+      "a": "Yes. An AI drafting assistant runs on your own AI account, and letters can be written in more than one language.",
+      "more": "https://aboutcommunique.pulsus.tech/plans/",
+      "keywords": [
+        "ai",
+        "draft",
+        "assistant",
+        "language",
+        "languages",
+        "spanish",
+        "translation"
+      ]
+    }
+  ]
+}

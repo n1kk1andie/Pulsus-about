@@ -1,0 +1,224 @@
+{
+  "product": "tech",
+  "name": "Pulsus Tech",
+  "site": "https://abouttech.pulsus.tech/",
+  "greeting": "Hi, I’m Cor. I can help you explore Pulsus Tech, find answers to common questions and get started.",
+  "actions": {
+    "trial": "https://tech.pulsus.tech/signup",
+    "demo": "https://executive.pulsus.tech/demo/register?app=tech&next=https%3A%2F%2Fdemo-ict.pulsus.tech%2F",
+    "contact": "https://about.pulsus.tech/walkthrough/?app=Tech#ask"
+  },
+  "questions": [
+    {
+      "subject": "product",
+      "q": "What is Pulsus Tech?",
+      "a": "Pulsus Tech helps you understand technology and third-party risk by connecting business services to the applications, infrastructure, vendors and upstream suppliers they depend on. You can identify which services would be affected by a failure and who is responsible for resolving the issue before it becomes a disruption.",
+      "more": "https://abouttech.pulsus.tech/plans/#faq",
+      "keywords": [
+        "technology risk",
+        "ict risk",
+        "third-party risk",
+        "vendor risk",
+        "it risk",
+        "overview"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What are the six views in Pulsus Tech?",
+      "a": "Application & service intelligence, Network & incident intelligence, Technology lifecycle (end of life and end of support), Outsourcing & third-party risk, Dependency intelligence, and Resilience & data. All six are in every plan.",
+      "more": "https://abouttech.pulsus.tech/plans/#features",
+      "keywords": [
+        "features",
+        "six views",
+        "applications",
+        "incidents",
+        "lifecycle",
+        "dependencies",
+        "resilience"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What else is built into Pulsus Tech?",
+      "a": "Connectors, an open API and webhooks, software licences and renewals, repeat-outage detection, security posture, capacity and discovery, problems and changes with maker- checker approval, alerts, and board-ready reports with an optional AI-drafted board summary using your own API key and based only on numerical data. Every screen and report is in English and Spanish.",
+      "more": "https://abouttech.pulsus.tech/plans/#built",
+      "keywords": [
+        "licences",
+        "renewals",
+        "vulnerabilities",
+        "alerts",
+        "board report",
+        "capacity",
+        "ai summary"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Which questions does Pulsus Tech answer for management?",
+      "a": "Seven questions: what is critical, what is underperforming, what is approaching end of support, where your concentrations and dependencies are, which third-party arrangements need attention, where the resilience and contractual gaps are, and where management should act first.",
+      "more": "https://abouttech.pulsus.tech/#questions",
+      "keywords": [
+        "management",
+        "board",
+        "end of support",
+        "concentration",
+        "dependencies",
+        "resilience"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Can Pulsus Tech produce a board pack and DORA evidence?",
+      "a": "Yes. Pulsus Tech produces a board pack in PDF and PowerPoint, reports in Excel, an outsourcing register with materiality, exit plans and concentration, and a DORA register of information export.",
+      "more": "https://abouttech.pulsus.tech/compare/",
+      "keywords": [
+        "board pack",
+        "powerpoint",
+        "pdf",
+        "dora",
+        "register of information",
+        "outsourcing register",
+        "excel",
+        "reports"
+      ]
+    },
+    {
+      "subject": "suits",
+      "q": "Who is Pulsus Tech for?",
+      "a": "CIOs and CTOs, COOs, risk and compliance teams, and boards in any organisation where technology is critical: banks, credit unions, insurers, hospitals, telecoms, utilities and the public sector, at any size.",
+      "more": "https://abouttech.pulsus.tech/plans/#people",
+      "keywords": [
+        "who is it for",
+        "cio",
+        "cto",
+        "banks",
+        "insurers",
+        "hospitals",
+        "utilities",
+        "public sector"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "How much does Pulsus Tech cost?",
+      "a": "US$1,000 per company per month, including 5 users; each additional user is US$75 a month, and view-only users are free. A group with several companies pays for each one, billing is monthly in US dollars, and taxes may apply depending on where you are. For more than 50 editors in a company, please speak with us about an enterprise agreement.",
+      "more": "https://abouttech.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "how much",
+        "per company",
+        "per user",
+        "enterprise",
+        "tax"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "How does the Pulsus Tech free trial work?",
+      "a": "You have 14 days to explore all features, with no credit card required. When it ends, choose a plan to continue; your data and settings are retained, and you manage users and billing yourself in Pulsus Platform.",
+      "more": "https://abouttech.pulsus.tech/plans/#faq",
+      "keywords": [
+        "free trial",
+        "trial",
+        "after trial",
+        "subscribe",
+        "billing",
+        "no credit card"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "Which tools does Pulsus Tech connect to?",
+      "a": "Pulsus Tech reads from ServiceNow, Jira Service Management, Datadog, ManageEngine ServiceDesk Plus and OpManager, Freshservice, Zabbix and Microsoft Defender for Endpoint, plus an open API and webhooks. For other sources, you can use the Excel workbook.",
+      "more": "https://abouttech.pulsus.tech/compare/",
+      "keywords": [
+        "api",
+        "datadog",
+        "defender",
+        "freshservice",
+        "integrations",
+        "jira",
+        "manageengine",
+        "microsoft",
+        "servicenow",
+        "sso",
+        "zabbix"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "Do we have to replace our existing tools?",
+      "a": "No. You can retain your existing service desk and monitoring tools. Pulsus Tech reads from them every day, so there is no need to re-enter the same information or replace those tools.",
+      "more": "https://abouttech.pulsus.tech/plans/#integrations",
+      "keywords": [
+        "replace",
+        "existing tools",
+        "service desk",
+        "monitoring",
+        "itsm"
+      ]
+    },
+    {
+      "subject": "setup",
+      "q": "How quickly can we get started with Pulsus Tech?",
+      "a": "You can get started the same day, without a lengthy implementation project. Sign up, add your business units, and upload the starter workbook or connect an existing system. Your dashboards populate as soon as your data becomes available. No sales call is required.",
+      "more": "https://abouttech.pulsus.tech/plans/#faq",
+      "keywords": [
+        "get started",
+        "setup",
+        "how long",
+        "same day",
+        "onboarding",
+        "starter workbook"
+      ]
+    },
+    {
+      "subject": "setup",
+      "q": "Can we see Pulsus Tech before signing up?",
+      "a": "Yes. The live demo is the real product with sample data for a sample institution, and it needs no sign-up.",
+      "more": "https://executive.pulsus.tech/demo/register?app=tech&next=https%3A%2F%2Fdemo-ict.pulsus.tech%2F",
+      "keywords": [
+        "demo",
+        "live demo",
+        "try",
+        "preview",
+        "example data"
+      ]
+    },
+    {
+      "subject": "trust",
+      "q": "Is Pulsus Tech secure, and does it make us compliant with DORA?",
+      "a": "For security, privacy, data location, availability and certification information, please visit the Pulsus Trust Center. Pulsus Tech's own controls are described in the Compliance section of its plans page (https://abouttech.pulsus.tech/plans/#compliance), and its privacy notice is at https://tech.pulsus.tech/privacy; live service status is at https://about.pulsus.tech/status/. Pulsus Tech supports your compliance work; it does not certify compliance with any regulation.",
+      "more": "https://about.pulsus.tech/trust/",
+      "keywords": [
+        "security",
+        "privacy",
+        "where is data stored",
+        "certification",
+        "uptime",
+        "dora",
+        "regulation",
+        "two-step"
+      ]
+    },
+    {
+      "subject": "support",
+      "q": "How do I get help with Pulsus Tech?",
+      "a": "You can reach our support team at support@pulsus.tech, or email info@pulsus.tech to request a conversation. You can also send us a question through \"Ask us directly\" on the plans page. If you are already a customer, sign in at https://tech.pulsus.tech/login.",
+      "more": "mailto:support@pulsus.tech?subject=Pulsus%20Tech",
+      "keywords": [
+        "help",
+        "support",
+        "contact",
+        "email",
+        "problem",
+        "info",
+        "sign in",
+        "login"
+      ]
+    }
+  ]
+}

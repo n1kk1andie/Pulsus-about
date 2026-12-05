@@ -1,0 +1,233 @@
+{
+  "product": "cash",
+  "name": "Pulsus Cash",
+  "site": "https://aboutcash.pulsus.tech/",
+  "greeting": "Hi, I’m Cor. I can help you explore Pulsus Cash, find answers to common questions and get started.",
+  "actions": {
+    "trial": "https://cash.pulsus.tech/signup",
+    "demo": "https://executive.pulsus.tech/demo/register?app=cash&next=https%3A%2F%2Fdemo-cash.pulsus.tech%2F",
+    "contact": "https://about.pulsus.tech/walkthrough/?app=Cash#ask"
+  },
+  "questions": [
+    {
+      "subject": "product",
+      "q": "What is Pulsus Cash?",
+      "a": "Pulsus Cash gives you a consolidated view of cash across your branches, tills, vaults, ATMs and cash orders. You can see physical counts against accounting records, identify differences and estimate how many days of cash each location has remaining. It helps Treasury and branch operations work from the same cash position.",
+      "more": "https://aboutcash.pulsus.tech/plans/#faq",
+      "keywords": [
+        "cash management",
+        "tills",
+        "vaults",
+        "atm",
+        "treasury",
+        "overview",
+        "what does it do"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What are the main features of Pulsus Cash?",
+      "a": "Six screens: Pulse, Exceptions, Performance, Insights, Forecast and Reports (more than twenty-five reports). Together, they cover till and vault management, replenishment, treasury visibility, cash-in-transit, controls and limits, and reconciliation.",
+      "more": "https://aboutcash.pulsus.tech/plans/#features",
+      "keywords": [
+        "features",
+        "screens",
+        "reports",
+        "dashboard",
+        "replenishment",
+        "forecast",
+        "exceptions"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "How does reconciliation work in Pulsus Cash?",
+      "a": "Tellers submit their closing cash counts on a daily sheet. Pulsus Cash compares these with the core banking Teller Cash Report, reconciling the physical count, teller ledger and branch control account. Every variance, missing entry, over-limit position and late entry becomes an exception that the branch explains and an independent reviewer closes.",
+      "more": "https://aboutcash.pulsus.tech/plans/#flow",
+      "keywords": [
+        "reconciliation",
+        "three-way",
+        "variance",
+        "teller cash report",
+        "exceptions",
+        "break",
+        "maker checker"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Can Pulsus Cash show when a branch or ATM will run out of cash?",
+      "a": "Yes. The system uses recent daily balances to forecast when each branch will reach its replenishment threshold, and each ATM’s estimated days of cash is calculated from cash on hand and average daily withdrawals. The forecast helps Treasury prioritise locations requiring cash, and Treasury approves and schedules replenishment.",
+      "more": "https://aboutcash.pulsus.tech/#runway",
+      "keywords": [
+        "days of cash",
+        "runway",
+        "forecast",
+        "replenish",
+        "liquidity",
+        "run out",
+        "atm cash"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Can Pulsus Cash handle foreign currency?",
+      "a": "Yes. Foreign cash at a till is recorded separately in its original currency (US$, C$, £ and € each sit on their own line), and balances are never combined across currencies. Insights shows your FX exposure; nothing is converted between currencies.",
+      "more": "https://aboutcash.pulsus.tech/plans/#faq",
+      "keywords": [
+        "foreign currency",
+        "fx",
+        "multi-currency",
+        "dollars",
+        "euro",
+        "pound",
+        "exchange"
+      ]
+    },
+    {
+      "subject": "suits",
+      "q": "Who is Pulsus Cash for?",
+      "a": "Banks, credit unions and other institutions that run cash through branches, tellers, vaults and ATMs, and the cash-services clients they supply. It is a financial-institution product; it is not designed for retail tills or petty cash.",
+      "more": "https://aboutcash.pulsus.tech/plans/#people",
+      "keywords": [
+        "who is it for",
+        "banks",
+        "credit unions",
+        "financial institutions",
+        "industries",
+        "retail",
+        "cash services"
+      ]
+    },
+    {
+      "subject": "suits",
+      "q": "Which roles use Pulsus Cash?",
+      "a": "Each team member is assigned a role: teller, accounting officer, treasury officer, management or admin. Tellers submit counts and explain exceptions, accounting officers reconcile and review, treasury officers approve and schedule replenishment, and management has read-only access to dashboards and reports.",
+      "more": "https://aboutcash.pulsus.tech/plans/#people",
+      "keywords": [
+        "roles",
+        "users",
+        "teller",
+        "treasury officer",
+        "accounting officer",
+        "permissions"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "How much does Pulsus Cash cost?",
+      "a": "From US$500 a month, including 12 tills, 1 vault and 10 ATMs; extra tills are US$29, vaults US$59 and ATMs US$19 a month each. There is no charge per user, and prices are in US dollars.",
+      "more": "https://aboutcash.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "how much",
+        "per till",
+        "per atm",
+        "monthly",
+        "per user"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "How is the Pulsus Cash price worked out?",
+      "a": "Each extra till, vault and ATM is added to a US$407 base, and you pay that total or US$500, whichever is more; a till marked as a branch vault counts as a vault. For example, twenty tills, three vaults and twenty ATMs come to US$947 a month. For volume pricing, speak with our team.",
+      "more": "https://aboutcash.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "calculate price",
+        "example",
+        "minimum",
+        "base",
+        "extra tills",
+        "volume pricing",
+        "vault"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "Is there a free trial of Pulsus Cash?",
+      "a": "Yes. You can start a 14-day free trial with no credit card required and access to every feature from day one. You can also open the live demo first, after a short registration, with a sample institution's branches, tills, ATMs and exceptions.",
+      "more": "https://aboutcash.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "free trial",
+        "trial",
+        "try",
+        "demo",
+        "test",
+        "no credit card"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "What does Pulsus Cash connect with?",
+      "a": "You can use your core system's Teller Cash Report (uploaded), Pulsus Platform, Microsoft sign-in, and exports of every report to CSV, Excel and PDF. Collections by the cash-in-transit carrier are not tracked yet; they are listed as coming.",
+      "more": "https://aboutcash.pulsus.tech/plans/#integrations",
+      "keywords": [
+        "integrations",
+        "connect",
+        "core banking",
+        "export",
+        "excel",
+        "csv",
+        "pdf",
+        "microsoft"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "Does Pulsus Cash replace our core banking system?",
+      "a": "No. Pulsus Cash works alongside your existing core banking system: you upload the core system's Teller Cash Report and Pulsus Cash reconciles the day's counts against it, then tracks each difference through to resolution.",
+      "more": "https://aboutcash.pulsus.tech/plans/#faq",
+      "keywords": [
+        "core banking",
+        "replace",
+        "teller cash report",
+        "existing system",
+        "upload"
+      ]
+    },
+    {
+      "subject": "setup",
+      "q": "How do we get started with Pulsus Cash?",
+      "a": "You don’t need a lengthy implementation project or software installation to get started. Start your free trial, configure your branches, tills, imprest limits and thresholds, and invite your team. You can import data from Excel or CSV. If you need support with a larger rollout or migrating your cash history, our team can help.",
+      "more": "https://aboutcash.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "get started",
+        "setup",
+        "onboarding",
+        "implementation",
+        "import",
+        "install"
+      ]
+    },
+    {
+      "subject": "trust",
+      "q": "Is Pulsus Cash secure, and where is our data stored?",
+      "a": "For security, privacy, data location, availability and certification information, please visit the Pulsus Trust Center. Pulsus Cash's own controls are described in the Controls section of its plans page (https://aboutcash.pulsus.tech/plans/#compliance), and its privacy notice is at https://cash.pulsus.tech/privacy; live service status is at https://about.pulsus.tech/status/.",
+      "more": "https://about.pulsus.tech/trust/",
+      "keywords": [
+        "security",
+        "privacy",
+        "where is data stored",
+        "certification",
+        "uptime"
+      ]
+    },
+    {
+      "subject": "support",
+      "q": "How do I get help with Pulsus Cash?",
+      "a": "You can reach our support team at support@pulsus.tech. You can also send us a question through \"Ask us directly\" on the plans page. If you are already a customer, sign in at https://cash.pulsus.tech/login.",
+      "more": "mailto:support@pulsus.tech?subject=Pulsus%20Cash",
+      "keywords": [
+        "help",
+        "support",
+        "contact",
+        "email",
+        "problem",
+        "sign in",
+        "login"
+      ]
+    }
+  ]
+}

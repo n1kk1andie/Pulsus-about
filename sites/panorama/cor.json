@@ -1,0 +1,214 @@
+{
+  "product": "panorama",
+  "name": "Pulsus Panorama",
+  "site": "https://aboutpanorama.pulsus.tech/",
+  "greeting": "Hi, I’m Cor. I can help you explore Pulsus Panorama, answer your questions and get you started.",
+  "actions": {
+    "trial": "https://panorama.pulsus.tech/signup",
+    "demo": "https://executive.pulsus.tech/demo/register?app=panorama&next=https%3A%2F%2Fdemo-panorama.pulsus.tech%2F",
+    "contact": "https://about.pulsus.tech/walkthrough/?app=Panorama#ask"
+  },
+  "questions": [
+    {
+      "subject": "product",
+      "q": "What is Pulsus Panorama?",
+      "a": "Pulsus Panorama connects your strategic objectives, measures, targets and initiatives on a live strategy map. It brings balanced scorecards and quarterly objectives and key results (OKRs) together, so you can cascade strategy from the board to departments, branches, hospitals or campuses with their own scorecards.",
+      "more": "https://aboutpanorama.pulsus.tech/plans/#faq",
+      "keywords": [
+        "balanced scorecard",
+        "okr",
+        "strategy",
+        "kpi",
+        "strategy map",
+        "overview"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What are the main features of Pulsus Panorama?",
+      "a": "Seven screens: Pulse, Details, Strategy map, OKRs, Performance (a heat-map of every measure, every month), Insights & forecast, and Reports & board pack. The plan also includes initiatives, risk appetite and escalations, and unit scorecards with access by unit.",
+      "more": "https://aboutpanorama.pulsus.tech/plans/#features",
+      "keywords": [
+        "features",
+        "screens",
+        "okrs",
+        "heat-map",
+        "initiatives",
+        "risk appetite",
+        "dashboard"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Can we keep our own perspectives, wording and weights?",
+      "a": "Yes. Perspectives come from your own scorecard, in your own words, and Panorama retains your terminology. You set how much each perspective and measure counts, and you can see how the weighted score was calculated.",
+      "more": "https://aboutpanorama.pulsus.tech/plans/#faq",
+      "keywords": [
+        "perspectives",
+        "weights",
+        "customise",
+        "own wording",
+        "bands",
+        "scoring"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Does Pulsus Panorama forecast the year end?",
+      "a": "Yes. Each measure is projected to the year end with a straight line through its recent months and an 80% range. You can try a different target to ask \"what if\"; trying one changes nothing that is saved.",
+      "more": "https://aboutpanorama.pulsus.tech/#forecast",
+      "keywords": [
+        "forecast",
+        "year end",
+        "projection",
+        "what if",
+        "target",
+        "outlook"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What reporting is available for the board?",
+      "a": "You can produce a branded board pack in PDF or PowerPoint, including cover, pulse, a page per perspective, the measures needing attention with their commentary, the heat-map, the year-end outlook, restated figures and sign-off. It can be emailed to your list on the day you choose.",
+      "more": "https://aboutpanorama.pulsus.tech/plans/#faq",
+      "keywords": [
+        "board pack",
+        "board report",
+        "powerpoint",
+        "pdf",
+        "reporting",
+        "schedule"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Which languages does Pulsus Panorama support?",
+      "a": "English and Spanish. Each person chooses their own, reports and exports follow it, and amounts carry your company's own currency.",
+      "more": "https://aboutpanorama.pulsus.tech/plans/#faq",
+      "keywords": [
+        "language",
+        "spanish",
+        "english",
+        "currency",
+        "translation"
+      ]
+    },
+    {
+      "subject": "suits",
+      "q": "Who is Pulsus Panorama for?",
+      "a": "Banks and financial services, government, healthcare, higher education and multi-site organisations, at any size. Each company keeps its own scorecard, strictly separate, and units such as branches or departments can have their own scorecards that feed the company's.",
+      "more": "https://aboutpanorama.pulsus.tech/plans/#people",
+      "keywords": [
+        "who is it for",
+        "industries",
+        "government",
+        "healthcare",
+        "banks",
+        "universities",
+        "multi-site",
+        "several companies"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "How much does Pulsus Panorama cost?",
+      "a": "US$750 a month, including 5 users; extra users are US$50 each a month, and view-only users are free. All prices are in US dollars. For volume pricing or your own hosting, speak with our team.",
+      "more": "https://aboutpanorama.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "how much",
+        "per user",
+        "monthly",
+        "volume"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "Can we buy Pulsus Panorama together with Pulsus Accord?",
+      "a": "Yes. Pulsus Panorama + Accord is US$1,350 a month including 5 users, with US$100 for each extra user. Pulsus Accord keeps the service levels your departments promise and is also sold on its own.",
+      "more": "https://aboutpanorama.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "bundle",
+        "accord",
+        "panorama + accord",
+        "together",
+        "service levels",
+        "package"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "Is there a free trial of Pulsus Panorama?",
+      "a": "Yes. You can start a 14-day free trial with no credit card required and access to every feature from day one. You can also open the live demo after a short registration: a sample company's scorecard, strategy map, OKRs and reports, with ten months of sample data.",
+      "more": "https://aboutpanorama.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "free trial",
+        "trial",
+        "try",
+        "demo",
+        "test",
+        "no credit card"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "What does Pulsus Panorama connect with?",
+      "a": "The product works with Pulsus Platform, figures from Pulsus Quality, Risk or Tech (approved before they count), a REST API and webhooks, Excel in and out, Microsoft sign-in, and a Teams or Slack digest. The compare page also lists Power BI (OData) and scheduled feeds over HTTPS or SFTP.",
+      "more": "https://aboutpanorama.pulsus.tech/plans/#integrations",
+      "keywords": [
+        "integrations",
+        "api",
+        "webhooks",
+        "excel",
+        "power bi",
+        "teams",
+        "slack",
+        "microsoft"
+      ]
+    },
+    {
+      "subject": "setup",
+      "q": "How do we get our scorecard into Pulsus Panorama?",
+      "a": "You don’t need a lengthy implementation project or software installation. Download the Excel template, enter your scorecard data and upload it. You can review a preview before your data is merged. If you manage several companies or want to migrate historical scorecards, our team can help.",
+      "more": "https://aboutpanorama.pulsus.tech/plans/#flow",
+      "keywords": [
+        "get started",
+        "setup",
+        "import",
+        "excel template",
+        "onboarding",
+        "migration"
+      ]
+    },
+    {
+      "subject": "trust",
+      "q": "Is Pulsus Panorama secure, and where is our data stored?",
+      "a": "For security, privacy, data location, availability and certification information, please visit the Pulsus Trust Center. Pulsus Panorama's own controls are described in the Compliance section of its plans page (https://aboutpanorama.pulsus.tech/plans/#compliance), and its privacy notice is at https://executive.pulsus.tech/legal/privacy; live service status is at https://about.pulsus.tech/status/.",
+      "more": "https://about.pulsus.tech/trust/",
+      "keywords": [
+        "security",
+        "privacy",
+        "where is data stored",
+        "certification",
+        "uptime"
+      ]
+    },
+    {
+      "subject": "support",
+      "q": "How do I get help with Pulsus Panorama?",
+      "a": "You can reach our support team at support@pulsus.tech. You can also send us a question through \"Ask us directly\" on the plans page. If you are already a customer, sign in at https://panorama.pulsus.tech/login.",
+      "more": "mailto:support@pulsus.tech?subject=Pulsus%20Panorama",
+      "keywords": [
+        "help",
+        "support",
+        "contact",
+        "email",
+        "problem",
+        "sign in",
+        "login"
+      ]
+    }
+  ]
+}

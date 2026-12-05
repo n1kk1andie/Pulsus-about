@@ -1,0 +1,217 @@
+{
+  "product": "accord",
+  "name": "Pulsus Accord",
+  "site": "https://aboutaccord.pulsus.tech/",
+  "greeting": "Hi, I’m Cor. I can help you explore Pulsus Accord, find answers to common questions and get started.",
+  "actions": {
+    "trial": "https://stats.pulsus.tech/signup",
+    "demo": "https://executive.pulsus.tech/demo/register?app=accord&next=https%3A%2F%2Fdemo-stats.pulsus.tech%2F",
+    "contact": "https://about.pulsus.tech/walkthrough/?app=Accord#ask"
+  },
+  "questions": [
+    {
+      "subject": "product",
+      "q": "What is Pulsus Accord?",
+      "a": "Pulsus Accord helps you manage service-level agreements and commitments between departments, customers and suppliers, using your own terminology. Service owners record their monthly results, and a separate approver reviews them. You can see which commitments are being met, where performance falls short and which issues recur.",
+      "more": "https://aboutaccord.pulsus.tech/plans/#faq",
+      "keywords": [
+        "sla",
+        "service level",
+        "service level agreement",
+        "tracking",
+        "overview",
+        "what does it do",
+        "commitments"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What are the main features of Pulsus Accord?",
+      "a": "Five screens: Pulse (the month at a glance), Commitments (services and their standards), Performance (a department-by-month heat-map and the approval trail), Insights (twelve-month trends, recurring shortfalls and department comparison) and Reports. The three reports are the monthly service-level report, the standards register and the recurring-shortfall report, each in PDF and Excel.",
+      "more": "https://aboutaccord.pulsus.tech/plans/#features",
+      "keywords": [
+        "features",
+        "screens",
+        "heat-map",
+        "dashboard",
+        "reports",
+        "insights",
+        "recurring shortfalls"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "How are monthly results entered and approved?",
+      "a": "Each standard's owner enters the month's result in one of three ways: met or not met, \"X of Y on time\", or a single figure. Results go from draft to submitted to approved, an approver can return one with a note, and nobody approves a result they entered or submitted.",
+      "more": "https://aboutaccord.pulsus.tech/plans/#flow",
+      "keywords": [
+        "enter results",
+        "approval",
+        "approver",
+        "maker checker",
+        "workflow",
+        "submit",
+        "return"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What happens if nobody enters a result?",
+      "a": "It shows as Missing, then as Submission overdue after the 10th of the next month. A missing submission is not treated as a service failure: only approved results count towards attainment.",
+      "more": "https://aboutaccord.pulsus.tech/plans/#faq",
+      "keywords": [
+        "missing",
+        "overdue",
+        "late",
+        "not reported",
+        "attainment",
+        "no result"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "Wasn't Pulsus Accord called Pulsus Ops?",
+      "a": "Yes. Pulsus Accord was formerly Pulsus Ops: the same application, at the same address, with your earlier data brought across.",
+      "more": "https://aboutaccord.pulsus.tech/plans/#faq",
+      "keywords": [
+        "pulsus ops",
+        "renamed",
+        "old name",
+        "formerly",
+        "ops"
+      ]
+    },
+    {
+      "subject": "suits",
+      "q": "Who is Pulsus Accord for?",
+      "a": "Government bodies, hospitals, banks, universities and any organisation that manages service commitments between teams. Quick set-up offers starter accords for government and public bodies, healthcare, banks and financial services, higher education, as well as a general-purpose template.",
+      "more": "https://aboutaccord.pulsus.tech/plans/#people",
+      "keywords": [
+        "who is it for",
+        "industries",
+        "sectors",
+        "government",
+        "healthcare",
+        "banks",
+        "universities"
+      ]
+    },
+    {
+      "subject": "suits",
+      "q": "Which roles use Pulsus Accord?",
+      "a": "Each user is assigned a role: Accord admin, service owner, contributor, approver and viewer. Access can be limited to the departments a person covers.",
+      "more": "https://aboutaccord.pulsus.tech/plans/#people",
+      "keywords": [
+        "roles",
+        "users",
+        "permissions",
+        "approver",
+        "service owner",
+        "viewer"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "How much does Pulsus Accord cost?",
+      "a": "US$750 a month, including 5 users; extra users are US$50 each a month. All prices are in US dollars. For volume pricing or your own hosting, speak with our team about Enterprise.",
+      "more": "https://aboutaccord.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "how much",
+        "per user",
+        "monthly",
+        "enterprise",
+        "volume"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "Can we buy Pulsus Accord together with Pulsus Panorama?",
+      "a": "Yes. Pulsus Panorama + Accord is US$1,350 a month including 5 users, with US$100 for each extra user. You can also subscribe to Pulsus Accord on its own.",
+      "more": "https://aboutaccord.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "bundle",
+        "panorama",
+        "panorama + accord",
+        "together",
+        "package",
+        "scorecard"
+      ]
+    },
+    {
+      "subject": "pricing",
+      "q": "Is there a free trial of Pulsus Accord?",
+      "a": "Yes. You can start a 14-day free trial with no credit card required and access to every feature from day one. You can also open the live demo after a short registration to explore a sample organisation's twelve months of service levels.",
+      "more": "https://aboutaccord.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "free trial",
+        "trial",
+        "try",
+        "demo",
+        "test",
+        "no credit card"
+      ]
+    },
+    {
+      "subject": "integrations",
+      "q": "What does Pulsus Accord connect with?",
+      "a": "The product works with Pulsus Platform (the month's reading feeds Operational Health), Excel and CSV import, PDF and Excel reports, Microsoft sign-in, email notifications, and all screens are accessible on mobile devices.",
+      "more": "https://aboutaccord.pulsus.tech/plans/#integrations",
+      "keywords": [
+        "integrations",
+        "connect",
+        "excel",
+        "csv",
+        "microsoft",
+        "email",
+        "mobile",
+        "pulsus platform"
+      ]
+    },
+    {
+      "subject": "setup",
+      "q": "How do we get started with Pulsus Accord?",
+      "a": "You don’t need a lengthy implementation project or software installation to get started. Start a free trial using a template for your sector, or import your existing Excel or CSV spreadsheet. The import wizard saves your column mappings. If you need help with a larger rollout or migrating your service commitments, speak with our team.",
+      "more": "https://aboutaccord.pulsus.tech/plans/#pricing",
+      "keywords": [
+        "get started",
+        "setup",
+        "onboarding",
+        "import",
+        "spreadsheet",
+        "starter accord",
+        "implementation"
+      ]
+    },
+    {
+      "subject": "trust",
+      "q": "Is Pulsus Accord secure, and where is our data stored?",
+      "a": "For security, privacy, data location, availability and certification information, please visit the Pulsus Trust Center. Pulsus Accord's own controls are described in the Security & control section of its plans page (https://aboutaccord.pulsus.tech/plans/#compliance), and its privacy notice is at https://executive.pulsus.tech/legal/privacy; live service status is at https://about.pulsus.tech/status/.",
+      "more": "https://about.pulsus.tech/trust/",
+      "keywords": [
+        "security",
+        "privacy",
+        "where is data stored",
+        "certification",
+        "uptime"
+      ]
+    },
+    {
+      "subject": "support",
+      "q": "How do I get help with Pulsus Accord?",
+      "a": "You can reach our support team at support@pulsus.tech. You can also send us a question through \"Ask us directly\" on the plans page. If you are already a customer, sign in at https://stats.pulsus.tech/login.",
+      "more": "mailto:support@pulsus.tech?subject=Pulsus%20Accord",
+      "keywords": [
+        "help",
+        "support",
+        "contact",
+        "email",
+        "problem",
+        "sign in",
+        "login"
+      ]
+    }
+  ]
+}
