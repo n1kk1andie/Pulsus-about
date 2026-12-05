@@ -77,7 +77,7 @@
     {
       "subject": "product",
       "q": "What makes {name} different?",
-      "a": "{different} Learn more on the comparison page.",
+      "a": "{different} Want to see how we compare with other solutions?",
       "more": "{site}compare/",
       "keywords": [
         "different",
@@ -121,16 +121,16 @@
     }
   ],
   "different": {
-    "accord": "Every service commitment in one place, internal, to customers and from suppliers, with an owner for each result and a second person to approve it. You start from the spreadsheet you keep today, with published prices and a 14-day free trial.",
-    "cash": "One live position across every till, vault, ATM and cash order, with every break owned and closed by a second person. It reads the reports your core banking system already produces, so there is nothing to replace, and you can start with a 14-day free trial.",
-    "communique": "Approved letters on your letterhead, released only by a second person, with every recipient reconciled and a certificate anyone can check. It works with the email, post room and print partners you already use, with a 14-day free trial.",
-    "connect": "Every payment raised with its documents, checked and authorised by different people, routed under your rules and tracked to the beneficiary. It works alongside the payment channels and core platform you already use.",
-    "cx": "Customer experience measured across every location and channel, with an owner for every follow-up and an independent check before it closes. Published prices, unlimited responses and a 14-day free trial.",
-    "panorama": "Your board's strategy map scored from the figures each department, branch or campus enters, showing how every score was reached. Upload your scorecard from Excel and start with a 14-day free trial.",
-    "quality": "Frontline inspections at every site, on your own checklists, with every finding followed to an independently verified fix. Bring your sites, people and open actions across from Excel, and start with a 14-day free trial.",
-    "recon": "Enterprise-grade reconciliation without an enterprise implementation project. Every file is proved before it is matched, every break has an owner, and a second person signs off the day. Run your first reconciliation the same day.",
-    "risk": "One live register showing where each risk sits against the board's appetite, which findings are overdue and who owns them, across every branch and department. Start from the spreadsheets you keep today, with a 14-day free trial.",
-    "talent": "Performance from goals to appraisal, calibration, development and succession, without replacing your HR system. Individual goals can link to the organisation's scorecard, and every feature is included.",
-    "tech": "Not only what is failing, ageing or exposed, but which business services are affected, who is accountable and what to do next. It reads from the tools you already run, with no sales call needed and a 14-day free trial."
+    "cash": "We give you one live view of your cash position across every till, vault, ATM and cash order. Every discrepancy is assigned to someone and independently verified before closure. We work with the reports your core banking system already produces, so there’s nothing to replace. You can even try it free for 14 days.",
+    "recon": "You get enterprise-grade reconciliation without the cost and complexity of a lengthy implementation. We validate every file before matching, ensure every discrepancy has an owner and enforce independent sign-off. You could be running your first reconciliation today.",
+    "tech": "We don’t just tell you what’s failing, ageing or exposed. We show you which business services are affected, who’s accountable and what needs attention. We work with the technology tools you already use, and you can try it free for 14 days without needing a sales call.",
+    "connect": "We give you control and visibility over the entire payment journey, from preparation and independent authorisation to routing and tracking. You don’t have to replace your existing payment channels or core banking platform. Pulsus Connect brings them together within one controlled workflow.",
+    "accord": "We bring every service commitment into one place: internal standards, agreements between departments, and commitments to customers and from suppliers. Every result has an owner and is approved by someone else. You start from the spreadsheet you already keep, and you can try it free for 14 days.",
+    "communique": "You send approved letters on your own letterhead, released only by a second person, with every recipient reconciled and a certificate anyone can check. We work with the email, post room and print partners you already use, and you can try it free for 14 days.",
+    "cx": "We show you where customer experience is slipping across every location and channel, and make sure every follow-up has an owner and is independently checked before it closes. Prices are published, responses are unlimited, and you can try it free for 14 days.",
+    "panorama": "We score your board’s strategy map from the figures each department, branch or campus enters, and show exactly how every score was reached. Upload your scorecard from Excel and you can try it free for 14 days.",
+    "quality": "We take every inspection finding all the way to an independently verified fix, at every site and on your own checklists. Bring your sites, people and open actions across from Excel, and you can try it free for 14 days.",
+    "risk": "You see where each risk sits against the board’s appetite, which findings are overdue and who owns them, across every branch and department, in one live register. You start from the spreadsheets you already keep, and you can try it free for 14 days.",
+    "talent": "We connect performance from goals to appraisal, calibration, development and succession, without replacing your HR system. Individual goals can link to your organisation’s scorecard, and every feature is included."
   }
 }

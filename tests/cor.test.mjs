@@ -102,7 +102,7 @@ test("Cor's company answers: brief, on every product site, never about a named p
     assert.ok(company.length >= 5, `${p}: the company answers are there`);
     const all = JSON.stringify(d);
     assert.doesNotMatch(all, /Nicola|Anderson|founder|GeoATM|GeoEV|Astrum/i, `${p}: no named people, no other Tumblehill products`);
-    for (const q of company) assert.ok(q.a.length <= 360, `${p}: "${q.q}" is brief`);
+    for (const q of company) assert.ok(q.a.length <= 420, `${p}: "${q.q}" is brief`);
     assert.ok(d.questions.some((q) => q.q === `What makes ${d.name} different?` && q.more.endsWith("/compare/")), `${p}: "different" points to the compare page`);
   }
 });

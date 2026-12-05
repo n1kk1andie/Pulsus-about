@@ -274,7 +274,7 @@
     {
       "subject": "product",
       "q": "What makes Pulsus Recon different?",
-      "a": "Enterprise-grade reconciliation without an enterprise implementation project. Every file is proved before it is matched, every break has an owner, and a second person signs off the day. Run your first reconciliation the same day. Learn more on the comparison page.",
+      "a": "You get enterprise-grade reconciliation without the cost and complexity of a lengthy implementation. We validate every file before matching, ensure every discrepancy has an owner and enforce independent sign-off. You could be running your first reconciliation today. Want to see how we compare with other solutions?",
       "more": "https://aboutrecon.pulsus.tech/compare/",
       "keywords": [
         "different",
