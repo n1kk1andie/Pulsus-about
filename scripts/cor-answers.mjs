@@ -11,6 +11,9 @@
 //
 //   node scripts/cor-answers.mjs /path/to/approved-answers
 //
+// Each product also gets Cor's short company answers (scripts/cor-company.json),
+// with {name} and {site} filled in for that product.
+//
 // tests/cor.test.mjs checks the published files.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import path from "node:path";
@@ -46,7 +49,10 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (!existsSync(file)) { console.error(`missing ${file}`); process.exit(1); }
     const src = JSON.parse(readFileSync(file, "utf8"));
     if (src.product !== p) { console.error(`${file}: product is ${src.product}, expected ${p}`); process.exit(1); }
-    const out = publicAnswers(src);
+    const shared = JSON.parse(readFileSync(path.join(ROOT, "scripts", "cor-company.json"), "utf8"));
+    const company = shared.questions;
+    const fill = (t) => t.replaceAll("{different}", shared.different?.[p] ?? "").replaceAll("{name}", src.name).replaceAll("{site}", src.site);
+    const out = publicAnswers({ ...src, questions: [...src.questions, ...company.map((q) => ({ ...q, q: fill(q.q), a: fill(q.a), more: fill(q.more) || src.site }))] });
     writeFileSync(path.join(ROOT, "sites", p, "cor.json"), JSON.stringify(out, null, 2) + "\n");
     console.log(`sites/${p}/cor.json: ${out.questions.length} answers`);
   }

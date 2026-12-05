@@ -1,0 +1,136 @@
+{
+  "note": "Cor's short company answers, the same on every Pulsus product website. {name} is the product's name, {site} its website. Owner-approved 5 Dec 2026: brief, with a link for more; no answers about named people; nothing about other Tumblehill products.",
+  "questions": [
+    {
+      "subject": "company",
+      "q": "What is Tumblehill Holdings?",
+      "a": "An independent research and strategy advisory firm that helps complex institutions make their blindspots visible.",
+      "more": "https://www.tumblehillholdings.com/about",
+      "keywords": [
+        "tumblehill",
+        "holdings",
+        "company",
+        "who are you",
+        "advisory",
+        "firm",
+        "about"
+      ]
+    },
+    {
+      "subject": "company",
+      "q": "Who makes Pulsus?",
+      "a": "Pulsus is built by Tumblehill Labs, the applied intelligence research and engineering arm of Tumblehill Holdings LLC.",
+      "more": "https://www.tumblehillholdings.com/research/labs",
+      "keywords": [
+        "who makes",
+        "who built",
+        "owner",
+        "owns",
+        "developer",
+        "vendor",
+        "behind",
+        "company",
+        "labs"
+      ]
+    },
+    {
+      "subject": "company",
+      "q": "What is Tumblehill Labs?",
+      "a": "Tumblehill's applied intelligence research and engineering arm. It turns Tumblehill's research into products such as Pulsus.",
+      "more": "https://www.tumblehillholdings.com/research/labs",
+      "keywords": [
+        "labs",
+        "research",
+        "engineering",
+        "studio"
+      ]
+    },
+    {
+      "subject": "company",
+      "q": "Does Tumblehill publish research?",
+      "a": "Yes: the SIGNAL executive research series, and research papers on Zenodo.",
+      "more": "https://www.tumblehillholdings.com/research",
+      "keywords": [
+        "research",
+        "signal",
+        "zenodo",
+        "papers",
+        "publications",
+        "frameworks",
+        "patent"
+      ]
+    },
+    {
+      "subject": "company",
+      "q": "How can I contact Tumblehill?",
+      "a": "Write to nexus@tumblehillholdings.com.",
+      "more": "mailto:nexus@tumblehillholdings.com",
+      "keywords": [
+        "contact",
+        "email",
+        "corporate",
+        "tumblehill",
+        "reach",
+        "write"
+      ]
+    },
+    {
+      "subject": "product",
+      "q": "What makes {name} different?",
+      "a": "{different} Want to see how we compare with other solutions?",
+      "more": "{site}compare/",
+      "keywords": [
+        "different",
+        "difference",
+        "compare",
+        "comparison",
+        "competitors",
+        "alternatives",
+        "versus",
+        "vs",
+        "why",
+        "better",
+        "unique",
+        "differentiate",
+        "differentiates",
+        "differentiator",
+        "choose",
+        "apart",
+        "stand out",
+        "advantage",
+        "strengths"
+      ]
+    },
+    {
+      "subject": "company",
+      "q": "Are you an AI?",
+      "a": "On this website, I use approved product and company information to answer your questions. If I don't have what you need, I can help you send your question to our team.",
+      "more": "",
+      "keywords": [
+        "ai",
+        "artificial intelligence",
+        "bot",
+        "robot",
+        "human",
+        "person",
+        "real",
+        "chatgpt",
+        "who are you",
+        "cor"
+      ]
+    }
+  ],
+  "different": {
+    "cash": "It’s about knowing your cash position without chasing people, consolidating spreadsheets or waiting to hear there’s a problem. You see where your cash is, where something doesn’t add up and who’s resolving it, without replacing your core banking system. You can try it free for 14 days.",
+    "recon": "It’s the confidence of knowing your numbers are right, and being able to prove it. Every file is validated before matching, every difference has an owner and every reconciliation is independently signed off, so you’re ready for management and auditors. No lengthy implementation: you could run your first reconciliation today.",
+    "tech": "It’s about never being the last to know something is going wrong. You see where technology is exposing your business, which services are affected, who needs to act and what deserves attention first. It works with the tools you already use, and you can try it free for 14 days.",
+    "connect": "It’s about never having to wonder where a payment is, who authorised it or whether the controls were followed. Every payment is prepared, independently authorised, routed and tracked in one controlled journey, without replacing your existing payment channels or core banking platform.",
+    "accord": "It’s about knowing every promise your organisation makes is being kept, and who’s answerable when one isn’t. Every service commitment, internal, to customers and from suppliers, has an owner and an independent approver. Start from the spreadsheet you already keep, and try it free for 14 days.",
+    "communique": "It’s about being able to prove exactly what you sent, to whom and when, if a customer, auditor or regulator ever asks. Every letter is approved by a second person and every recipient reconciled, with a certificate anyone can check. It works with the email and post you already use, and you can try it free for 14 days.",
+    "cx": "It’s about knowing where customers are being let down before it shows up in complaints or lost business, and knowing it’s been put right. Every follow-up has an owner and an independent check before it closes, across every location and channel. You can try it free for 14 days.",
+    "panorama": "It’s about knowing, at any moment, whether your strategy is on track, and being able to show the board exactly why. Every score is built from the figures each department, branch or campus enters. Upload your scorecard from Excel and try it free for 14 days.",
+    "quality": "It’s about knowing that problems found on the floor actually get fixed, not just recorded. Every finding, at every site, is followed to a fix someone else has verified. Bring your sites and open actions across from Excel, and try it free for 14 days.",
+    "risk": "It’s about walking into the risk committee knowing where you stand, with no surprises. You see where each risk sits against the board’s appetite, which findings are overdue and who owns them, in one live register. Start from the spreadsheets you already keep, and try it free for 14 days.",
+    "talent": "It’s about knowing your people are developed fairly and that the right people will be ready for what’s next. Performance runs from goals to appraisal, calibration, development and succession, without replacing your HR system. You can try it free for 14 days."
+  }
+}
