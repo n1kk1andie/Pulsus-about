@@ -116,7 +116,7 @@
     {
       "subject": "pricing",
       "q": "What counts as a letter, and what if we send more than 1,000?",
-      "a": "Each letter in a file you save (one PDF, one Word document, or one letter inside a zip) counts once, and each person emailed counts once; resends, previews and data checks never count again. Need more than 1,000 letters in a month? An owner or admin approves extra blocks of 1,000 in one click, added to your next bill at US$20 a block. Nothing extra is billed without that approval.",
+      "a": "Each letter in a file you save (one PDF, one Word document, or one letter inside a zip) counts once, and each person emailed counts once; resends, previews and data checks never count again. Extra letters are charged separately, on top of your plan, in blocks of 1,000 at US$20 a block; even one letter over your 1,000 starts a new block. An owner or admin approves each block in one click before it's used, so nothing is charged without approval.",
       "more": "https://aboutcommunique.pulsus.tech/plans/#faq",
       "keywords": [
         "letter count",
