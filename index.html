@@ -92,6 +92,21 @@ header{position:sticky;top:0;z-index:50;background:rgba(13,21,54,.96);backdrop-f
 .nav .sp{flex:1}
 @media(max-width:1100px){ .nav nav{gap:24px;margin-right:8px} .nav nav a{font-size:15px} }
 @media(max-width:760px){ .nav nav{display:none} }
+/* Sign in and the free trial (executive.pulsus.tech), beside Try Demo. There is no
+   menu button, so as the header narrows the nav links go first, then Try Demo,
+   then Sign in; the footer's Pulsus Platform column links all three. */
+.nav-cta{display:flex;align-items:center;gap:20px;flex-shrink:0}
+.nav-cta .btn{white-space:nowrap}
+.nav-signin{font:500 16px var(--plex);color:#e6ecf7;text-decoration:none;white-space:nowrap}
+.nav-signin:hover{color:#fff}
+.nav .nav-trial{padding:13px 22px;font-size:15px;color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+.nav .nav-trial:hover{border-color:#fff}
+@media(max-width:1100px){ .nav-signin{font-size:15px} }
+@media(max-width:1040px){ .nav{gap:16px} .nav nav{gap:18px} .nav-cta{gap:14px} .nav .btn-primary,.nav .nav-trial{padding:10px 16px;font-size:14px} }
+@media(max-width:900px){ .nav nav{display:none} .nav-cta{margin-left:auto} }
+@media(max-width:560px){ .nav-cta .btn-primary{display:none} }
+@media(max-width:440px){ .nav-signin{display:none} }
+@media(max-width:400px){ .nav .nav-trial{padding:9px 13px;font-size:13.5px} }
 
 /* ── Hero ─────────────────────────────────────────────────────────────────── */
 .hero{position:relative;overflow:hidden;
@@ -433,7 +448,11 @@ header{position:sticky;top:0;z-index:50;background:rgba(13,21,54,.96);backdrop-f
       <a href="#brief">Insights</a>
       <a href="#about">About</a>
     </nav>
-    <a class="btn btn-primary" href="/demo">Try Demo</a>
+    <div class="nav-cta">
+      <a class="nav-signin" href="https://executive.pulsus.tech/login">Sign in</a>
+      <a class="btn btn-ghost nav-trial" href="https://executive.pulsus.tech/signup">Start free trial</a>
+      <a class="btn btn-primary" href="/demo">Try Demo</a>
+    </div>
   </div>
 </header>
 
@@ -853,7 +872,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(13,21,54,.96);backdrop-f
   </div>
   <div class="wrap sitemap-row">
       <nav class="sitemap" aria-label="Site links">
-        <div><b>Pulsus Platform</b><a href="/explore/">Explore</a><a href="/how-it-works/">How it works</a><a href="/products/">Products</a><a href="/compare/">Compare</a><a href="/demo/">Try Demo</a></div>
+        <div><b>Pulsus Platform</b><a href="/explore/">Explore</a><a href="/how-it-works/">How it works</a><a href="/products/">Products</a><a href="/compare/">Compare</a><a href="/demo/">Try Demo</a><a href="https://executive.pulsus.tech/signup">Start free trial</a><a href="https://executive.pulsus.tech/login">Sign in</a></div>
         <div><b>Solutions</b><a href="/#capabilities">Applications</a><a href="/#solutions">Solutions</a><a href="/#brief">Insights</a></div>
         <div><b>Company</b><a href="/#about">About</a><a href="/walkthrough/">Book a walkthrough</a></div>
         <div><b>Legal</b><a href="/privacy/">Privacy</a><a href="https://executive.pulsus.tech/legal/terms">Terms</a><a href="/trust/">Trust Center</a><a href="/status/">Status</a></div>
