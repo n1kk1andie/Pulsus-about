@@ -132,8 +132,12 @@
           return el("tr", null, [el("th", { scope: "row" }, [cells[0]])].concat(tds));
         });
         return el("div", { class: "tc-table-wrap", role: "region", "aria-label": cap, tabindex: "0" }, [
-          el("table", { class: "tc-table" }, [
-            el("caption", { class: o.showCaption === true ? null : "tc-sr" }, [cap]),
+          // A caption shows only when the feed asks for it (showCaption: true).
+          // Otherwise the table is named by aria-label, not a visually hidden
+          // <caption>: some browsers ignore positioning on table captions, so
+          // the "hidden" caption showed twice under the section heading.
+          el("table", o.showCaption === true ? { class: "tc-table" } : { class: "tc-table", "aria-label": cap }, [
+            o.showCaption === true ? el("caption", null, [cap]) : null,
             el("thead", null, [el("tr", null, cols.map(function (x) { return el("th", { scope: "col" }, [x]); }))]),
             el("tbody", null, body)
           ])
