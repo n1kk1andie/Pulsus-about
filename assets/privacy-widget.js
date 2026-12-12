@@ -1,4 +1,4 @@
-/* Privacy & Trust: the floating privacy and Trust Center panel. Version 3, 2 December 2026.
+/* Privacy & Trust: the floating privacy and Trust Center panel. Version 4, 12 December 2026 (Performance & Quality Assurance card).
  *
  * SYNC NOTE. This one file is copied, byte for byte, into four repositories:
  *   kemar2019/tumblehill-holdings  public/privacy-widget.js   (www.tumblehillholdings.com)
@@ -45,6 +45,10 @@
   var TRUST = "https://www.tumblehillholdings.com/trust";
   var STATUS_PAGE = TRUST + "/status";
   var STATUS_API = "https://executive.pulsus.tech/api/public/status";
+  // The Performance & Quality Assurance card reads the published Trust Center
+  // content (the same feed the site's /trust page shows), so the card can only
+  // ever repeat what is published. Its CORS allows the brand sites.
+  var FEED_API = "https://www.tumblehillholdings.com/api/trust/content";
 
   // ── The analytics choice ──────────────────────────────────────────────────
   /** The cookie's domain: every Pulsus, Tumblehill, GeoATM or GeoEV site; none elsewhere (localhost). */
@@ -152,6 +156,7 @@
       privacy: "/privacy/",
       scope: "all Pulsus websites",
       liveStatus: true,
+      perf: { brand: "pulsus", name: "Pulsus" },
       status: { name: "Pulsus", groups: ["pulsus"], ids: ["pulsus-site"] },
       trust: "/trust/",
       statusPage: "/status/",
@@ -185,6 +190,7 @@
       privacy: "https://www.geoatm.app/privacy",
       scope: "all geoatm.app websites",
       liveStatus: true,
+      perf: { brand: "geo", only: "GeoATM" },
       status: { name: "GeoATM", one: true, ids: ["geoatm", "geoatm-home"] },
       trust: "/trust",
       statusPage: "/status",
@@ -198,6 +204,7 @@
       privacy: "https://www.geoev.app/privacy",
       scope: "all geoev.app websites",
       liveStatus: true,
+      perf: { brand: "geo", only: "GeoEV" },
       status: { name: "GeoEV", one: true, ids: ["geoev", "geoev-home"] },
       trust: "/trust",
       statusPage: "/status",
@@ -318,6 +325,10 @@
       '<section aria-labelledby="pt-s2"><h3 id="pt-s2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>Trust Center</h3>' +
       '<p class="dim">How Tumblehill keeps your data secure, private and available.</p>' +
       '<a class="go" href="' + esc(cfg.trust || TRUST) + '">Visit the Trust Center</a></section>' +
+      '<section aria-labelledby="pt-s5"><h3 id="pt-s5"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M7 16V9M12 16V5M17 16v-4"/></svg></span>Performance &amp; Quality Assurance</h3>' +
+      '<p class="dim">How the products hold up when many people use them at once.</p>' +
+      '<div class="perf" hidden></div>' +
+      '<a class="go" href="' + esc((cfg.trust || TRUST) + "#performance") + '">See performance results</a></section>' +
       '<section aria-labelledby="pt-s3"><h3 id="pt-s3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span>System Status</h3>' +
       '<p class="live" hidden><span class="dot" aria-hidden="true"></span><span class="lt"></span></p>' +
       '<a class="go" href="' + esc(cfg.statusPage || STATUS_PAGE) + '">See system status</a></section>' +
@@ -325,7 +336,7 @@
   }
 
   // ── Mounting ──────────────────────────────────────────────────────────────
-  var host = null, root = null, opener = null, statusDone = false;
+  var host = null, root = null, opener = null, statusDone = false, perfDone = false;
 
   function q(sel) { return root.querySelector(sel); }
   function focusables() {
@@ -343,6 +354,7 @@
     q(".fab").setAttribute("aria-expanded", "true");
     q(".x").focus();
     loadStatus();
+    loadPerf();
     d.addEventListener("keydown", onKey, true);
     d.addEventListener("pointerdown", onOutside, true);
     d.addEventListener("focusin", onFocusIn, true);
@@ -390,6 +402,66 @@
         q(".lt").textContent = st.line;
         if (!st.ok) live.className = "live bad";
         live.hidden = false;
+      })
+      .catch(function () { clearTimeout(t); });
+  }
+
+
+  // The reliability table from the Trust Center's "performance" section, read
+  // for this site: one product's row on a product site, every row on Pulsus.
+  // Only what the table says, in plain words; nothing shown if it can't be read.
+  function perfRead(j, cfg) {
+    var parts = (j && j.parts) || [], sec = null, i, k;
+    for (i = 0; i < parts.length && !sec; i++) {
+      var ss = parts[i].sections || [];
+      for (k = 0; k < ss.length; k++) if (ss[k] && ss[k].id === "performance") { sec = ss[k]; break; }
+    }
+    if (!sec) return null;
+    var table = null, when = "";
+    (sec.blocks || []).forEach(function (b) {
+      if (b && b.type === "heading" && /under load/i.test(String(b.text || b.title || ""))) {
+        var m = String(b.text || b.title || "").match(/\(([^)]+)\)/); if (m) when = m[1];
+      }
+      if (b && b.type === "table" && /under load/i.test(String(b.caption || ""))) table = b;
+    });
+    if (!table || !table.rows || !table.rows.length) return null;
+    var rows = table.rows.map(function (r) { return r.cells || []; }).filter(function (c) {
+      return c.length >= 3 && (!cfg.only || String(c[0]).toLowerCase() === cfg.only.toLowerCase());
+    });
+    return rows.length ? { rows: rows, when: when } : null;
+  }
+  function perfLine(c) {
+    var lost = /^none$/i.test(String(c[3] || "")) ? ", no data lost" : "";
+    return esc(c[1]) + " simultaneous users, " + esc(c[2]) + " of requests succeeded" + lost;
+  }
+  function loadPerf() {
+    var site = host.getAttribute("data-site"), cfg = SITES[site] && SITES[site].perf;
+    if (perfDone || !cfg || !w.fetch) return;
+    perfDone = true;
+    var box = q(".perf");
+    var ctl = w.AbortController ? new AbortController() : null;
+    var t = setTimeout(function () { if (ctl) ctl.abort(); }, 5000);
+    fetch(FEED_API + "?for=" + cfg.brand + "&rev=2", { mode: "cors", credentials: "omit", signal: ctl ? ctl.signal : undefined })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) {
+        clearTimeout(t);
+        var pr = perfRead(j, cfg);
+        if (!pr || !root) return;
+        var out = "", note = "Tested on a test server" + (pr.when ? ", " + esc(pr.when) : "") + ". Hosted performance may differ." +
+          " Tested in line with ISO/IEC 25010 performance and reliability criteria; test process based on ISO/IEC/IEEE 29119.";
+        if (pr.rows.length === 1) {
+          out = '<p class="live"><span class="dot" aria-hidden="true"></span><span><b>' + esc(pr.rows[0][0]) + ":</b> " + perfLine(pr.rows[0]) + ".</span></p>";
+        } else {
+          var all = pr.rows.every(function (c) { return /^100%/.test(String(c[2]).trim()); });
+          var users = pr.rows.every(function (c) { return c[1] === pr.rows[0][1]; }) ? pr.rows[0][1] : "";
+          out = '<p class="live"><span class="dot" aria-hidden="true"></span><span>' +
+            (all && users ? "All " + pr.rows.length + " " + esc(cfg.name || "") + " apps: " + esc(users) + " simultaneous users, 100% of requests succeeded."
+                          : esc(cfg.name || "") + " apps tested under load.") + "</span></p>" +
+            "<details><summary>Each app (" + pr.rows.length + ")</summary><ul>" +
+            pr.rows.map(function (c) { return "<li><b>" + esc(c[0]) + "</b>: " + perfLine(c) + "</li>"; }).join("") + "</ul></details>";
+        }
+        box.innerHTML = out + '<p class="dim">' + note + "</p>";
+        box.hidden = false;
       })
       .catch(function () { clearTimeout(t); });
   }
@@ -507,6 +579,7 @@
     host.remove();
     host = root = null;
     statusDone = false;
+    perfDone = false;
   }
 
   w.PrivacyTrust = {
