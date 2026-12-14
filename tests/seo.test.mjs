@@ -110,7 +110,9 @@ test("about.pulsus.tech home: Organization and WebSite", () => {
 // Public marketing pages are open to search engines and AI assistants, so they can
 // read and describe the products correctly. Only bulk scrapers are refused, and the
 // API, the demo proxy and the Webby links stay out of every crawler's reach.
-const WELCOME = ["Googlebot", "Bingbot", "Google-Extended", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai", "PerplexityBot", "Perplexity-User", "Applebot", "Applebot-Extended", "DuckAssistBot", "meta-externalagent"];
+const WELCOME = ["Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Applebot", "DuckAssistBot"];
+// AI training crawlers: refused everywhere (owner, 13 Dec 2026: "I don't want them to train on it").
+const TRAINING = ["GPTBot", "ClaudeBot", "anthropic-ai", "CCBot", "Google-Extended", "Applebot-Extended", "Bytespider", "meta-externalagent", "Amazonbot", "cohere-ai", "Diffbot", "omgili"];
 const PRIVATE = ["/api/", "/demo", "/webby/", "/_next/", "/config.js"];
 function groups(robots) {
   const out = [];
@@ -128,7 +130,7 @@ function groups(robots) {
 function checkRobots(robots, host) {
   const g = groups(robots);
   const named = (ua) => g.find((x) => x.agents.includes(ua.toLowerCase()));
-  for (const ua of ["CCBot", "Bytespider"]) assert.deepEqual(named(ua)?.rules, [["disallow", "/"]], `${host} refuses ${ua}`);
+  for (const ua of TRAINING) assert.deepEqual(named(ua)?.rules, [["disallow", "/"]], `${host} refuses ${ua}`);
   for (const ua of [...WELCOME, "*"]) {
     const rules = named(ua)?.rules;
     assert.ok(rules, `${host} names ${ua}`);
