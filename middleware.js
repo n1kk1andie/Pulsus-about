@@ -17,6 +17,7 @@ const SITES = {
   abouttech: "tech",
   aboutcommunique: "communique",
   aboutconnect: "connect",
+  aboutexplore: "explore",
 };
 
 export function siteFor(hostname) {

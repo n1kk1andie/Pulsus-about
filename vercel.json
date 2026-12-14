@@ -356,6 +356,16 @@
       "has": [
         {
           "type": "host",
+          "value": "aboutexplore.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/explore/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "aboutcash.pulsus.tech"
         }
       ],
@@ -1212,6 +1222,26 @@
         }
       ],
       "destination": "/seo/aboutquality/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutexplore.pulsus.tech"
+        }
+      ],
+      "destination": "/seo/aboutexplore/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutexplore.pulsus.tech"
+        }
+      ],
+      "destination": "/seo/aboutexplore/sitemap.xml"
     },
     {
       "source": "/robots.txt",

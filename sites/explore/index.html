@@ -1,0 +1,554 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Nicola Anderson">
+<title>Pulsus Explore · Organisational health of every sector, from public data</title>
+<meta name="description" content="Pulsus Explore is free: one Organisational Health reading out of 100 for banks, credit unions, insurers, hospitals and government agencies, a stage for each, and five years of history, all from public data. No sign-up, and no institution is ever named.">
+<link rel="canonical" href="https://aboutexplore.pulsus.tech/">
+<link rel="icon" href="/sites/explore/assets/emblem-96.webp">
+<meta property="og:type" content="website"><meta property="og:url" content="https://aboutexplore.pulsus.tech/">
+<meta property="og:title" content="Pulsus Explore · Organisational health. Measured.">
+<meta property="og:description" content="Free and public: how banks, credit unions, insurers, hospitals and government agencies are holding up, from the figures their regulators publish. Tested on bank failures it had never seen.">
+<meta property="og:image" content="https://aboutexplore.pulsus.tech/sites/explore/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f5f1">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f3f5f1;--paper2:#e6ebe3;--ink:#0b1f4d;--body:#3c4256;--mute:#5f6372;--red:#c8102e;--green:#1d7a46;--line:#ddd4c2;--good:#17a86b;--watch:#d99a12;--bad:#e23a5a;--good-t:#0b7a4a;--watch-t:#8a5d00;--bad-t:#b0213f}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--paper);color:var(--body);font:400 17px/1.6 'IBM Plex Sans',sans-serif;background-image:repeating-linear-gradient(0deg,transparent 0 31px,rgba(11,31,77,.035) 31px 32px)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+main.wrap{overflow-x:clip}
+header{border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;height:68px}
+.nav nav{display:flex;gap:22px;margin-left:auto;font:500 15px 'IBM Plex Sans'}.nav nav a{color:var(--ink);text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font:600 15px 'IBM Plex Sans';text-decoration:none;cursor:pointer}
+.btn.red{background:var(--red);color:#fff}.btn.line{border:1.5px solid var(--ink);color:var(--ink)}
+.k{font:500 13px 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ── hero: twenty quarters of one bank ── */
+.stage{position:relative;margin-top:40px;height:600px;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 30px 60px -36px rgba(11,31,77,.45);user-select:none;display:grid;grid-template-columns:400px 1fr}
+.hl{padding:40px 28px 30px 48px;position:relative;z-index:2}
+.hl h1{font:800 clamp(38px,3.9vw,50px)/1.02 Sora;letter-spacing:-.035em;margin:12px 0 0;color:var(--ink)}
+.hl h1 .v{display:block;color:var(--red);margin-top:6px}
+.clock{display:flex;align-items:baseline;gap:12px;margin-top:22px;flex-wrap:wrap}
+.clock b{font:800 40px/1 Sora;color:var(--ink);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.clock span{font:500 13px 'IBM Plex Mono';color:var(--red)}
+.read{margin:22px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font:500 14px 'IBM Plex Mono',monospace;color:var(--mute);align-items:center}
+.read dt{white-space:nowrap}.read dd{margin:0;color:var(--ink);font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.chip{display:inline-flex;align-items:center;gap:6px;font:600 12.5px 'IBM Plex Sans';padding:3px 10px;border-radius:999px;border:1px solid;white-space:nowrap}
+.chip i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.log{list-style:none;margin:16px 0 0;padding:12px 0 0;border-top:1px dashed var(--line);font:400 13px/1.55 'IBM Plex Mono',monospace;color:var(--body);min-height:86px}
+.log li{animation:in .35s ease-out}.log li b{color:var(--ink);font-weight:500}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.tank{position:relative;padding:40px 40px 0 18px;background:linear-gradient(#fff,#fbf8f1);display:flex;flex-direction:column}
+.chart{display:block;width:100%;height:410px;overflow:visible}
+.chart text{font:500 11.5px 'IBM Plex Mono',monospace;fill:var(--mute)}
+.chart .lab{font-weight:600;fill:var(--ink)}
+.chart .lab.r{fill:var(--red)}
+.track{position:relative;margin:6px 16px 0 52px;height:64px}
+.rail{position:absolute;left:0;right:0;top:14px;height:6px;border-radius:3px;background:#e7e2d6}
+.rail i{position:absolute;left:0;top:0;bottom:0;width:var(--x,0%);background:var(--red);border-radius:3px}
+.tick{position:absolute;top:30px;transform:translateX(-50%);font:500 11.5px 'IBM Plex Mono';color:var(--mute);white-space:nowrap}
+.grip{position:absolute;top:-10px;left:var(--x,0%);width:54px;height:54px;margin-left:-27px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;cursor:ew-resize;box-shadow:0 10px 24px -8px rgba(200,16,46,.6);border:3px solid #fff;z-index:4;touch-action:none}
+.grip:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.grip svg{width:24px;height:24px}
+.hint{position:absolute;top:52px;left:calc(var(--x,0%) + 34px);font:500 13px 'IBM Plex Mono';color:var(--red);opacity:var(--hint,1);transition:opacity .4s;pointer-events:none;white-space:nowrap}
+.hand{position:absolute;z-index:3;font:700 26px/1.08 Caveat,cursive;color:var(--red);pointer-events:none;width:230px;margin:0;clip-path:inset(0 calc(100% - var(--w,0%)) 0 0);transition:clip-path .6s ease}
+.stamp{position:absolute;z-index:3;border:3px double var(--red);border-radius:8px;padding:8px 14px;color:var(--red);background:rgba(255,255,255,.9);font:500 12px/1.3 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;pointer-events:none;opacity:0;transform:scale(1.8) rotate(var(--r,-6deg))}
+.stamp b{display:block;font:800 28px/1 Sora;letter-spacing:-.02em}
+.stamp.on{animation:thud .35s cubic-bezier(.2,1.6,.4,1) forwards}
+.stage.shake{animation:shake .25s}
+@keyframes thud{to{opacity:1;transform:scale(1) rotate(var(--r,-6deg))}}
+@keyframes shake{25%{transform:translate(1px,1px)}50%{transform:translate(-1px,0)}75%{transform:translate(1px,-1px)}}
+.illus{position:absolute;right:16px;bottom:8px;left:418px;text-align:right;font:500 11px 'IBM Plex Mono';color:var(--mute);z-index:2;margin:0}
+.lede{max-width:820px;margin:30px 0 0;font-size:19px}
+.cta{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap;align-items:center}
+.reset{background:none;border:0;font:500 14px 'IBM Plex Mono';color:var(--mute);text-decoration:underline;cursor:pointer;padding:4px}
+.reset:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media(max-width:1000px){.stage{grid-template-columns:330px 1fr}.hl{padding-left:30px}.tank{padding-right:24px}.illus{left:340px}}
+@media(max-width:760px){
+ .nav nav,.nav .btn.line{display:none}.nav .btn.red{padding:9px 14px;font-size:14px}
+ .stage{height:auto;display:block;margin-top:22px}
+ .hl{padding:24px 20px 6px}
+ .read{font-size:13px}.clock b{font-size:32px}
+ .log{min-height:66px;font-size:12px}
+ .tank{padding:24px 8px 30px}
+ .chart{height:280px}
+ .track{margin:6px 22px 0 40px}
+ .hint{display:none}
+ .hand{position:static;display:block;width:auto;clip-path:none;opacity:var(--o,0);transition:opacity .4s;margin:4px 12px 0;font-size:22px}
+ .stamp{padding:5px 9px;font-size:9.5px}.stamp b{font-size:19px}
+ .illus{position:static;display:block;padding:0 16px 12px;text-align:left}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.stamp.on{opacity:1;transform:rotate(var(--r,-6deg))}}
+
+/* ── shared ── */
+.sec{padding:90px 0 0}.sec h2{font:800 clamp(30px,3.6vw,46px)/1.06 Sora;letter-spacing:-.025em;color:var(--ink);margin:10px 0 0}.sec h2 span{color:var(--red)}
+.sec .intro{max-width:680px;margin:14px 0 0;color:var(--mute)}
+.note2{font:500 12px 'IBM Plex Mono';color:var(--mute);margin-top:10px}
+.patent{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding:5px 10px;border-radius:999px;border:1px solid #f0b9c3;background:#fff6f7;color:var(--red);font:600 12px 'IBM Plex Sans';letter-spacing:.04em}
+
+/* ── 1. one reading, four steps ── */
+.journey{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;margin-top:30px}
+.jvis{position:sticky;top:110px;height:540px}
+.card{background:#fffdf7;border:1.5px solid var(--ink);border-radius:8px;padding:18px 20px 16px;font:400 13px/1.45 'IBM Plex Mono',monospace;color:var(--ink);box-shadow:0 22px 40px -22px rgba(11,31,77,.5)}
+.card .sh{display:flex;justify-content:space-between;gap:10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);border-bottom:1px dashed var(--line);padding-bottom:8px}
+.inr{display:grid;grid-template-columns:118px 1fr 120px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #f0ebe0}
+.inr .nm{font:700 14px Sora;color:var(--ink)}.inr .nm small{display:block;font:400 11px 'IBM Plex Mono';color:var(--mute)}
+.inr .fig{font:500 14px 'IBM Plex Mono';text-align:right;font-variant-numeric:tabular-nums}
+.inr .sb{position:relative;height:12px;background:#f1ede4;border-radius:3px;opacity:.25;transition:opacity .5s}
+.inr .sb i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--ink);width:0;transition:width .8s}
+.inr .sb em{position:absolute;right:-2px;top:-17px;font:500 11px 'IBM Plex Mono';font-style:normal;color:var(--ink);opacity:0;transition:opacity .4s}
+.inr.dis .sb i{background:var(--red)}
+.inr .side{font:600 10px 'IBM Plex Mono';letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.jvis[data-s="1"] .inr .fig{background:#fff1a8}
+.jvis:not([data-s="1"]) .inr .sb{opacity:1}
+.jvis:not([data-s="1"]) .inr .sb i{width:var(--w)}
+.jvis:not([data-s="1"]) .inr .sb em{opacity:1}
+.part{max-height:0;overflow:hidden;opacity:0;transition:max-height .6s,opacity .5s,margin .5s}
+.jvis[data-s="3"] .cmb,.jvis[data-s="4"] .cmb,.jvis[data-s="4"] .stg{max-height:260px;opacity:1;margin-top:12px}
+.cmb .eq{font:500 13px 'IBM Plex Mono';color:var(--ink);background:#eef1f7;border-left:3px solid var(--ink);padding:8px 10px}
+.cmb .res{display:flex;align-items:baseline;gap:12px;margin-top:8px}.cmb .res b{font:800 38px/1 Sora;color:var(--ink)}.cmb .res span{font:500 12px 'IBM Plex Mono';color:var(--mute)}
+.why{margin:6px 0 0;font:700 21px/1.1 Caveat,cursive;color:#1f3f8a}
+.ruler{position:relative;height:34px;margin:18px 6px 4px;border-radius:4px;background:linear-gradient(90deg,var(--bad),var(--watch) 50%,var(--good))}
+.ruler u{position:absolute;top:-6px;bottom:-6px;border-left:2px dashed var(--ink)}
+.ruler u span{position:absolute;top:-18px;left:4px;font:600 10.5px 'IBM Plex Mono';white-space:nowrap;color:var(--ink)}
+.ruler .ptr{position:absolute;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:#fff;border:3px solid var(--ink)}
+.jsteps .js{min-height:62vh;padding-top:40px;border-top:3px solid var(--line);opacity:.35;transition:opacity .4s}
+.jsteps .js.on{opacity:1;border-top-color:var(--red)}
+.js .n{font:500 13px 'IBM Plex Mono';color:var(--red)}.js h3{font:800 28px/1.15 Sora;color:var(--ink);margin:6px 0 0}.js p{margin:10px 0 0;color:var(--body)}
+
+/* ── 2. five stages ── */
+.three{margin-top:28px;display:grid;grid-template-columns:1fr 1.3fr;gap:34px;align-items:start}
+.stabs{display:flex;flex-wrap:wrap;gap:8px}
+.stab{padding:10px 16px;border:1.5px solid var(--ink);border-radius:999px;font:600 15px 'IBM Plex Sans';color:var(--ink);background:transparent;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.stab i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.stab[aria-selected="true"]{background:var(--ink);color:#fff}
+.stab:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.verdict{margin-top:22px;padding:16px 18px;border-left:4px solid var(--ink);background:#fff;border-radius:0 10px 10px 0;min-height:150px}
+.verdict .who{font:500 12px 'IBM Plex Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.verdict p{margin:6px 0 0;font-size:16px;color:var(--ink)}
+.spanel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px 24px;box-shadow:0 22px 44px -30px rgba(11,31,77,.45)}
+.big{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}.big b{font:800 64px/1 Sora;color:var(--ink);letter-spacing:-.03em;font-variant-numeric:tabular-nums}.big span{font:500 14px 'IBM Plex Mono';color:var(--mute)}
+.sbar{display:flex;height:34px;border-radius:6px;overflow:hidden;margin-top:22px;border:1px solid var(--line)}
+.sbar i{display:block;min-width:4px;transition:opacity .3s,filter .3s;opacity:.28}
+.sbar i.on{opacity:1}
+.skey{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font:500 12px 'IBM Plex Mono';color:var(--mute)}.skey span{display:inline-flex;align-items:center;gap:6px}.skey i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.keep{margin:18px 0 0;padding-top:14px;border-top:1px dashed var(--line);font-size:15px;color:var(--ink)}
+
+/* ── 3. tested ── */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:30px;align-items:start}
+.figs{display:grid;gap:14px}
+.fig3{background:#fff;border:1px solid var(--line);border-left:6px solid var(--ink);border-radius:0 12px 12px 0;padding:16px 20px}
+.fig3 b{display:block;font:800 44px/1 Sora;color:var(--ink);letter-spacing:-.02em}
+.fig3 p{margin:8px 0 0;font-size:15.5px}
+.fig3.r{border-left-color:var(--red)}.fig3.r b{color:var(--red)}
+.pairs{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;box-shadow:0 22px 44px -32px rgba(11,31,77,.45)}
+.pairs h3{margin:0;font:800 20px Sora;color:var(--ink)}
+.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:16px;max-width:380px}
+.dots i{display:block;aspect-ratio:1;border-radius:3px;border:1.5px solid var(--ink);background:transparent;transition:background .25s}
+.dots i.f{background:var(--ink)}
+.dkey{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font:500 12px 'IBM Plex Mono';color:var(--mute)}.dkey span{display:inline-flex;gap:6px;align-items:center}.dkey i{width:12px;height:12px;border-radius:3px;border:1.5px solid var(--ink);display:inline-block}.dkey i.f{background:var(--ink)}
+.caveat{margin:18px 0 0;font-size:15px;color:var(--mute)}
+
+/* ── 4. watch it move ── */
+.mwrap{margin-top:28px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;box-shadow:0 22px 44px -32px rgba(11,31,77,.45)}
+.mh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.mh .q{font:800 30px/1 Sora;color:var(--ink);font-variant-numeric:tabular-nums}
+.mh .q small{display:block;font:500 12px 'IBM Plex Mono';color:var(--mute);margin-top:6px}
+.mh .nat{text-align:right}.mh .nat b{font:800 40px/1 Sora;color:var(--ink);font-variant-numeric:tabular-nums}.mh .nat span{display:block;font:500 12px 'IBM Plex Mono';color:var(--mute)}
+.tiles{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:5px;margin-top:22px}
+.tile{aspect-ratio:1.15;border-radius:6px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:color-mix(in oklab,var(--c,#e2e6f1) 34%,#fff);border-bottom:5px solid var(--c,#cfd6ea);font:700 13px Sora;color:var(--ink);transition:background .35s,border-color .35s}
+.tile small{font:500 11.5px 'IBM Plex Mono';color:var(--ink);font-variant-numeric:tabular-nums}
+.tile.few{background:#eef1f7;border-bottom-color:#cfd6ea;color:var(--mute)}.tile.few small{color:var(--mute)}
+.tile.lim{opacity:.62}
+.mctl{display:flex;align-items:center;gap:14px;margin-top:20px;flex-wrap:wrap}
+.mctl input{flex:1;min-width:200px;accent-color:var(--red)}
+.mctl label{font:500 13px 'IBM Plex Mono';color:var(--ink)}
+.play{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:1.5px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);font:600 14px 'IBM Plex Sans';cursor:pointer}
+.play:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.grad{display:flex;align-items:center;gap:10px;margin-top:14px;font:500 12px 'IBM Plex Mono';color:var(--mute);flex-wrap:wrap}
+.grad i{display:inline-block;width:180px;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--bad),var(--watch) 50%,var(--good))}
+
+/* ── 5. coverage ── */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.cov{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 22px 44px -32px rgba(11,31,77,.45)}
+.cov table{width:100%;border-collapse:collapse;font-size:15px}
+.cov th{text-align:left;font:500 11.5px 'IBM Plex Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mute);padding:12px 16px;border-bottom:1px solid var(--line);background:#fbf8f1}
+.cov td{padding:11px 16px;border-top:1px solid #f0ebe0;vertical-align:top;color:var(--ink)}
+.cov td.n{font:500 14px 'IBM Plex Mono';text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cov td small{display:block;color:var(--mute);font-size:13px}
+.cov tr[hidden]{display:none}
+.side2{display:inline-block;padding:2px 9px;border-radius:999px;font:600 12px 'IBM Plex Sans';border:1px solid var(--ink);color:var(--ink);white-space:nowrap}
+.side2.both{background:var(--ink);color:#fff}
+.attr{margin:14px 0 0;font-size:12.5px;line-height:1.55;color:var(--mute);max-width:980px}
+@media(max-width:860px){.journey{grid-template-columns:1fr}.jvis{position:sticky;top:64px;height:auto;z-index:2;background:var(--paper);box-shadow:0 0 0 14px var(--paper);transform:scale(.82);transform-origin:top left;width:122%;margin-bottom:-90px}.jsteps{position:relative;z-index:1}.jsteps .js{min-height:48vh}
+ .three,.tgrid{grid-template-columns:1fr}.tiles{gap:3px}.tile{font-size:10px;border-bottom-width:4px}.tile small{font-size:9px}
+ .cov .hide-s{display:none}.cov td,.cov th{padding:10px}}
+@media(max-width:520px){.jvis{transform:scale(.62);width:161%;margin-bottom:-220px}.inr{grid-template-columns:100px 1fr 90px}}
+
+/* Pulsus lockup, as on the parent site */
+.lockup{display:inline-flex;flex-direction:column;align-items:stretch;color:var(--ink);text-decoration:none;font-family:Sora}
+.lockup .wm{font-weight:800;font-size:34px;letter-spacing:.2em;display:flex;align-items:baseline;gap:1px;margin-right:-.2em;line-height:1}
+.lockup .u{position:relative}
+.lockup .u::after{content:"";position:absolute;left:calc(50% - .085em);top:50%;width:.2em;height:.2em;margin:-.12em 0 0 -.1em;border-radius:50%;background:var(--red)}
+.lockup .prod{display:flex;align-items:center;gap:10px;font:700 12px/1 'IBM Plex Sans';letter-spacing:.5em;margin:5px 0 6px;color:var(--red)}
+.lockup .prod::before,.lockup .prod::after{content:"";flex:1;height:1.5px;background:var(--red)}
+.lockup .prod span{margin-right:-.5em}
+.lockup .tag{font:500 11.5px/1 'IBM Plex Sans';letter-spacing:.06em;text-align:center;color:var(--ink)}
+.lockup .tag b{color:var(--red);font-weight:500}
+.nav{height:92px}
+@media(max-width:760px){.lockup .wm{font-size:26px}.lockup .prod{font-size:10px;letter-spacing:.45em}.lockup .tag{font-size:10px}.nav{height:80px}}
+
+/* family elements from the parent site */
+.suitebar{background:var(--ink);color:#cfd6ea;font:500 12.5px/1 'IBM Plex Sans';letter-spacing:.04em}
+.suitebar .wrap{display:flex;justify-content:flex-end;align-items:center;height:32px;gap:8px}
+.suitebar a{color:#fff;text-decoration:none}.suitebar a b{color:#ff5a73;font-weight:600}
+.beat{display:block;width:100%;height:26px;margin-top:-13px;position:relative;z-index:2;pointer-events:none}
+.beat path{fill:none;stroke:var(--red);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2400;stroke-dashoffset:2400;animation:trace 2.4s ease-out .3s forwards}
+.beat.pulse path{animation:none;stroke-dashoffset:0}
+.beat.pulse{animation:blip .5s ease-out}
+@keyframes trace{to{stroke-dashoffset:0}}
+@keyframes blip{30%{transform:scaleY(1.5)}}
+.suite{margin-top:70px;background:var(--ink);color:#dfe4f2;border-radius:14px;padding:48px 52px;display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center;position:relative;overflow:hidden}
+.suite h2{font:800 clamp(26px,3vw,38px)/1.1 Sora;letter-spacing:-.02em;color:#fff;margin:10px 0 0}
+.suite h2 span{color:#ff5a73}.suite p{margin:14px 0 0;color:#c3cae0}.suite .k{color:#ff5a73}
+.suite a.more{display:inline-block;margin-top:18px;color:#fff;font-weight:600}
+.flow{list-style:none;margin:0;padding:0;font:500 14px/1.3 'IBM Plex Mono',monospace;color:#fff}
+.flow li:not(.arr){padding:12px 16px;border:1px solid rgba(255,255,255,.18);border-radius:10px;margin-top:10px;background:rgba(255,255,255,.04)}
+.flow li.hl2{border-color:#ff5a73;background:rgba(200,16,46,.18)}
+.flow .arr{display:block;text-align:center;color:#ff5a73;margin-top:8px}
+footer.suitefoot{margin-top:80px;background:#071538;color:#aeb6cf;padding:46px 0 40px;font-size:14px}
+.sf{display:grid;grid-template-columns:1.1fr 2.4fr;gap:40px}
+.sfw{color:#fff;font:800 22px Sora;letter-spacing:.18em}.sfw .u{position:relative}.sfw .u::after{content:"";position:absolute;left:calc(50% - .085em);top:50%;width:.2em;height:.2em;margin:-.12em 0 0 -.1em;border-radius:50%;background:var(--red)}
+.sfw small{display:block;font:600 9.5px/1 'IBM Plex Sans';letter-spacing:.24em;color:#aeb6cf;margin-top:6px}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.cols b{display:block;color:#fff;font:700 13px Sora;margin-bottom:8px}
+.cols a{display:block;color:#aeb6cf;text-decoration:none;padding:3px 0}.cols a:hover{color:#fff}
+.legal{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.legal a{color:#fff}
+@media(max-width:760px){.suite{grid-template-columns:1fr;padding:32px 22px}.sf{grid-template-columns:1fr}.cols{grid-template-columns:1fr 1fr}.suitebar .wrap{justify-content:center}}
+@media(prefers-reduced-motion:reduce){.beat path{stroke-dashoffset:0}}
+.pband{margin-top:90px;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-left:6px solid var(--red);border-radius:14px;padding:30px 34px;box-shadow:0 30px 60px -40px rgba(11,31,77,.45)}
+.pband>div:first-child{max-width:620px}
+.pband h2{font:800 clamp(26px,3vw,38px)/1.1 Sora;letter-spacing:-.02em;color:var(--ink);margin:8px 0 0}.pband h2 span{color:var(--red)}.pband p{margin:8px 0 0}
+.pbcta{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.pband{padding:24px 20px}}
+main{overflow-x:clip}
+.mtoggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;margin-left:auto;border:1.5px solid var(--ink,#0b1f4d);border-radius:10px;background:transparent;color:var(--ink,#0b1f4d);cursor:pointer;flex:0 0 auto}
+.mtoggle svg{width:22px;height:22px}.mtoggle:focus-visible{outline:3px solid var(--red,#c8102e);outline-offset:2px}
+header.has-m .mtoggle{display:inline-flex}header.has-m .nav{gap:12px}
+.mnav{border-bottom:1px solid var(--line,#ddd4c2);background:var(--paper,#f3f5f1);box-shadow:0 18px 30px -24px rgba(11,31,77,.5);position:relative;z-index:30}
+.mnav[hidden]{display:none}.mnav .wrap{display:flex;flex-direction:column;padding-top:8px;padding-bottom:16px}
+.mnav a{display:block;padding:13px 4px;border-bottom:1px solid var(--line,#ddd4c2);color:var(--ink,#0b1f4d);font:600 17px 'IBM Plex Sans',sans-serif;text-decoration:none}
+.mnav a.msign{border-bottom:0;margin-top:10px;text-align:center;border:1.5px solid var(--ink,#0b1f4d);border-radius:10px}
+.nav nav a{white-space:nowrap}
+header .wrap.nav{max-width:1180px}@media(max-width:1084px){header .nav>nav{display:none}header .nav .btn.line{display:none}}.nav nav{gap:18px}.nav .btn{white-space:nowrap;flex:none}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Pulsus Explore","description":"Free and public: one Organisational Health reading out of 100 for banks, credit unions, insurers, hospitals and government agencies, with a stage for each and five years of history, from public data. No institution is named.","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://explore.pulsus.tech/","image":"https://aboutexplore.pulsus.tech/sites/explore/assets/og.png","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://explore.pulsus.tech/","description":"Free to use, with no sign-up."},"publisher":{"@type":"Organization","name":"Tumblehill Labs","founder":{"@type":"Person","@id":"https://about.pulsus.tech/#creator","name":"Nicola Anderson","alternateName":["Nicola Onju Isak","Nicola (Anderson) Onju Isak"],"jobTitle":"Founder","sameAs":["https://www.linkedin.com/in/nicolaanderson/"]},"parentOrganization":{"@type":"Organization","name":"Tumblehill Holdings LLC"}},"creator":{"@type":"Person","@id":"https://about.pulsus.tech/#creator","name":"Nicola Anderson"},"copyrightHolder":{"@type":"Organization","name":"Tumblehill Holdings LLC"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://aboutexplore.pulsus.tech/#website","name":"Pulsus Explore","url":"https://aboutexplore.pulsus.tech/","inLanguage":"en","about":{"@type":"WebApplication","name":"Pulsus Explore","url":"https://explore.pulsus.tech/"},"isPartOf":{"@type":"WebSite","@id":"https://about.pulsus.tech/#website","name":"Pulsus Intelligence Suite","url":"https://about.pulsus.tech/"},"publisher":{"@type":"Organization","@id":"https://about.pulsus.tech/#org","name":"Tumblehill Labs","url":"https://about.pulsus.tech/"}}</script>
+<style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:1000;background:#1c1416;color:#fff;padding:10px 14px;border-radius:8px;font:600 14px/1.2 system-ui,sans-serif;text-decoration:none}.skip-link:focus{left:8px}</style></head><body><a class="skip-link" href="#main">Skip to content</a>
+<div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
+<header><div class="wrap nav"><a class="lockup" href="/" aria-label="Pulsus Explore, Live. Signal. Clarity."><span class="wm">PULS<span class="u">U</span>S</span> <span class="prod"><span>EXPLORE</span></span> <span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
+<nav><a href="#how">How it works</a><a href="#stages">Five stages</a><a href="#tested">Tested</a><a href="#move">Watch it move</a><a href="#coverage">Coverage</a><a href="#suite-h">The suite</a></nav>
+<a class="btn line" href="https://explore.pulsus.tech/methodology">Methodology</a><button class="mtoggle" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><a class="btn red" href="https://explore.pulsus.tech/">Open Explore →</a></div></header>
+<svg class="beat" id="beat" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13 H640 l14 0 8 -11 10 22 9 -17 7 6 H1440"/></svg>
+
+<main id="main" class="wrap">
+ <div class="stage" id="stage" aria-describedby="stage-desc">
+  <p id="stage-desc" class="sr">Drag the red handle through twenty quarters of one fictional bank. Its reading falls through the healthy line at 50, it enters Drift and is flagged eight quarters before it fails, then reaches Decay below the weak line at 31.</p>
+  <div class="hl">
+   <p class="k">Twenty quarters of one bank</p>
+   <h1>Organisational health.<span class="v">Measured.</span></h1>
+   <div class="clock"><b id="qlab">Q−20</b><span id="qsay">20 quarters before it failed</span></div>
+   <dl class="read">
+    <dt>Reading</dt><dd id="rd">62</dd>
+    <dt>Four-quarter average</dt><dd id="ra">62</dd>
+    <dt>Stage</dt><dd><span class="chip" id="rs"><i></i><span></span></span></dd>
+    <dt>Flag</dt><dd id="rf">none</dd>
+   </dl>
+   <ol class="log" id="log" aria-live="polite"></ol>
+  </div>
+  <div class="tank" id="tank">
+   <svg class="chart" id="chart" aria-hidden="true"></svg>
+   <div class="track" id="track">
+    <div class="rail"><i></i></div>
+    <span class="tick" style="left:0%">Q−20</span><span class="tick" style="left:40%">Q−12</span><span class="tick" style="left:80%">Q−4</span><span class="tick" style="left:100%">failed</span>
+    <div class="grip" id="grip" role="slider" tabindex="0" aria-label="Quarter" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0" aria-valuetext="20 quarters before failure, reading 62, Stability">
+     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div>
+    <div class="hint" id="hint">drag through the quarters →</div>
+   </div>
+   <p class="hand" id="hand">Flagged here: 8 quarters before it failed.</p>
+  </div>
+  <div class="stamp" id="s1" style="--r:-6deg;right:34px;top:26px"><b>Failed</b>at the end of quarter 20</div>
+  <div class="stamp" id="s2" style="--r:4deg;border-color:var(--ink);color:var(--ink);right:250px;top:26px"><b>15%</b>of similar survivors flagged too · real test</div>
+  <p class="illus">A fictional bank, drawn to Explore’s published stage lines (healthy from 50, weak below 31) and a fictional band of similar banks. The 8 quarters and the 15% are from the real test further down.</p>
+ </div>
+ <p class="lede">Pulsus Explore is a free window on how whole sectors are holding up: <b>banks, credit unions, insurers, hospitals and government agencies</b>, read from the figures their regulators and governments publish. Every place gets one Organisational Health reading out of 100, a stage that says which way it is moving, and five years of history. No sign-up, and no names: Explore shows medians and counts, never an institution.</p>
+ <div class="cta"><a class="btn red" href="https://explore.pulsus.tech/">Open Explore →</a><a class="btn line" href="https://explore.pulsus.tech/methodology">How it’s calculated</a><button class="reset" id="replay" type="button">Replay the twenty quarters</button></div>
+
+<section class="sec" id="how"><p class="k">How it works</p><h2>One reading, <span>four steps.</span></h2>
+ <span class="patent"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>Patent pending</span>
+ <p class="intro">Organisational Health is momentum minus disorder: how strongly an organisation is moving, less how much it is coming apart. Follow the median US bank through the same fixed rules Explore runs on every bank, every quarter.</p>
+ <div class="journey">
+  <div class="jvis" id="jvis" data-s="1">
+   <div class="card">
+    <div class="sh"><span>Worked example</span><span>Each input at its US median · Sep 2026</span></div>
+    <div class="inr"><span class="nm">Growth<small>total assets, year</small></span><span class="sb"><i style="--w:46.8%"></i><em>0.468</em></span><span class="fig">3.54%</span></div>
+    <div class="inr"><span class="nm">Efficiency<small>cost to revenue</small></span><span class="sb"><i style="--w:70.8%"></i><em>0.708</em></span><span class="fig">61.54%</span></div>
+    <div class="inr"><span class="nm">Loan quality<small>noncurrent loans</small></span><span class="sb"><i style="--w:63.6%"></i><em>0.636</em></span><span class="fig">0.47%</span></div>
+    <div class="inr"><span class="nm">Capital<small>tier 1 leverage</small></span><span class="sb"><i style="--w:69.6%"></i><em>0.696</em></span><span class="fig">11.08%</span></div>
+    <div class="inr dis"><span class="nm">Complaints<small>per $1bn of assets</small></span><span class="sb"><i style="--w:52.4%"></i><em>0.524</em></span><span class="fig">4.86</span></div>
+    <div class="part cmb"><div class="eq">Momentum 0.627 · Disorder 0.524<br>100 × (½ × 0.627 + ½ × (1 − 0.524))</div>
+     <div class="res"><b>55</b><span>Organisational Health, out of 100</span></div>
+     <p class="why">No complaints data? Momentum alone: 63.</p></div>
+    <div class="part stg"><div class="ruler" aria-hidden="true"><u style="left:31%"><span>weak below 31</span></u><u style="left:50%"><span>healthy from 50</span></u><span class="ptr" style="left:55%"></span></div>
+     <p class="note2" style="margin:12px 0 0">On the healthy side of the line. The stage itself is read from a bank’s own four-quarter average and its direction.</p></div>
+    <p class="note2">A combination of medians, run through the formula: not a real bank. Complaints median across the 64 banks the CFPB publishes enough complaints for.</p>
+   </div>
+  </div>
+  <div class="jsteps">
+   <div class="js" data-s="1"><span class="n">01 · Read</span><h3>Published figures, nothing else.</h3><p>Every US bank files a call report with the FDIC each quarter. Explore reads four figures from it: growth in total assets, the efficiency ratio, noncurrent loans and the tier 1 leverage ratio. Where the CFPB publishes enough complaints about a bank, it reads those too. No news, no social media, no estimates.</p></div>
+   <div class="js" data-s="2"><span class="n">02 · Scaled</span><h3>One fixed ruler for every bank.</h3><p>Each figure is read against one fixed reference: its median and spread across every US bank-quarter from 2006 to 2014. That turns it into a reading from 0 to 1, so no single figure swamps the others, and a bank moves with its own figures, not with its peers that quarter.</p></div>
+   <div class="js" data-s="3"><span class="n">03 · Combined</span><h3>Momentum minus disorder.</h3><p>Momentum is the average of the four financial readings. Disorder is complaints relative to size. The two carry equal weight, and a bank with no complaints data is read on momentum alone. Staff engagement isn’t public, so momentum is built from financial throughput and soundness.</p></div>
+   <div class="js" data-s="4"><span class="n">04 · Staged</span><h3>Five stages, read over a year.</h3><p>Each bank’s stage comes from the four-quarter average of its readings: healthy from 50, weak below 31. A stage changes only when the reading moves clearly past a line, so one bad quarter does not move a bank. The same inputs always give the same answer.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="stages"><p class="k">Where US banks stand</p><h2>Five stages. <span>One direction of travel.</span></h2>
+ <p class="intro">A score says where an organisation is. A stage says which way it is moving. These are the <b>4,164 US banks</b> Explore reads, at September 2026. Counts only: no bank is named.</p>
+ <div class="three">
+  <div><div class="stabs" role="tablist" aria-label="Stage">
+    <button class="stab" role="tab" id="tab-0" aria-selected="true" aria-controls="spanel" data-i="0"><i style="background:var(--good)"></i>Growth</button>
+    <button class="stab" role="tab" id="tab-1" aria-selected="false" aria-controls="spanel" tabindex="-1" data-i="1"><i style="background:#5b7bc4"></i>Stability</button>
+    <button class="stab" role="tab" id="tab-2" aria-selected="false" aria-controls="spanel" tabindex="-1" data-i="2"><i style="background:var(--watch)"></i>Drift</button>
+    <button class="stab" role="tab" id="tab-3" aria-selected="false" aria-controls="spanel" tabindex="-1" data-i="3"><i style="background:var(--bad)"></i>Decay</button>
+    <button class="stab" role="tab" id="tab-4" aria-selected="false" aria-controls="spanel" tabindex="-1" data-i="4"><i style="background:#8a5cc4"></i>Renewal</button></div>
+   <div class="verdict" id="verdict"><span class="who"></span><p></p></div></div>
+  <div class="spanel" id="spanel" role="tabpanel" aria-labelledby="tab-0">
+   <div class="big"><b id="scount">216</b><span id="sshare">banks · 5% of US banks</span></div>
+   <div class="sbar" id="sbar" aria-hidden="true"></div>
+   <div class="skey" id="skey" aria-hidden="true"></div>
+   <p class="keep"><b>98%</b> of US banks (4,095 of 4,164) kept the same stage from June to September 2026. Stages are built to move only when something has really changed.</p>
+   <p class="note2">FDIC call reports, quarter ending September 2026, as Explore shows them.</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="tested"><p class="k">Tested on failures it had not seen</p><h2>Set on 2008–2014. <span>Tested on 2015–2026.</span></h2>
+ <p class="intro">The fixed reference, the stage lines and the flag level were set on US bank failures from 2008 to 2014 only. Then the score was run on the 45 US bank failures from 2015 to 2026 that it had never seen, each against up to 50 surviving banks of the same size in the same quarter.</p>
+ <div class="tgrid">
+  <div class="figs">
+   <div class="fig3"><b>89%</b><p>One quarter before it failed, a bank that failed read lower than a similar surviving bank 89% of the time. (38 of the 45 had a reading that quarter.)</p></div>
+   <div class="fig3"><b>8 quarters</b><p>The median run of quarters a failing bank was flagged, in a row, before it failed: two years of warning.</p></div>
+   <div class="fig3 r"><b>15%</b><p>About 15% of similar surviving banks were flagged too. A flag is a reason to look closer, not a verdict.</p></div>
+  </div>
+  <div class="pairs" id="pairs">
+   <h3>One hundred pairs, one quarter out.</h3>
+   <p class="note2" style="margin-top:6px">Each square is a bank that later failed, set beside a similar bank that survived.</p>
+   <div class="dots" id="dots" role="img" aria-label="89 of 100 squares filled: in 89 of every 100 pairs, the failing bank read lower one quarter before it failed."></div>
+   <div class="dkey" aria-hidden="true"><span><i class="f"></i>the failing bank read lower</span><span><i></i>it did not</span></div>
+   <p class="caveat">None of those 45 banks had complaints data, so the test reads momentum. A test on past failures says how the score has behaved, not how it will.</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="move"><p class="k">Watch it move</p><h2>Five years of US banks, <span>state by state.</span></h2>
+ <p class="intro">The median Organisational Health of the banks in each state, every quarter from September 2021 to September 2026. Press play, or drag the quarter, and see where pressure built and where it eased.</p>
+ <div class="mwrap" id="mwrap">
+  <div class="mh"><div class="q" id="mq">Sep 2026<small>quarter ending</small></div><div class="nat"><b id="mn">61</b><span>median US bank · <span id="mcount">4,164</span> banks</span></div></div>
+  <div class="tiles" id="tiles" role="list" aria-label="Median Organisational Health of US banks by state"></div>
+  <div class="mctl"><button class="play" id="mplay" type="button" aria-pressed="false">▶ Play five years</button><label for="mr">Quarter</label><input type="range" id="mr" min="0" max="20" step="1" value="20" aria-valuetext="September 2026"></div>
+  <div class="grad"><span>0</span><i></i><span>100</span><span>· one smooth scale, never sorted into bands</span></div>
+  <p class="note2">Medians from FDIC call reports. Places with fewer than 10 banks show only their count; 10 to 19 are drawn lighter and are not ranked. Counts are at September 2026. Puerto Rico is shown; other territories are left out here.</p>
+ </div>
+</section>
+
+<section class="sec" id="coverage"><p class="k">Every sector it can read</p><h2>Built for any organisation. <span>Proven on banks first.</span></h2>
+ <p class="intro">Momentum and disorder are not banking ideas. Every organisation has a side that is gaining or losing ground, and a side that is holding together or not. Explore reads each sector from what its regulators and governments publish. US banks come first because they publish both sides every quarter, and because bank failures are public and dated, which is what lets the method be tested. Where a sector publishes one side only, Explore reads that side, and says so.</p>
+ <div class="chips stabs" id="chips" role="group" aria-label="Filter by sector">
+  <button class="stab" type="button" aria-pressed="true" data-f="all">All</button><button class="stab" type="button" aria-pressed="false" data-f="banks">Banks</button><button class="stab" type="button" aria-pressed="false" data-f="cu">Credit unions</button><button class="stab" type="button" aria-pressed="false" data-f="ins">Insurers</button><button class="stab" type="button" aria-pressed="false" data-f="hosp">Hospitals</button><button class="stab" type="button" aria-pressed="false" data-f="gov">Government</button></div>
+ <div class="cov"><table>
+  <thead><tr><th scope="col">Sector · where</th><th scope="col" class="n" style="text-align:right">Read</th><th scope="col">Read on</th><th scope="col" class="hide-s">Published by</th><th scope="col" class="hide-s">Latest</th></tr></thead>
+  <tbody id="covb">
+   <tr data-s="banks"><td>Banks · United States</td><td class="n">4,164</td><td><span class="side2 both">Momentum and disorder</span></td><td class="hide-s">FDIC call reports; CFPB complaints</td><td class="hide-s">Sep 2026</td></tr>
+   <tr data-s="banks"><td>Banks · Europe’s largest</td><td class="n">105</td><td><span class="side2">Financial side</span></td><td class="hide-s">European Banking Authority</td><td class="hide-s">Jun 2025</td></tr>
+   <tr data-s="banks"><td>Banks · Brazil</td><td class="n">130</td><td><span class="side2">Financial side</span></td><td class="hide-s">Banco Central do Brasil</td><td class="hide-s">Jun 2026</td></tr>
+   <tr data-s="banks"><td>Banks · Colombia</td><td class="n">30</td><td><span class="side2">Financial side</span></td><td class="hide-s">Superintendencia Financiera de Colombia</td><td class="hide-s">Jun 2026</td></tr>
+   <tr data-s="cu"><td>Credit unions · United States</td><td class="n">4,219</td><td><span class="side2">Financial side</span></td><td class="hide-s">NCUA call reports</td><td class="hide-s">Jun 2026</td></tr>
+   <tr data-s="cu"><td>Credit co-operatives · Brazil</td><td class="n">710</td><td><span class="side2">Financial side</span></td><td class="hide-s">Banco Central do Brasil</td><td class="hide-s">Jun 2026</td></tr>
+   <tr data-s="ins"><td>Insurers · Canada<small>federally regulated</small></td><td class="n">82</td><td><span class="side2">Financial side</span></td><td class="hide-s">OSFI, via the Open Government Portal</td><td class="hide-s">Sep 2026</td></tr>
+   <tr data-s="ins"><td>Insurers · Colombia</td><td class="n">44</td><td><span class="side2">Financial side</span></td><td class="hide-s">Superintendencia Financiera de Colombia</td><td class="hide-s">Jun 2026</td></tr>
+   <tr data-s="ins"><td>Insurers · Europe<small>country totals, not firms</small></td><td class="n">30 countries</td><td><span class="side2">Financial side</span></td><td class="hide-s">EIOPA insurance statistics</td><td class="hide-s">Jun 2026</td></tr>
+   <tr data-s="hosp"><td>Hospitals · United States</td><td class="n">3,896</td><td><span class="side2">Financial side</span></td><td class="hide-s">CMS (Medicare cost reports)</td><td class="hide-s">Dec 2024</td></tr>
+   <tr data-s="gov"><td>Federal agencies · United States</td><td class="n">104</td><td><span class="side2">Operational side</span></td><td class="hide-s">USAspending.gov and FOIA.gov</td><td class="hide-s">Sep 2025</td></tr>
+   <tr data-s="gov"><td>Central government bodies · United Kingdom</td><td class="n">39</td><td><span class="side2">Operational side</span></td><td class="hide-s">Cabinet Office FOI statistics</td><td class="hide-s">Dec 2025</td></tr>
+   <tr data-s="banks cu ins"><td>Complaints · US banks and credit unions, UK banks and insurers<small>Operational Health, shown beside the headline</small></td><td class="n">US and UK</td><td><span class="side2">Operational side</span></td><td class="hide-s">CFPB; Financial Conduct Authority</td><td class="hide-s">Sep 2026</td></tr>
+  </tbody></table></div>
+ <p class="attr">Every score and median is calculated by Pulsus from published data; none is an official rating, and no publisher endorses them. Pulsus is not affiliated with the FDIC or the CFPB. Contains public sector information licensed under the Open Government Licence v3.0 (FCA complaints data; UK Cabinet Office statistics). Contains information licensed under the Open Government Licence – Canada. Contains information from Banco Central do Brasil (IF.data), made available under the Open Database License (ODbL). Source: EIOPA, European Insurance and Occupational Pensions Authority. Every source, licence and rule is listed in full on <a href="https://explore.pulsus.tech/methodology">Explore’s methodology page</a>.</p>
+</section>
+
+<section class="pband" aria-labelledby="pband-h"><div><p class="k">Free to use</p><h2 id="pband-h">Explore shows your sector. <span>Pulsus Platform shows you.</span></h2><p>Explore shows medians and counts for places and sectors, and never names an institution. Named, institution-level detail is on Pulsus Platform, for its paying members, where the same rules also run on your own organisation’s data.</p></div><div class="pbcta"><a class="btn red" href="https://explore.pulsus.tech/">Open Explore →</a><a class="btn line" href="https://explore.pulsus.tech/methodology">How it’s calculated</a><a class="btn line" href="https://executive.pulsus.tech/signup?product=platform">Start a 14-day trial</a></div></section>
+ <section class="suite" aria-labelledby="suite-h">
+  <div><p class="k">Part of the Pulsus Intelligence Suite</p>
+   <h2 id="suite-h">Your sector’s health first. <span>Then your own.</span></h2>
+   <p>Explore is the free front door to Pulsus. Connect your organisation to Pulsus Platform, and the applications you run, from cash to risk to people, feed your own Organisational Health, read beside your sector’s.</p>
+   <a class="more" href="https://about.pulsus.tech/">Explore the suite →</a></div>
+  <ul class="flow"><li class="hl2">Pulsus Explore · public data, every sector</li><li class="arr" aria-hidden="true">↓</li><li>Pulsus Platform · your organisation’s health</li><li class="arr" aria-hidden="true">↓</li><li>Diagnosis · treatment · recovery</li></ul>
+ </section>
+</main>
+
+<footer class="suitefoot"><div class="wrap">
+ <div class="sf"><div><a href="https://about.pulsus.tech/" style="text-decoration:none"><span class="sfw">PULS<span class="u">U</span>S<small>INTELLIGENCE SUITE</small></span></a>
+  <p style="margin-top:16px;max-width:320px">Applications for financial, public and commercial organisations, each on its own or together.</p></div>
+  <div class="cols"><div><b>Free</b><a href="/" aria-current="page" style="color:#fff">Pulsus Explore</a><a href="https://explore.pulsus.tech/methodology">Methodology</a></div>
+   <div><b>Treasury &amp; payments</b><a href="https://aboutcash.pulsus.tech/">Pulsus Cash</a><a href="https://aboutrecon.pulsus.tech/">Pulsus Recon</a><a href="https://aboutconnect.pulsus.tech/">Pulsus Connect</a></div>
+   <div><b>Risk &amp; governance</b><a href="https://aboutrisk.pulsus.tech/">Pulsus Risk</a><a href="https://aboutquality.pulsus.tech/">Pulsus Quality</a><a href="https://abouttech.pulsus.tech/">Pulsus Tech</a><a href="https://aboutaccord.pulsus.tech/">Pulsus Accord</a></div>
+   <div><b>Customer &amp; performance</b><a href="https://aboutcommunique.pulsus.tech/">Pulsus Communiqué</a><a href="https://aboutcx.pulsus.tech/">Pulsus CX</a><a href="https://aboutpanorama.pulsus.tech/">Pulsus Panorama</a><a href="https://abouttalent.pulsus.tech/">Pulsus Talent</a></div></div></div>
+ <div class="legal"><span>Pulsus Explore · Part of the Pulsus Intelligence Suite<br>A product of Tumblehill Labs, a product studio of Tumblehill Holdings LLC.</span><span><a href="https://about.pulsus.tech/">Pulsus Intelligence Suite</a> · <a href="https://executive.pulsus.tech/legal/privacy">Privacy</a> · <a href="https://executive.pulsus.tech/legal/terms">Terms</a> · <a href="https://about.pulsus.tech/privacy/">Website privacy</a> · <a href="https://about.pulsus.tech/trust/">Trust Center</a> · <a href="https://about.pulsus.tech/status/">Status</a> · <a href="mailto:support@pulsus.tech?subject=Pulsus%20Explore">Support</a></span></div>
+</div></footer>
+<script>
+const ORG={"P":["2021-09","2021-12","2022-03","2022-06","2022-09","2022-12","2023-03","2023-06","2023-09","2023-12","2024-03","2024-06","2024-09","2024-12","2025-03","2025-06","2025-09","2025-12","2026-03","2026-06","2026-09"],"US":[63,63,58,58,58,57,57,58,57,58,56,57,58,57,58,59,60,60,60,61,61],"n":4164,"S":{"AK":{"n":5},"AL":{"n":91,"m":[65,65,60,60,58,57,59,59,61,62,61,61,62,59,62,61,63,62,61,61,60]},"AR":{"n":78,"m":[66,65,62,63,64,61,61,60,62,60,59,59,61,60,60,64,61,63,61,62,62]},"AZ":{"n":8},"CA":{"n":108,"m":[68,69,66,66,65,63,64,64,63,64,62,61,63,63,63,65,64,64,65,65,65]},"CO":{"n":63,"m":[66,64,58,59,61,58,57,60,54,56,53,55,56,55,54,58,59,59,60,63,58]},"CT":{"n":26,"m":[58,59,55,52,54,54,54,52,52,51,48,49,48,48,53,54,53,55,58,56,56]},"DC":{"n":4},"DE":{"n":16,"m":[57,57,59,61,61,59,55,56,56,57,54,54,52,54,55,55,55,52,53,52,53]},"FL":{"n":74,"m":[60,61,58,58,58,54,56,56,55,56,54,55,57,58,59,60,61,61,60,60,59]},"FM":{"n":1},"GA":{"n":121,"m":[66,65,62,62,62,59,58,59,61,60,62,63,66,66,66,67,66,67,66,66,66]},"GU":{"n":2},"HI":{"n":6},"IA":{"n":225,"m":[67,66,60,61,61,62,60,60,59,58,58,57,59,57,60,60,61,61,62,63,62]},"ID":{"n":10,"m":[66,66,63,54,60,57,57,58,56,61,58,60,62,64,66,69,61,70,70,66,68]},"IL":{"n":321,"m":[61,59,54,54,55,54,53,54,55,56,53,54,56,54,56,57,57,58,58,59,58]},"IN":{"n":86,"m":[64,64,60,61,57,57,55,56,55,56,54,55,54,52,54,55,57,58,59,59,59]},"KS":{"n":183,"m":[63,62,57,58,58,55,56,58,57,58,58,59,59,58,60,61,61,61,63,65,64]},"KY":{"n":119,"m":[65,63,58,58,60,58,58,59,59,60,57,58,59,57,59,61,61,62,61,61,60]},"LA":{"n":103,"m":[61,60,55,57,58,55,57,56,57,58,54,56,55,54,55,55,56,57,57,59,60]},"MA":{"n":89,"m":[58,58,56,56,58,58,57,56,56,52,49,49,50,49,50,51,51,52,53,53,52]},"MD":{"n":27,"m":[61,59,53,52,57,57,57,57,58,57,58,58,57,56,55,56,54,56,56,61,60]},"ME":{"n":22,"m":[63,64,59,60,61,60,60,60,58,56,53,53,53,54,55,55,56,59,57,59,60]},"MI":{"n":71,"m":[63,63,56,52,52,51,51,52,54,52,54,53,52,52,53,56,57,57,58,57,57]},"MN":{"n":220,"m":[63,62,54,55,55,55,53,55,54,55,54,53,55,51,55,54,54,57,57,58,58]},"MO":{"n":190,"m":[66,66,60,59,60,59,58,60,61,60,58,61,62,61,62,62,62,63,62,62,62]},"MS":{"n":57,"m":[64,63,57,60,59,55,56,57,61,62,56,57,58,58,58,60,59,59,60,61,63]},"MT":{"n":35,"m":[65,63,61,60,59,55,53,54,55,55,53,55,54,57,60,58,60,60,61,62,61]},"NC":{"n":38,"m":[63,62,58,57,58,59,57,56,57,60,56,60,59,58,58,57,56,58,58,60,58]},"ND":{"n":60,"m":[63,63,55,57,55,56,55,57,57,57,55,57,58,57,59,60,60,62,57,59,62]},"NE":{"n":138,"m":[66,66,60,61,64,62,57,59,61,61,60,61,63,60,63,62,62,63,63,64,66]},"NH":{"n":16,"m":[63,63,62,62,64,64,61,58,54,51,51,50,52,50,55,54,53,59,59,55,53]},"NJ":{"n":46,"m":[61,61,60,59,58,58,59,57,60,57,51,51,53,51,53,54,55,56,56,59,59]},"NM":{"n":29,"m":[63,63,60,62,63,61,60,59,57,62,61,59,61,58,58,60,62,63,62,63,62]},"NV":{"n":14,"m":[71,65,67,67,68,65,64,65,61,62,58,61,65,63,66,67,65,68,66,67,64]},"NY":{"n":104,"m":[58,59,55,54,54,56,55,54,54,53,51,51,53,52,52,55,55,56,56,57,57]},"OH":{"n":152,"m":[60,58,54,54,53,55,54,54,54,55,53,53,56,53,54,56,56,56,56,56,57]},"OK":{"n":169,"m":[62,61,56,57,57,57,57,58,57,58,57,58,60,56,57,58,59,59,59,59,58]},"OR":{"n":12,"m":[68,68,61,58,60,56,53,53,53,54,56,58,58,60,60,58,60,58,59,60,58]},"PA":{"n":109,"m":[63,61,58,57,56,57,56,56,56,56,53,54,55,54,56,57,57,58,59,60,59]},"PR":{"n":3},"RI":{"n":5},"SC":{"n":44,"m":[63,63,61,59,56,54,59,59,58,56,55,57,59,59,59,60,59,61,63,63,62]},"SD":{"n":56,"m":[67,66,61,60,61,61,57,59,58,59,61,60,60,55,60,60,60,63,63,65,64]},"TN":{"n":109,"m":[66,65,62,62,61,61,59,61,61,60,57,59,60,60,61,62,62,61,63,62,60]},"TX":{"n":342,"m":[64,65,62,62,62,59,59,60,59,60,60,60,62,61,62,62,63,64,64,64,63]},"UT":{"n":43,"m":[66,69,66,66,68,65,65,69,69,66,65,66,65,65,68,68,65,66,64,66,66]},"VA":{"n":56,"m":[62,62,58,59,60,59,61,59,58,59,54,56,59,57,60,61,59,63,63,65,63]},"VI":{"n":1},"VT":{"n":11,"m":[56,54,47,47,48,47,47,50,48,48,48,46,50,51,51,52,50,52,53,54,54]},"WA":{"n":29,"m":[62,62,55,55,58,57,54,59,55,54,51,54,55,55,55,55,54,56,57,57,58]},"WI":{"n":153,"m":[66,66,60,59,57,56,56,59,58,59,58,58,59,57,59,60,60,61,60,62,62]},"WV":{"n":40,"m":[61,59,56,55,54,53,56,57,55,54,51,52,52,52,55,55,59,60,58,60,60]},"WY":{"n":24,"m":[64,62,59,58,58,56,54,53,54,55,53,55,56,56,59,56,59,61,62,64,63]}}};
+(function(){
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ /* ── hero: a fictional bank, twenty quarters to failure ── */
+ const PRE=[62,61,63], R=[62,63,61,62,60,59,58,55,53,50,47,44,41,38,35,31,28,25,21,18], N=20;
+ const HEALTHY=50, WEAK=31, BUF=2;
+ const all=PRE.concat(R), AVG=R.map((_,i)=>all.slice(i,i+4).reduce((a,b)=>a+b,0)/4);
+ const ST=[]; {let s='Stability';AVG.forEach(a=>{if(s==='Stability'&&a<HEALTHY-BUF)s='Drift';else if(s==='Drift'&&a<WEAK-BUF)s='Decay';ST.push(s);});}
+ const FLAG0=ST.indexOf('Drift'), DECAY0=ST.indexOf('Decay');
+ const SC={Stability:'#5b7bc4',Drift:'#d99a12',Decay:'#e23a5a'};
+ const stage=document.getElementById('stage'),svg=document.getElementById('chart'),grip=document.getElementById('grip'),track=document.getElementById('track');
+ let t=0,played=false,stamped=[false,false],lastLog=-1,G=null;
+ const q=i=>i>=N?'Failed':'Q−'+(N-i);
+ const say=i=>i>=N?'the bank failed':(N-i)+(N-i===1?' quarter':' quarters')+' before it failed';
+ const EV=[[0,'<b>Q−20</b> Stability · reading 62'],[9,'<b>Q−11</b> Reading 50 · on the healthy line'],[FLAG0,'<b>Q−'+(N-FLAG0)+'</b> Drift · flagged'],[15,'<b>Q−5</b> Reading 31 · on the weak line'],[DECAY0,'<b>Q−'+(N-DECAY0)+'</b> Decay'],[N,'<b>Failed</b> · flagged for the last 8 quarters']];
+ function draw(){
+  const W=svg.clientWidth,H=svg.clientHeight; if(!W||!H)return;
+  const L=34,Rt=6,T=10,B=18, x=i=>L+(W-L-Rt)*i/N, y=v=>T+(H-T-B)*(1-v/100);
+  G={x,y,W,H};
+  const pts=R.map((v,i)=>x(i)+','+y(v)).join(' '), apts=AVG.map((v,i)=>x(i)+','+y(v)).join(' ');
+  let h=`<defs><clipPath id="cp"><rect id="cpr" x="0" y="0" width="0" height="${H}"/></clipPath></defs>`;
+  h+=`<rect x="${x(FLAG0)}" y="${T}" width="${x(N)-x(FLAG0)}" height="${H-T-B}" fill="#fdf1f3"/>`;
+  h+=`<rect x="${L}" y="${y(68)}" width="${W-L-Rt}" height="${y(54)-y(68)}" fill="#e6ebe3"/><text x="${L+6}" y="${y(68)-6}">similar surviving banks, middle half</text>`;
+  [0,25,50,75,100].forEach(v=>{h+=`<text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}</text>`;});
+  h+=`<line x1="${L}" x2="${W-Rt}" y1="${y(HEALTHY)}" y2="${y(HEALTHY)}" stroke="#0b1f4d" stroke-width="1.5" stroke-dasharray="6 5"/><text class="lab" x="${W-Rt}" y="${y(HEALTHY)-6}" text-anchor="end">healthy from 50</text>`;
+  h+=`<line x1="${L}" x2="${W-Rt}" y1="${y(WEAK)}" y2="${y(WEAK)}" stroke="#c8102e" stroke-width="1.5" stroke-dasharray="6 5"/><text class="lab r" x="${W-Rt}" y="${y(WEAK)+16}" text-anchor="end">weak below 31</text>`;
+  h+=`<line x1="${x(N)}" x2="${x(N)}" y1="${T}" y2="${H-B}" stroke="#c8102e" stroke-width="2"/>`;
+  h+=`<g clip-path="url(#cp)"><polyline points="${apts}" fill="none" stroke="#5f6372" stroke-width="2" stroke-dasharray="3 4"/><polyline points="${pts}" fill="none" stroke="#0b1f4d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
+  R.forEach((v,i)=>{h+=`<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="${SC[ST[i]]}"/>`;});
+  h+=`</g><circle id="now" r="8" fill="#fff" stroke="#0b1f4d" stroke-width="3"/>`;
+  h+=`<text x="${L}" y="${H-2}">reading ● and four-quarter average ┄</text>`;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.innerHTML=h;
+  const hand=document.getElementById('hand'), tk=document.getElementById('tank');
+  if(innerWidth>760){hand.style.left=Math.min(x(FLAG0)+18+svg.offsetLeft, tk.clientWidth-240)+'px';hand.style.top=(svg.offsetTop+y(R[FLAG0])-84)+'px';}else{hand.style.left='';hand.style.top='';}
+  render();
+ }
+ function render(){
+  const i=Math.min(N,Math.floor(t+1e-6)), xx=t/N*100;
+  track.style.setProperty('--x',xx+'%'); track.querySelector('.rail i').style.width=xx+'%';
+  track.style.setProperty('--hint',t>0.2?0:1);
+  if(G){const r=document.getElementById('cpr'); if(r)r.setAttribute('width',G.x(Math.min(t,N-1))+6);
+   const now=document.getElementById('now'),k=Math.min(t,N-1),i0=Math.floor(k),f=k-i0,v=R[i0]+(i0+1<N?(R[i0+1]-R[i0])*f:0);
+   if(now){now.setAttribute('cx',G.x(k));now.setAttribute('cy',G.y(v));now.style.opacity=t>=N?0:1;}}
+  document.getElementById('qlab').textContent=q(i); document.getElementById('qsay').textContent=say(i);
+  const ii=Math.min(i,N-1), s=i>=N?'Failed':ST[ii];
+  document.getElementById('rd').textContent=i>=N?'—':R[ii];
+  document.getElementById('ra').textContent=i>=N?'—':AVG[ii].toFixed(1);
+  const rs=document.getElementById('rs'),c=s==='Failed'?'#c8102e':SC[s]; rs.querySelector('i').style.background=c; rs.style.borderColor=c; rs.style.background=c+'1f'; rs.querySelector('span').textContent=s;
+  const fl=i>=FLAG0?(i>=N?'flagged 8 quarters ahead':'flagged · '+(i-FLAG0+1)+(i-FLAG0===0?' quarter':' quarters')):'none';
+  document.getElementById('rf').textContent=fl;
+  const done=EV.filter(e=>i>=e[0]).length; if(done!==lastLog){lastLog=done;document.getElementById('log').innerHTML=EV.slice(Math.max(0,done-3),done).map(e=>`<li>${e[1]}</li>`).join('');}
+  const hand=document.getElementById('hand'),kk=Math.max(0,Math.min(1,(t-FLAG0)/1.5)); hand.style.setProperty('--w',kk*100+'%'); hand.style.setProperty('--o',t>=FLAG0?1:0);
+  [[N,'s1'],[N,'s2']].forEach(([at,id],j)=>{const on=t>=at-1e-6;const el=document.getElementById(id);
+   if(on&&!stamped[j]){stamped[j]=true;setTimeout(()=>{el.classList.add('on');if(j===0){const bt=document.getElementById('beat');bt.classList.remove('pulse');void bt.offsetWidth;bt.classList.add('pulse');if(!reduce){stage.classList.remove('shake');void stage.offsetWidth;stage.classList.add('shake');}}},j*450);}
+   if(!on&&stamped[j]){stamped[j]=false;el.classList.remove('on');}});
+  grip.setAttribute('aria-valuenow',i); grip.setAttribute('aria-valuetext',i>=N?'The bank failed; it was flagged for the last 8 quarters':say(i)+', reading '+R[ii]+', '+s+(i>=FLAG0?', flagged':''));
+ }
+ function set(v){t=Math.max(0,Math.min(N,v));render();}
+ let drag=false,raf;
+ function fromX(cx){const r=track.getBoundingClientRect();set((cx-r.left)/r.width*N);}
+ grip.addEventListener('pointerdown',e=>{drag=true;grip.setPointerCapture(e.pointerId);stop();});
+ grip.addEventListener('pointermove',e=>{if(drag)fromX(e.clientX);});
+ grip.addEventListener('pointerup',()=>{drag=false;set(Math.round(t));});
+ track.addEventListener('click',e=>{if(grip.contains(e.target))return;stop();fromX(e.clientX);set(Math.round(t));});
+ grip.addEventListener('keydown',e=>{const k=e.key;let d=0;if(k==='ArrowRight'||k==='ArrowUp')d=1;if(k==='ArrowLeft'||k==='ArrowDown')d=-1;if(k==='PageUp')d=4;if(k==='PageDown')d=-4;
+  if(k==='Home'){e.preventDefault();stop();return set(0);}if(k==='End'){e.preventDefault();stop();return set(N);}if(d){e.preventDefault();stop();set(Math.round(t)+d);}});
+ function play(){stop();if(reduce){set(N);return;}const t0=performance.now(),D=7000;
+  const tick=n=>{const k=Math.min(1,(n-t0)/D);set(N*(k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2));if(k<1)raf=requestAnimationFrame(tick);};raf=requestAnimationFrame(tick);}
+ function stop(){cancelAnimationFrame(raf);}
+ document.getElementById('replay').addEventListener('click',()=>{set(0);play();});
+ addEventListener('resize',draw);
+ (document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{draw();const io=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!played){played=true;setTimeout(play,500);io.disconnect();}},{threshold:.4});io.observe(stage);});
+ draw();
+
+ /* ── 1. one reading, four steps ── */
+ const jv=document.getElementById('jvis'), steps=[...document.querySelectorAll('.js')];
+ const jo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){steps.forEach(x=>x.classList.toggle('on',x===e.target));jv.dataset.s=e.target.dataset.s;}}),{rootMargin:innerWidth<=860?'-62% 0px -28% 0px':'-45% 0px -45% 0px'});
+ steps.forEach(s=>jo.observe(s)); steps[0].classList.add('on');
+
+ /* ── 2. five stages (US banks, Sep 2026, Explore's own counts) ── */
+ const S=[['Growth',216,'#17a86b','getting stronger','The reading is healthy and climbing. Few banks are here at any one time.'],
+  ['Stability',3780,'#5b7bc4','holding its level','Healthy and holding. This is where most banks are, most of the time, and where a sector should be.'],
+  ['Drift',71,'#d99a12','slipping','The reading is sliding. Drift raises a flag: it is where the failed banks in the test were first caught.'],
+  ['Decay',87,'#e23a5a','under strain','Weak and under strain. A bank in Decay is flagged, and stays flagged until its reading clearly recovers.'],
+  ['Renewal',10,'#8a5cc4','recovering after a weak spell','Coming back from a weak spell. Rare, and worth watching: a recovery has to hold before it becomes Stability.']];
+ const TOT=4164, pct=n=>{const p=100*n/TOT;return p<1?'under 1%':Math.round(p)+'%';};
+ const sbar=document.getElementById('sbar'), skey=document.getElementById('skey');
+ sbar.innerHTML=S.map(s=>`<i style="flex-grow:${s[1]};background:${s[2]}"></i>`).join('');
+ skey.innerHTML=S.map(s=>`<span><i style="background:${s[2]}"></i>${s[0]} ${s[1].toLocaleString('en-US')}</span>`).join('');
+ const tabs=[...document.querySelectorAll('[role=tab]')], vd=document.getElementById('verdict'), sp=document.getElementById('spanel');
+ function pick(j,focus){tabs.forEach((b,k)=>{b.setAttribute('aria-selected',k===j);b.tabIndex=k===j?0:-1;});if(focus)tabs[j].focus();
+  const s=S[j];vd.querySelector('.who').textContent=s[0]+' · '+s[3];vd.querySelector('p').textContent=s[4];vd.style.borderLeftColor=s[2];
+  document.getElementById('scount').textContent=s[1].toLocaleString('en-US');document.getElementById('sshare').textContent='banks · '+pct(s[1])+' of US banks';
+  [...sbar.children].forEach((x,k)=>x.classList.toggle('on',k===j));sp.setAttribute('aria-labelledby',tabs[j].id);}
+ tabs.forEach((b,j)=>{b.addEventListener('click',()=>pick(j));b.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();pick((j+d+tabs.length)%tabs.length,true);}});});
+ pick(0);
+
+ /* ── 3. one hundred pairs ── */
+ const dots=document.getElementById('dots'); dots.innerHTML='<i></i>'.repeat(100); const di=[...dots.children];
+ function fill(){di.forEach((d,k)=>{if(k<89){if(reduce)d.classList.add('f');else setTimeout(()=>d.classList.add('f'),k*18);}});}
+ const po=new IntersectionObserver(es=>{if(es[0].isIntersecting){fill();po.disconnect();}},{threshold:.35}); po.observe(document.getElementById('pairs'));
+
+ /* ── 4. watch it move: real medians, FDIC call reports via Explore ── */
+ const GRID={AK:[0,0],ME:[0,10],WI:[1,5],VT:[1,9],NH:[1,10],WA:[2,0],ID:[2,1],MT:[2,2],ND:[2,3],MN:[2,4],IL:[2,5],MI:[2,6],NY:[2,8],MA:[2,9],OR:[3,0],NV:[3,1],WY:[3,2],SD:[3,3],IA:[3,4],IN:[3,5],OH:[3,6],PA:[3,7],NJ:[3,8],CT:[3,9],RI:[3,10],CA:[4,0],UT:[4,1],CO:[4,2],NE:[4,3],MO:[4,4],KY:[4,5],WV:[4,6],VA:[4,7],MD:[4,8],DE:[4,9],AZ:[5,1],NM:[5,2],KS:[5,3],AR:[5,4],TN:[5,5],NC:[5,6],SC:[5,7],DC:[5,8],OK:[6,3],LA:[6,4],MS:[6,5],AL:[6,6],GA:[6,7],HI:[7,0],TX:[7,3],FL:[7,8],PR:[7,10]};
+ const tiles=document.getElementById('tiles'), mr=document.getElementById('mr'), MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+ const per=p=>MON[+p.slice(5)-1]+' '+p.slice(0,4), LONG=p=>['January','February','March','April','May','June','July','August','September','October','November','December'][+p.slice(5)-1]+' '+p.slice(0,4);
+ const shade=v=>{const x=Math.max(0,Math.min(100,v));return x<=50?`color-mix(in oklab, var(--watch) ${x*2}%, var(--bad))`:`color-mix(in oklab, var(--good) ${(x-50)*2}%, var(--watch))`;};
+ const cells={};
+ Object.entries(GRID).forEach(([k,[r,c]])=>{const d=ORG.S[k];if(!d)return;const el=document.createElement('div');el.setAttribute('role','listitem');el.className='tile'+(d.m?'':' few')+(d.m&&d.n<20?' lim':'');el.style.gridRow=r+1;el.style.gridColumn=c+1;el.innerHTML=`<span aria-hidden="true">${k}</span><small aria-hidden="true"></small>`;tiles.appendChild(el);cells[k]=el;});
+ function show(j){const p=ORG.P[j];document.getElementById('mq').firstChild.textContent=per(p);document.getElementById('mn').textContent=ORG.US[j];
+  mr.setAttribute('aria-valuetext',LONG(p)+', median US bank '+ORG.US[j]);
+  Object.entries(cells).forEach(([k,el])=>{const d=ORG.S[k];if(!d.m){el.querySelector('small').textContent=d.n+(d.n===1?' bank':' banks');el.setAttribute('aria-label',k+': '+d.n+' banks, too few for a median');return;}
+   const v=d.m[j];el.style.setProperty('--c',shade(v));el.querySelector('small').textContent=v;el.setAttribute('aria-label',k+': median '+v+(d.n<20?', limited sample':''));});}
+ mr.addEventListener('input',()=>{stopM();show(+mr.value);});
+ const mp=document.getElementById('mplay'); let mt=null;
+ function stopM(){if(mt){clearInterval(mt);mt=null;mp.textContent='▶ Play five years';mp.setAttribute('aria-pressed','false');}}
+ mp.addEventListener('click',()=>{if(mt){stopM();return;}let j=+mr.value>=20?0:+mr.value;mr.value=j;show(j);mp.textContent='❚❚ Pause';mp.setAttribute('aria-pressed','true');
+  mt=setInterval(()=>{j++;if(j>20){stopM();return;}mr.value=j;show(j);},reduce?900:650);});
+ show(20);
+
+ /* ── 5. coverage filter ── */
+ const chips=[...document.querySelectorAll('#chips .stab')], rows=[...document.querySelectorAll('#covb tr')];
+ chips.forEach(b=>b.addEventListener('click',()=>{chips.forEach(x=>x.setAttribute('aria-pressed',x===b));const f=b.dataset.f;rows.forEach(r=>r.hidden=!(f==='all'||r.dataset.s.split(' ').includes(f)));}));
+})();
+</script>
+<script>
+(function(){
+ const h=document.querySelector('header'),b=h&&h.querySelector('.mtoggle');if(!b)return;
+ const nav=h.querySelector('nav'),sign=h.querySelector('.btn.line');
+ const m=document.createElement('div');m.id='mnav';m.className='mnav';m.hidden=true;const w=document.createElement('div');w.className='wrap';m.appendChild(w);
+ if(nav)nav.querySelectorAll('a').forEach(a=>{const c=a.cloneNode(true);w.appendChild(c);});
+ if(sign){const c=sign.cloneNode(true);c.className='msign';w.appendChild(c);}
+ const bar=document.getElementById('beat');(bar||h).after(m);
+ const hidden=el=>!el||getComputedStyle(el).display==='none';
+ function fit(){const need=(nav&&hidden(nav))||(sign&&hidden(sign));h.classList.toggle('has-m',!!need);if(!need)close();}
+ function open(){m.hidden=false;b.setAttribute('aria-expanded','true');const f=w.querySelector('a');f&&f.focus();}
+ function close(){m.hidden=true;b.setAttribute('aria-expanded','false');}
+ b.addEventListener('click',()=>m.hidden?open():close());
+ w.addEventListener('click',e=>{if(e.target.closest('a'))close();});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden){close();b.focus();}});
+ document.addEventListener('click',e=>{if(!m.hidden&&!m.contains(e.target)&&!b.contains(e.target))close();});
+ addEventListener('resize',fit);fit();
+})();
+</script>
+  <!-- Visit counter (no cookies; no IP address is kept) -->
+  <script>/* Pulsus visit counter (executive.pulsus.tech/t.js). Not loaded if Analytics was turned off in the Privacy & Trust panel: cookie pz_analytics=off, see privacy-widget.js. */(function(d){if(/(?:^|;\s*)pz_analytics=off(?:;|$)/.test(d.cookie))return;var s=d.createElement("script");s.src="https://executive.pulsus.tech/t.js";s.async=true;d.head.appendChild(s)})(document);</script>
+</body></html>
