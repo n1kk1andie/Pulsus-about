@@ -1474,6 +1474,16 @@
       "destination": "/seo/aboutexplore/llms.txt"
     },
     {
+      "source": "/llms-full.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutexplore.pulsus.tech"
+        }
+      ],
+      "destination": "/seo/aboutexplore/llms-full.txt"
+    },
+    {
       "source": "/llms.txt",
       "has": [
         {

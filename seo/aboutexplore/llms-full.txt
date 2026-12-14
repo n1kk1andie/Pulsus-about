@@ -1,0 +1,281 @@
+# Pulsus Explore
+
+> Free, public organisational health for banks, credit unions, insurers, hospitals and government agencies, read from the figures their regulators and governments publish. By sector, country and US state, with five years of history. No sign-up, and no institution is named.
+
+This is the official website of Pulsus Explore: https://aboutexplore.pulsus.tech/
+The app itself is at https://explore.pulsus.tech/, with its methodology, sources and licences at https://explore.pulsus.tech/methodology
+How it compares with survey-based organisational health models: https://aboutexplore.pulsus.tech/compare/
+Pulsus Explore is part of the Pulsus Intelligence Suite (https://about.pulsus.tech/), made by Tumblehill Labs, a product studio of Tumblehill Holdings LLC. Founder: Nicola Anderson.
+
+## What it is
+
+Every sector, country and US state gets one Organisational Health™ reading out of 100, a stage that says which way it is moving, and five years of history. Explore shows medians and counts, never a named institution; named detail is on Pulsus Platform for its paying members. Organisational Health is patent pending.
+
+## Three views
+
+- Organisational Health: the headline. Momentum on the financial side read against disorder on the operational side, on one fixed ruler for every organisation and every quarter.
+- Financial Health: the financial side on its own. For US banks: growth in total assets, the efficiency ratio, noncurrent loans and the tier 1 leverage ratio, from FDIC call reports.
+- Operational Health: the operational side on its own, such as complaints relative to size (CFPB in the US, the Financial Conduct Authority in the UK), or freedom-of-information handling for government bodies.
+
+## Five stages
+
+- Growth: getting stronger.
+- Stability: holding its level.
+- Renewal: recovering after a weak spell.
+- Drift: slipping.
+- Decay: under strain.
+A stage is read from a four-quarter average, so one bad quarter does not move it.
+
+## Tested
+
+Set on US bank failures from 2008 to 2014, then run on the 45 US bank failures from 2015 to 2026 it had never seen: one quarter before failure, a failing bank read lower than a similar surviving bank 89% of the time; failing banks were flagged for a median of 8 quarters; about 15% of similar surviving banks were flagged too. A test on past failures says how the score has behaved, not how it will.
+
+## Coverage
+
+- Banks, United States: momentum and disorder (FDIC call reports; CFPB complaints).
+- Banks, Europe's largest: financial side (European Banking Authority).
+- Banks, Brazil; credit co-operatives, Brazil: financial side (Banco Central do Brasil).
+- Banks and insurers, Colombia: financial side (Superintendencia Financiera de Colombia).
+- Credit unions, United States: financial side (NCUA call reports).
+- Insurers, Canada federally regulated: financial side (OSFI, via the Open Government Portal).
+- Insurers, Europe country totals: financial side (EIOPA insurance statistics).
+- Hospitals, United States: financial side (CMS Medicare cost reports).
+- Federal agencies, United States: operational side (USAspending.gov and FOIA.gov).
+- Central government bodies, United Kingdom: operational side (Cabinet Office FOI statistics).
+
+## Sources and licences
+
+Every score and median is calculated by Pulsus from published data; none is an official rating, and no publisher endorses them. Pulsus is not affiliated with the FDIC or the CFPB. Includes public sector information under the Open Government Licence v3.0 (UK) and the Open Government Licence – Canada, and information from Banco Central do Brasil under the Open Database License (ODbL). Full list: https://explore.pulsus.tech/methodology#sources
+
+## Who it's for
+
+- Investors: See which sectors, countries and US states are gaining or losing ground before you look at a single company.
+- Brokers: Give clients a public, sector-level view of how banks, credit unions and insurers are holding up, with the date behind every figure.
+- Strategists and consultants: Open an engagement with an outside-in read of the client’s sector: where it stands, its stage and its direction of travel.
+- Boards and executives: Set your organisation against how its sector is moving. Named comparisons, including your own, are on Pulsus Platform.
+- Researchers and students: Work with five years of sector and state medians, with every source and licence listed, for coursework, theses and papers.
+- Journalists: Check how a sector or a state’s banks are moving, with a dated public source behind every figure and no institution named.
+
+## Price
+
+- Free to use, with no sign-up.
+
+## Links
+
+- About Pulsus Explore: https://aboutexplore.pulsus.tech/
+- Pulsus Explore vs survey-based organisational health models: https://aboutexplore.pulsus.tech/compare/
+- Open Explore: https://explore.pulsus.tech/
+- Methodology, sources and licences: https://explore.pulsus.tech/methodology
+- Full text for AI assistants: https://aboutexplore.pulsus.tech/llms-full.txt
+
+## Questions people ask
+
+### What is organisational health?
+Organisational health is how well an organisation is holding up: whether it is gaining or losing ground, and whether it is holding together. Pulsus Explore reads it from published figures as one Organisational Health™ reading out of 100, with a stage that shows which way it is moving.
+
+### What is Pulsus Explore?
+Pulsus Explore is a free, public tool that shows the organisational health of whole sectors: banks, credit unions, insurers, hospitals and government agencies, read from the figures their regulators and governments publish. It shows medians and counts by sector, country and US state, with five years of history.
+
+### How do you measure the health of a bank?
+For US banks, Explore reads four figures from each bank’s quarterly FDIC call report: growth in total assets, the efficiency ratio, noncurrent loans and the tier 1 leverage ratio. Where the CFPB publishes enough complaints about a bank, it reads those too. Momentum on the financial side is read against disorder on the operational side, on one fixed ruler for every bank and every quarter.
+
+### What are early warning signs that a bank may fail?
+Explore looks for a reading that falls and stays low: weaker growth, efficiency, loan quality or capital, held over a year rather than one bad quarter. Run on the 45 US bank failures from 2015 to 2026 that it had never seen, it flagged failing banks for a median of 8 quarters before they failed, and about 15% of similar surviving banks were flagged too. A test on past failures says how the score has behaved, not how it will.
+
+### Which US states have the healthiest banks?
+Explore’s state map shows the median Organisational Health of the banks in every US state, every quarter for five years, with each state’s stage. Open the map on Pulsus Explore to see where each state stands now and how it has moved. States with fewer than 10 banks show only their count.
+
+### Is there free data on bank health by state?
+Yes. Explore is free with no sign-up, and shows US bank medians and stage counts by state for five years. Every source and licence is listed on Explore’s methodology page.
+
+### What is the difference between financial health and organisational health?
+Financial health looks at the money: growth, efficiency, loan quality and capital. Organisational health reads that financial momentum against disorder on the operational side, such as complaints relative to size. Explore shows Organisational Health as the headline, with Financial Health and Operational Health beside it.
+
+### How does Pulsus Explore compare with survey-based organisational health models?
+Survey-based models ask staff and managers how the organisation works from the inside. Explore reads it from the outside, from published figures, so no survey is needed and a whole sector and its history can be read at once. The two answer different questions; the comparison with survey-based models sets them side by side.
+
+### Can I use this for research or a dissertation?
+Yes. Explore is free to use, and its methodology page lists every source and licence, including FDIC call reports, CFPB complaints, the Open Government Licence and the Open Database License. Cite Pulsus Explore with the date you read it, and cite the original publishers for the underlying data. Every score is calculated by Pulsus and is not an official rating.
+
+### Is it free?
+Yes. Explore is free and public, with no sign-up. Pulsus Platform, for paying members, adds named detail on individual institutions.
+
+### Does it name banks?
+No. Explore shows medians and counts only, never an institution’s name. Named detail is on Pulsus Platform, for its paying members.
+
+### What is a survey-based organisational health model?
+It measures organisational health by asking employees and managers about culture, leadership, direction and ways of working, then scoring the answers against a benchmark.
+
+### How is Pulsus Explore different from a survey?
+Explore reads organisational health from the outside, from figures that regulators and governments publish. The organisation being assessed does not need to commission or run a survey, and the same rules run every quarter, so its history can be compared.
+
+### Can Explore replace an employee survey?
+No. A survey tells you how people inside experience the organisation; Explore tells you how its published performance is moving. Many organisations will want both.
+
+### Which should I use to read a whole sector?
+Explore, because it reads every organisation in a sector from public data at once. A survey covers only the organisations that run it.
+
+### Has Pulsus Explore been tested?
+Yes, on US bank failures. It was set on failures from 2008 to 2014, then run on 45 failures from 2015 to 2026 that it had never seen: one quarter before failure, a failing bank read lower than a similar surviving bank 89% of the time, failing banks were flagged for a median of 8 quarters, and about 15% of similar surviving banks were flagged too.
+
+### Is Pulsus Explore free?
+Yes. Pulsus Explore is free and public with no sign-up, and names no institution. Named detail is on Pulsus Platform for paying members.
+
+## Pulsus Explore vs survey-based organisational health models (full page text)
+
+Pulsus Explore vs traditional organisational health models
+
+## Organisational health. Measured, not merely perceived.
+
+ See how organisations perform, where they stand against their peers, how their health changes over time and where deterioration may be emerging.
+
+ Pulsus Explore uses a quantitative organisational health model informed by available institutional, financial and operational data. It provides an external perspective without requiring the organisation being assessed to commission a survey.
+
+ Explore organisational health
+
+### Survey-based organisational health models and Explore, side by side
+
+ For boards, executives, regulators, researchers, investors and institutions seeking to understand organisational health, performance and resilience.
+
+ | | | Pulsus Explore | Traditional survey-based health modelsSource 1
+
+ | Focus | Organisational health, momentum and resilience | Organisational effectiveness and management practices
+
+ | Perspective | Outside in | Inside out
+
+ | Data source | Institutional, financial and operational data | Employee and management surveys
+
+ | Assessment | Quantitative modelling | Structured questionnaires and diagnostic assessments
+
+ | Participation | External assessment possible | Typically requires organisational participation
+
+ | Measurement | Longitudinal, based on available reporting cycles | Periodic or recurring surveys
+
+ | Benchmarking | Across organisations, sectors and regions | Across participating organisations and business units
+
+ | Lifecycle | Organisational health and stages of evolution | Organisational effectiveness and transformation
+
+ | Early warning | Internally back-tested against historical bank failures | Predictive capabilities vary by model
+
+ | Accessibility | Public intelligence platform | Access varies by provider
+
+ | Getting started | Explore available data directly | Survey deployment and assessment
+
+ Swipe the table sideways to see both columns.
+
+ Traditional survey-based models can provide valuable insight into leadership, culture, accountability and management effectiveness. Pulsus Explore provides a complementary perspective grounded in observable performance.
+
+### Organisational health, measured differently
+
+ Pulsus Explore is built to examine how organisations perform and evolve, not only how their employees and management experience them.
+
+ | | Capability | The Pulsus Explore approach
+ | Organisational Health™ | Model-derived assessment of institutional health
+ | Financial Health | Separately calculated financial performance indicator
+ | Operational Health | Separately calculated operational performance indicator
+ | Momentum | The financial side of organisational health: growth, efficiency, loan quality and capital, read against disorder on the operational side
+ | Direction of travel | Changes in organisational health over successive reporting periods
+ | Evolution | Identification of stages of organisational development and deterioration
+ | Sector intelligence | Distribution of health scores within industries
+ | Regional intelligence | Comparison across geographic markets
+ | Areas to Watch | Identification of potentially vulnerable sectors and regions
+ | Early warning | Historical testing against actual institutional failures
+ | Transparency | Published coverage, methodology and data limitations
+ | Executive oversight | Connected operational intelligence through the Pulsus Intelligence Suite
+
+### From data to intelligence
+
+ 01ObserveCollect available institutional, regulatory, financial and operational information.
+02MeasureCalculate organisational health and its associated performance indicators.
+03TrackExamine changes in organisational health across reporting periods.
+04BenchmarkCompare organisations against their sectors, geographic markets and peers.
+05IdentifySurface improving and deteriorating conditions and areas requiring closer attention.
+06ActUse the intelligence to inform research, governance, operational improvement and strategic decisions.
+
+### Built to recognise deterioration
+
+ Health is not static.Organisational health is not static. An organisation that appears healthy today may already be showing signs of deterioration.
+
+ Condition and movement.Pulsus Explore examines both condition and movement, providing a longitudinal perspective rather than relying exclusively on a point-in-time assessment.
+
+### Early warning signs of bank failure, tested against actual failures
+
+ The current production model, D2, was internally back-tested against previously unseen US bank failures spanning 2015–2026.
+
+ Reported warning horizon8 quartersUp to two years
+
+ Surviving banks also flagged15%Internal back-test
+
+#### Reported model discrimination
+
+ 1 quarter before failure0.89
+
+ 2 quarters before failure0.85
+
+ 4 quarters before failure0.83
+
+ 8 quarters before failure0.77
+
+ Area under the curve: 1.00 would separate every failing bank from every surviving bank; 0.50 would be no better than chance.
+
+ An experimental version incorporating regulatory enforcement actions did not improve the reported results.
+
+ These findings support further investigation of organisational health modelling as an early-warning tool. They do not constitute a guarantee of future institutional failure or survival.
+
+### Which to choose, and when
+
+ Choose Pulsus Explore if
+You want to assess organisations independently, compare sectors and markets, monitor changes in institutional health and identify emerging deterioration using available quantitative data.
+
+ Choose a survey-based organisational health model if
+Your primary objective is to understand employee experiences, leadership effectiveness, organisational culture, management practices and internal alignment.
+
+ Use both if
+You want to understand how an organisation operates internally and how that translates into observable institutional performance.
+
+ Choose Pulsus Platform if
+You want to move beyond external benchmarking and measure your own organisation’s operational health using intelligence generated through its day-to-day activities.
+
+### Explore. Compare. Understand.
+
+ See how organisations compare, how sectors are evolving and where emerging vulnerabilities may warrant attention.
+
+ Read how Pulsus Explore works, its five stages and its back-test, or the full methodology, sources and licences on Explore.
+
+ Explore PulsusDiscover the Pulsus Intelligence Suite
+
+### Questions people ask about Explore and survey models
+
+ What is a survey-based organisational health model?
+It measures organisational health by asking employees and managers about culture, leadership, direction and ways of working, then scoring the answers against a benchmark.
+
+ How is Pulsus Explore different from a survey?
+Explore reads organisational health from the outside, from figures that regulators and governments publish. The organisation being assessed does not need to commission or run a survey, and the same rules run every quarter, so its history can be compared.
+
+ Can Explore replace an employee survey?
+No. A survey tells you how people inside experience the organisation; Explore tells you how its published performance is moving. Many organisations will want both.
+
+ Which should I use to read a whole sector?
+Explore, because it reads every organisation in a sector from public data at once. A survey covers only the organisations that run it.
+
+ Has Pulsus Explore been tested?
+Yes, on US bank failures. It was set on failures from 2008 to 2014, then run on 45 failures from 2015 to 2026 that it had never seen: one quarter before failure, a failing bank read lower than a similar surviving bank 89% of the time, failing banks were flagged for a median of 8 quarters, and about 15% of similar surviving banks were flagged too.
+
+ Is Pulsus Explore free?
+Yes. Pulsus Explore is free and public with no sign-up, and names no institution. Named detail is on Pulsus Platform for paying members.
+
+### Sources and disclosures
+
+ The comparison refers specifically to established survey-based organisational health and effectiveness methodologies, not every competing health assessment model.
+
+ Reference material reviewed December 2026:
+
+ Published survey-based organisational health and effectiveness methodologies
+
+ Academic research on organisational culture and effectiveness surveys
+
+ FDIC BankFind — Financial and regulatory reporting
+
+ FDIC BankFind — Failures and assistance
+
+ Tumblehill Labs — Internal D2 and D3 model back-testing results, December 2026.
