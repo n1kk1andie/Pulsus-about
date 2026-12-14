@@ -8,7 +8,7 @@ Pulsus Explore is part of the Pulsus Intelligence Suite (https://about.pulsus.te
 
 ## What it is
 
-Every place and sector gets one Organisational Health reading out of 100, a stage that says which way it is moving (Growth, Stability, Drift, Decay or Renewal), and five years of history. Organisational Health is momentum minus disorder: for US banks, momentum comes from growth, efficiency, loan quality and capital in FDIC call reports, and disorder from CFPB complaints relative to size. Explore shows medians and counts, never a named institution; named detail is on Pulsus Platform for its paying members.
+Every place and sector gets one Organisational Health™ reading out of 100, a stage that says which way it is moving (Growth, Stability, Drift, Decay or Renewal), and five years of history. Organisational Health is momentum minus disorder: for US banks, momentum comes from growth, efficiency, loan quality and capital in FDIC call reports, and disorder from CFPB complaints relative to size. Explore shows medians and counts, never a named institution; named detail is on Pulsus Platform for its paying members.
 
 ## Tested
 
