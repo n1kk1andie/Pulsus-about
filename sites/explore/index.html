@@ -181,7 +181,7 @@ header{border-bottom:1px solid var(--line)}
 .side2.both{background:var(--ink);color:#fff}
 .attr{margin:14px 0 0;font-size:12.5px;line-height:1.55;color:var(--mute);max-width:980px}
 @media(max-width:860px){.journey{grid-template-columns:1fr}.jvis{position:sticky;top:64px;height:auto;z-index:2;background:var(--paper);box-shadow:0 0 0 14px var(--paper);transform:scale(.82);transform-origin:top left;width:122%;margin-bottom:-90px}.jsteps{position:relative;z-index:1}.jsteps .js{min-height:48vh}
- .three,.tgrid{grid-template-columns:1fr}.tiles{gap:3px}.tile{font-size:10px;border-bottom-width:4px}.tile small{font-size:9px}
+ .three,.tgrid{grid-template-columns:1fr}.tiles{gap:3px}.tile{font-size:10px;border-bottom-width:4px}.tile small{font-size:9px}.tile small .u{display:none}
  .cov .hide-s{display:none}.cov td,.cov th{padding:10px}}
 @media(max-width:520px){.jvis{transform:scale(.62);width:161%;margin-bottom:-220px}.inr{grid-template-columns:100px 1fr 90px}}
 
@@ -300,12 +300,12 @@ header .wrap.nav{max-width:1180px}@media(max-width:1084px){header .nav>nav{displ
      <p class="why">No complaints data? The bank is read on momentum alone.</p></div>
     <div class="part stg"><div class="ruler" aria-hidden="true"><u style="left:31%"><span>weak below 31</span></u><u style="left:50%"><span>healthy from 50</span></u><span class="ptr" style="left:55%"></span></div>
      <p class="note2" style="margin:12px 0 0">On the healthy side of the line. The stage itself is read from a bank’s own four-quarter average and its direction.</p></div>
-    <p class="note2">A combination of medians, run through Explore’s fixed rules: not a real bank. Complaints median across the 64 banks the CFPB publishes enough complaints for.</p>
+    <p class="note2">A combination of medians, run through Explore’s fixed rules: not a real bank, and not the median bank, whose own reading is a different figure. Complaints median across the 64 banks the CFPB publishes enough complaints for.</p>
    </div>
   </div>
   <div class="jsteps">
    <div class="js" data-s="1"><span class="n">01 · Read</span><h3>Published figures, nothing else.</h3><p>Every US bank files a call report with the FDIC each quarter. Explore reads four figures from it: growth in total assets, the efficiency ratio, noncurrent loans and the tier 1 leverage ratio. Where the CFPB publishes enough complaints about a bank, it reads those too. No news, no social media, no estimates.</p></div>
-   <div class="js" data-s="2"><span class="n">02 · Scaled</span><h3>One fixed ruler for every bank.</h3><p>Each figure is read against one fixed reference, set once from years of past US bank data and the same for every bank and every quarter. That turns it into a reading from 0 to 1, so no single figure swamps the others, and a bank moves with its own figures, not with its peers that quarter.</p></div>
+   <div class="js" data-s="2"><span class="n">02 · Scaled</span><h3>One fixed ruler for every bank.</h3><p>Each figure is read against one fixed reference, set once from years of past US bank data and the same for every bank and every quarter, so no single figure swamps the others, and a bank moves with its own figures, not with its peers that quarter.</p></div>
    <div class="js" data-s="3"><span class="n">03 · Combined</span><h3>Momentum minus disorder.</h3><p>Momentum comes from the four financial readings. Disorder comes from complaints relative to size. Explore reads one against the other, and a bank with no complaints data is read on momentum alone. Staff engagement isn’t public, so momentum is built from financial throughput and soundness.</p></div>
    <div class="js" data-s="4"><span class="n">04 · Staged</span><h3>Five stages, read over a year.</h3><p>Each bank’s stage comes from the four-quarter average of its readings: healthy from 50, weak below 31. A stage changes only when the reading moves clearly past a line, so one bad quarter does not move a bank. The same inputs always give the same answer.</p></div>
   </div>
@@ -361,7 +361,7 @@ header .wrap.nav{max-width:1180px}@media(max-width:1084px){header .nav>nav{displ
  </div>
 </section>
 
-<section class="sec" id="coverage"><p class="k">Every sector it can read</p><h2>Built for any organisation. <span>Proven on banks first.</span></h2>
+<section class="sec" id="coverage"><p class="k">Every sector it can read</p><h2>Built for any organisation. <span>Tested on banks first.</span></h2>
  <p class="intro">Momentum and disorder are not banking ideas. Every organisation has a side that is gaining or losing ground, and a side that is holding together or not. Explore reads each sector from what its regulators and governments publish. US banks come first because they publish both sides every quarter, and because bank failures are public and dated, which is what lets the method be tested. Where a sector publishes one side only, Explore reads that side, and says so.</p>
  <div class="chips stabs" id="chips" role="group" aria-label="Filter by sector">
   <button class="stab" type="button" aria-pressed="true" data-f="all">All</button><button class="stab" type="button" aria-pressed="false" data-f="banks">Banks</button><button class="stab" type="button" aria-pressed="false" data-f="cu">Credit unions</button><button class="stab" type="button" aria-pressed="false" data-f="ins">Insurers</button><button class="stab" type="button" aria-pressed="false" data-f="hosp">Hospitals</button><button class="stab" type="button" aria-pressed="false" data-f="gov">Government</button></div>
@@ -516,7 +516,7 @@ const ORG={"P":["2021-09","2021-12","2022-03","2022-06","2022-09","2022-12","202
  Object.entries(GRID).forEach(([k,[r,c]])=>{const d=ORG.S[k];if(!d)return;const el=document.createElement('div');el.setAttribute('role','listitem');el.className='tile'+(d.m?'':' few')+(d.m&&d.n<20?' lim':'');el.style.gridRow=r+1;el.style.gridColumn=c+1;el.innerHTML=`<span aria-hidden="true">${k}</span><small aria-hidden="true"></small>`;tiles.appendChild(el);cells[k]=el;});
  function show(j){const p=ORG.P[j];document.getElementById('mq').firstChild.textContent=per(p);document.getElementById('mn').textContent=ORG.US[j];
   mr.setAttribute('aria-valuetext',LONG(p)+', median US bank '+ORG.US[j]);
-  Object.entries(cells).forEach(([k,el])=>{const d=ORG.S[k];if(!d.m){el.querySelector('small').textContent=d.n+(d.n===1?' bank':' banks');el.setAttribute('aria-label',k+': '+d.n+' banks, too few for a median');return;}
+  Object.entries(cells).forEach(([k,el])=>{const d=ORG.S[k];if(!d.m){el.querySelector('small').innerHTML=d.n+'<span class="u">'+(d.n===1?' bank':' banks')+'</span>';el.setAttribute('aria-label',k+': '+d.n+' banks, too few for a median');return;}
    const v=d.m[j];el.style.setProperty('--c',shade(v));el.querySelector('small').textContent=v;el.setAttribute('aria-label',k+': median '+v+(d.n<20?', limited sample':''));});}
  mr.addEventListener('input',()=>{stopM();show(+mr.value);});
  const mp=document.getElementById('mplay'); let mt=null;
