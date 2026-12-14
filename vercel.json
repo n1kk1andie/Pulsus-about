@@ -362,6 +362,26 @@
       "destination": "/sites/explore/index.html"
     },
     {
+      "source": "/compare",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutexplore.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/explore/compare/index.html"
+    },
+    {
+      "source": "/compare/",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutexplore.pulsus.tech"
+        }
+      ],
+      "destination": "/sites/explore/compare/index.html"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1442,6 +1462,16 @@
         }
       ],
       "destination": "/sites/accord/cor.json"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "aboutexplore.pulsus.tech"
+        }
+      ],
+      "destination": "/seo/aboutexplore/llms.txt"
     },
     {
       "source": "/llms.txt",

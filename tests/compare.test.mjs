@@ -8,7 +8,7 @@ import { readFileSync, existsSync } from "node:fs";
 const read = (p) => readFileSync(new URL(`../${p}`, import.meta.url), "utf8");
 const vercel = JSON.parse(read("vercel.json"));
 
-for (const key of ["risk", "tech", "quality", "accord", "communique", "cx", "talent", "panorama", "cash", "connect", "recon"]) {
+for (const key of ["risk", "tech", "quality", "accord", "communique", "cx", "talent", "panorama", "cash", "connect", "recon", "explore"]) {
   const host = `about${key}.pulsus.tech`;
   const html = read(`sites/${key}/compare/index.html`);
   test(`${key}/compare: routed, canonical, in the sitemap and llms.txt`, () => {

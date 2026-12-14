@@ -1,0 +1,23 @@
+# Pulsus Explore
+
+> Free, public organisational health for banks, credit unions, insurers, hospitals and government agencies, read from the figures their regulators and governments publish. No sign-up, and no institution is named.
+
+This is the official website of Pulsus Explore: https://aboutexplore.pulsus.tech/
+The app itself is at https://explore.pulsus.tech/, with its methodology at https://explore.pulsus.tech/methodology
+Pulsus Explore is part of the Pulsus Intelligence Suite (https://about.pulsus.tech/), made by Tumblehill Labs, a product studio of Tumblehill Holdings LLC.
+
+## What it is
+
+Every place and sector gets one Organisational Health reading out of 100, a stage that says which way it is moving (Growth, Stability, Drift, Decay or Renewal), and five years of history. Organisational Health is momentum minus disorder: for US banks, momentum comes from growth, efficiency, loan quality and capital in FDIC call reports, and disorder from CFPB complaints relative to size. Explore shows medians and counts, never a named institution; named detail is on Pulsus Platform for its paying members.
+
+## Tested
+
+Set on US bank failures from 2008 to 2014, then run on the 45 US bank failures from 2015 to 2026 it had never seen: one quarter before failure, a failing bank read lower than a similar surviving bank 89% of the time; failing banks were flagged for a median of 8 quarters; about 15% of similar surviving banks were flagged too. A test on past failures says how the score has behaved, not how it will.
+
+## Price
+
+- Free to use, with no sign-up.
+
+## How it compares
+
+How Pulsus Explore compares with traditional survey-based organisational health models: https://aboutexplore.pulsus.tech/compare/
