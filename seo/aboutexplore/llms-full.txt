@@ -21,9 +21,9 @@ Every sector, country and US state gets one Organisational Health™ reading out
 
 - Growth: getting stronger.
 - Stability: holding its level.
-- Renewal: recovering after a weak spell.
 - Drift: slipping.
 - Strain (Decay): under strain.
+- Renewal: recovering after a weak spell.
 A stage is read from a four-quarter average, so one bad quarter does not move it.
 
 ## Tested

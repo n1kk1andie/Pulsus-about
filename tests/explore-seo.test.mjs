@@ -76,3 +76,20 @@ test("Explore about homepage: the stage is labelled 'Strain (Decay)', as on Expl
     assert.ok(!/Decay/.test(t), `${p}: a bare "Decay" label`);
   }
 });
+
+test("Explore about: the five stages are listed in the decided order, on the page and in both llms files", async () => {
+  const { readFileSync } = await import("node:fs");
+  const order = ["Growth", "Stability", "Drift", "Strain (Decay)", "Renewal"];
+  for (const p of ["seo/aboutexplore/llms.txt", "seo/aboutexplore/llms-full.txt"]) {
+    const t = readFileSync(new URL(`../${p}`, import.meta.url), "utf8");
+    const at = order.map((s) => t.indexOf(`\n- ${s}: `));
+    assert.ok(at.every((i) => i > 0), `${p}: every stage listed`);
+    assert.deepEqual([...at].sort((a, b) => a - b), at, `${p}: in the order ${order.join(", ")}`);
+  }
+  const html = readFileSync(new URL("../sites/explore/index.html", import.meta.url), "utf8");
+  const tabs = [...html.matchAll(/class="stab" role="tab"[^>]*>(?:<i[^>]*><\/i>)?([^<]+)<\/button>/g)].map((m) => m[1]);
+  assert.deepEqual(tabs, order);
+  const list = [...html.matchAll(/\['(Growth|Stability|Drift|Strain \(Decay\)|Renewal)',\d+,/g)].map((m) => m[1]);
+  assert.deepEqual(list, order);
+  assert.ok(html.includes("(Growth, Stability, Drift, Strain (Decay), Renewal)"));
+});
