@@ -137,7 +137,7 @@ Compare published methodologies
 
 Credit rating agencies, an insurance rater, bank supervisors and a management consultancy each publish how they judge an organisation. This page sets their published methods beside ours, says what each one measures, and says plainly where theirs go deeper.
 
-ISAK RATINGS (Organisational Health Ratings) measures organisational health: an organisation’s measured condition over time, read from public data and expressed in five stages. It is a narrower question than creditworthiness, financial strength, safety and soundness or organisational effectiveness, and it is answered from public data only.
+ISAK RATINGS (Organisational Health Ratings) measures organisational health: an organisation’s measured condition over time, expressed in five stages. It is a narrower question than creditworthiness, financial strength, safety and soundness or organisational effectiveness. On Pulsus Explore, it is answered from public data only; the same method can also be applied to an organisation’s own data.
 
 Isak Ratings provides analytical assessments of organisational health, performance and evolution. Its assessments are not credit ratings, regulatory determinations or investment advice. Isak Ratings is not registered as a credit rating agency and does not express opinions on an entity's ability to meet its financial obligations.
 
@@ -163,7 +163,7 @@ These methods are often grouped together, but each answers a different question.
 
 - Organisational effectiveness (McKinsey’s Organizational Health Index): how an organisation works, as reported by its own employees and managers in a survey.
 
-- Organisational health (ISAK RATINGS (Organisational Health Ratings), on Pulsus Explore): an organisation’s measured condition over time, from public data, in five stages: Growth, Stability, Renewal, Drift and Decay.
+- Organisational health (ISAK RATINGS (Organisational Health Ratings)): an organisation’s measured condition over time, in five stages: Growth, Stability, Drift, Strain (Decay) and Renewal. On Pulsus Explore, from public data.
 
 ### Six published methodologies and ours, side by side
 
@@ -176,7 +176,7 @@ Each row is drawn from the authority’s own published methodology, linked in th
 | AM Best | Financial strength: an insurer’s ability to meet its ongoing insurance policy and contract obligations | The insurer’s balance sheet, operating performance, business profile and enterprise risk management | Best’s Credit Rating Methodology: a baseline from balance sheet strength, adjusted for operating performance, business profile and enterprise risk management, then a comprehensive adjustment and any rating lift or drag | Financial Strength Ratings, Issuer Credit Ratings and Issue Credit Ratings | Built for insurers; balance sheet strength is the foundation of the analysis | Insurers only |
 | CAMELS (UFIRS) | Regulatory safety and soundness, and the level of supervisory concern | Examination, with examiners’ access to all records and employees of the bank | Examiners rate Capital adequacy, Asset quality, Management, Earnings, Liquidity and Sensitivity to market risk, then assign a composite; the composite is not an average of the components | Component and composite ratings from 1 (strongest) to 5 (weakest), subject to confidentiality rules | Examination with access to all records and employees of the bank | Confidential; supervised financial institutions only. Explore does not estimate CAMELS ratings |
 | McKinsey’s Organizational Health Index | Organisational effectiveness, seen from inside | A survey of the organisation’s employees and managers | Survey-based | Survey results for the organisation | Hears from the people inside the organisation | Needs the organisation’s employees and managers to take part |
-| ISAK RATINGS (Organisational Health Ratings) | Organisational health: an organisation’s measured condition over time | Public data only, as published by regulators and governments | EMM: the same fixed rules every quarter, reading financial momentum against operational disorder | Organisational health readings and five stages, with history, published on Pulsus Explore | Whole sectors at once, without the organisation taking part; a consistent quarterly history | Public data only: no analyst judgement and no examination. Narrower than every method above. Not a credit rating |
+| ISAK RATINGS (Organisational Health Ratings) | Organisational health: an organisation’s measured condition over time | On Explore: public data only, as published by regulators and governments. The same method can also be applied to an organisation’s own data | EMM: the same fixed rules every quarter, reading financial momentum against operational disorder | Organisational health readings and five stages, with history, published on Pulsus Explore | Whole sectors at once, without the organisation taking part; a consistent quarterly history | On Explore: public data only, with no analyst judgement and no examination. Narrower than every method above. Not a credit rating |
 
 ### Each methodology in brief
 
@@ -244,7 +244,7 @@ Published methodology: McKinsey’s Organizational Health Index https://www.mcki
 
 ### Where the other methods go deeper than ours
 
-Our approach uses public data only, and it is narrower than every method on this page. In plain terms:
+On Explore, our approach uses public data only, and it is narrower than every method on this page. In plain terms:
 
 - Rating agencies (Moody’s, Fitch Ratings, S&P Global Ratings and AM Best) carry out broader, analyst-led assessments described in their published criteria and methodologies; Moody’s, for example, describes rating committees that apply judgement. ISAK RATINGS (Organisational Health Ratings) applies fixed rules to public data, with no analyst judgement.
 

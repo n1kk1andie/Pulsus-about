@@ -210,3 +210,20 @@ test("explore/compare: the ISAK RATINGS card in 'Which to choose' isn't tied to 
   assert.ok(full.includes(`- Use ISAK RATINGS if: ${card}`));
   assert.ok(!full.includes("Use ISAK RATINGS on Pulsus Explore if"));
 });
+
+test("explore/compare: Isak Ratings isn't defined as public-data-only; public data is what Explore uses; the decided stage set", () => {
+  const html = read("sites/explore/compare/index.html");
+  const full = read("seo/aboutexplore/llms-full.txt");
+  for (const t of [html, full]) {
+    assert.ok(!t.includes("Renewal, Drift and Decay"), "the old stage names and order");
+    assert.ok(t.includes("Growth, Stability, Drift, Strain (Decay) and Renewal"));
+    assert.ok(!t.includes("it is answered from public data only."), "Isak Ratings itself isn't public-data-only");
+    assert.ok(t.includes("On Pulsus Explore, it is answered from public data only; the same method can also be applied to an organisation’s own data."));
+    assert.ok(t.includes("On Explore: public data only, as published by regulators and governments"));
+    assert.ok(t.includes("On Explore: public data only, with no analyst judgement and no examination"));
+    assert.ok(t.includes("On Explore, our approach uses public data only"));
+    assert.ok(!/ISAK RATINGS \(Organisational Health Ratings\), on Pulsus Explore/.test(t));
+  }
+  assert.ok(!/<meta name="description" content="[^"]*from public data/.test(html));
+  assert.ok(!/og:description" content="[^"]*Isak Ratings/.test(html), "mixed-case Isak Ratings only inside the disclosure");
+});
