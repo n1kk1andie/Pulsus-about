@@ -1,12 +1,12 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="author" content="Nicola Anderson">
-<title>Pulsus Explore vs Survey-Based Health Models | Comparison</title>
-<meta name="description" content="How Pulsus Explore differs from survey-based organisational health models and when to use each, for boards, investors, consultants and researchers.">
+<title>Organisational health vs ratings and CAMELS | Comparison</title>
+<meta name="description" content="How organisational health from public data compares with Moody’s, Fitch, S&amp;P, AM Best, CAMELS and McKinsey’s Organizational Health Index.">
 <link rel="canonical" href="https://aboutexplore.pulsus.tech/compare/">
 <link rel="icon" href="/sites/explore/assets/emblem-96.webp">
 <meta property="og:type" content="website"><meta property="og:url" content="https://aboutexplore.pulsus.tech/compare/">
-<meta property="og:title" content="Pulsus Explore vs Survey-Based Organisational Health Models">
-<meta property="og:description" content="Organisational health. Measured, not merely perceived. How Pulsus Explore compares with traditional survey-based organisational health models.">
+<meta property="og:title" content="Organisational health compared with credit ratings, CAMELS and McKinsey’s Organizational Health Index">
+<meta property="og:description" content="The published methods of Moody’s, Fitch Ratings, S&amp;P Global Ratings, AM Best, the CAMELS framework and McKinsey’s Organizational Health Index, set beside Isak Ratings on Pulsus Explore, with what each measures and where each goes deeper.">
 <meta property="og:image" content="https://aboutexplore.pulsus.tech/sites/explore/assets/og.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f3f5f1">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -202,8 +202,68 @@ header .wrap.nav{max-width:1180px}@media(max-width:1084px){header .nav>nav{displ
 .close h2{margin-top:0}
 table.two{min-width:640px}
 table.two tbody th{width:150px}
+/* Notice near the top: what Isak Ratings is not */
+.notice{border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:0 10px 10px 0;background:var(--card);padding:14px 18px;margin-top:22px;max-width:780px;font-size:15px}
+.notice p{margin:0}
+.notice b{color:var(--ink)}
+/* Roles: Isak Ratings, EMM, Pulsus Explore */
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px}
+.role{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.role .k{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.role b{display:block;font:700 19px/1.25 var(--display);color:var(--ink);margin:8px 0 6px}
+.role p{font-size:14px;line-height:1.5;margin:0}
+/* Five concepts */
+.concepts{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;max-width:none}
+.concepts li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:0;display:flex;flex-direction:column;gap:6px}
+.concepts li.us{background:var(--us-t);border-color:var(--ink)}
+.concepts b{font:700 16px/1.25 var(--display);color:var(--ink)}
+.concepts .who{font:500 12px/1.35 var(--mono);color:var(--mute)}
+.concepts span:last-child{font-size:14px;line-height:1.45}
+/* The six methodologies and ours, side by side */
+table.auth{min-width:1060px}
+.auth tbody th{width:150px;min-width:150px}
+.auth tbody th .src{color:#575b66}
+.auth tr.us th,.auth tr.us td{background:var(--us-t);color:var(--ink)}
+.auth tr.us th .src{color:var(--mute)}
+.authhint{display:none}
+@media(min-width:761px) and (max-width:1099px){.auth tbody th{position:sticky;left:0;z-index:1;background:var(--card);box-shadow:1px 0 0 var(--line)}.auth tr.us th{background:var(--us-t)}.authhint{display:block;margin-top:8px}}
+@media(max-width:760px){
+  table.auth{min-width:0;font-size:14px}
+  .auth thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .auth,.auth tbody,.auth tr,.auth th,.auth td{display:block;width:auto}
+  .auth caption{display:block;width:auto;border-bottom:1px solid var(--line)}
+  .auth tr{border-bottom:1px solid var(--line)}
+  .auth tbody tr:last-child{border-bottom:0}
+  .auth tbody th{width:auto;min-width:0;background:var(--paper2);font:700 16px/1.3 var(--display);padding:12px 14px}
+  .auth td{border-bottom:0;padding:8px 14px}
+  .auth td:last-child{padding-bottom:14px}
+  .auth td::before{content:attr(data-label);display:block;font:500 11px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+  .auth tr.us th{background:var(--ink);color:var(--paper)}
+  .auth tr.us th .src{color:var(--paper);opacity:.8}
+}
+/* One short section per authority */
+.meths{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-top:18px}
+.meth{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;min-width:0}
+.meth h3{margin-bottom:6px}
+.meth .what{font:500 12px/1.35 var(--mono);color:var(--mute);margin:0 0 10px}
+.meth p{font-size:14px;line-height:1.5;margin:0 0 10px}
+.meth p.deep{border-top:1px solid var(--line);padding-top:10px}
+.meth .ref{font:500 13px/1.4 var(--text);margin:0}
+.meth .ref a{color:var(--accent);font-weight:600}
+.question{margin:18px 0;padding:22px 24px;background:var(--ink);color:var(--paper);border-radius:12px;max-width:820px}
+.question p{margin:0;font:700 clamp(19px,2.6vw,24px)/1.3 var(--display);color:var(--paper)}
+.question cite{display:block;margin-top:10px;font:500 12px/1.3 var(--mono);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#cfd6ea}
+.deeper li b{color:var(--ink)}
+@media(max-width:560px){.meths{grid-template-columns:1fr}}
+figure.question{margin:18px 0}
+.question blockquote{margin:0}
+.lock{display:block;letter-spacing:.06em}
+.lock .sub{display:block;font:500 12px/1.3 var(--mono);letter-spacing:.04em;color:var(--mute);margin-top:3px}
+.auth tr.us .lock .sub{color:var(--body)}
+@media(max-width:760px){.auth tr.us .lock .sub{color:var(--paper);opacity:.85}}
+.role b.lock{letter-spacing:.06em}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://aboutexplore.pulsus.tech/compare/","url":"https://aboutexplore.pulsus.tech/compare/","name":"Pulsus Explore vs Survey-Based Organisational Health Models","description":"How Pulsus Explore differs from survey-based organisational health models and when to use each, for boards, investors, consultants and researchers.","inLanguage":"en","isPartOf":{"@id":"https://aboutexplore.pulsus.tech/#website"},"about":{"@type":"WebApplication","name":"Pulsus Explore","url":"https://explore.pulsus.tech/"},"breadcrumb":{"@id":"https://aboutexplore.pulsus.tech/compare/#breadcrumb"},"mainEntity":{"@id":"https://aboutexplore.pulsus.tech/compare/#faq"},"author":{"@type":"Person","@id":"https://about.pulsus.tech/#creator","name":"Nicola Anderson"},"publisher":{"@type":"Organization","@id":"https://about.pulsus.tech/#org","name":"Tumblehill Labs"}},{"@type":"BreadcrumbList","@id":"https://aboutexplore.pulsus.tech/compare/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Pulsus Explore","item":"https://aboutexplore.pulsus.tech/"},{"@type":"ListItem","position":2,"name":"Compare","item":"https://aboutexplore.pulsus.tech/compare/"}]},{"@type":"FAQPage","@id":"https://aboutexplore.pulsus.tech/compare/#faq","url":"https://aboutexplore.pulsus.tech/compare/","mainEntity":[{"@type":"Question","name":"What is a survey-based organisational health model?","acceptedAnswer":{"@type":"Answer","text":"It measures organisational health by asking employees and managers about culture, leadership, direction and ways of working, then scoring the answers against a benchmark."}},{"@type":"Question","name":"How is Pulsus Explore different from a survey?","acceptedAnswer":{"@type":"Answer","text":"Explore reads organisational health from the outside, from figures that regulators and governments publish. The organisation being assessed does not need to commission or run a survey, and the same rules run every quarter, so its history can be compared."}},{"@type":"Question","name":"Can Explore replace an employee survey?","acceptedAnswer":{"@type":"Answer","text":"No. A survey tells you how people inside experience the organisation; Explore tells you how its published performance is moving. Many organisations will want both."}},{"@type":"Question","name":"Which should I use to read a whole sector?","acceptedAnswer":{"@type":"Answer","text":"Explore, because it reads every organisation in a sector from public data at once. A survey covers only the organisations that run it."}},{"@type":"Question","name":"Has Pulsus Explore been tested?","acceptedAnswer":{"@type":"Answer","text":"Yes, on US bank failures. It was set on failures from 2008 to 2014, then run on 45 failures from 2015 to 2026 that it had never seen: one quarter before failure, a failing bank read lower than a similar surviving bank 89% of the time, failing banks were flagged for a median of 8 quarters, and about 12% of similar surviving banks were flagged too."}},{"@type":"Question","name":"Is Pulsus Explore free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pulsus Explore is free and public with no sign-up, and names no institution. Named detail is on Pulsus Platform for paying members."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://aboutexplore.pulsus.tech/compare/","url":"https://aboutexplore.pulsus.tech/compare/","name":"Organisational health compared with credit ratings, CAMELS and McKinsey’s Organizational Health Index","description":"How organisational health from public data compares with Moody’s, Fitch, S&P, AM Best, CAMELS and McKinsey’s Organizational Health Index. ISAK RATINGS (Organisational Health Ratings) is the rating identity, EMM the methodology and Pulsus Explore the platform where the ratings are published.","inLanguage":"en","isPartOf":{"@id":"https://aboutexplore.pulsus.tech/#website"},"about":[{"@type":"WebApplication","name":"Pulsus Explore","url":"https://explore.pulsus.tech/"},{"@type":"Brand","name":"ISAK RATINGS","description":"Organisational Health Ratings. Isak Ratings provides analytical assessments of organisational health, performance and evolution. Its assessments are not credit ratings, regulatory determinations or investment advice. Isak Ratings is not registered as a credit rating agency and does not express opinions on an entity's ability to meet its financial obligations."}],"citation":[{"@type":"CreativeWork","name":"Moody’s — Methodologies and models","url":"https://www.moodys.com/web/en/us/insights/methodologies-and-models.html"},{"@type":"CreativeWork","name":"Fitch Ratings — Criteria","url":"https://www.fitchratings.com/criteria"},{"@type":"CreativeWork","name":"S&P Global Ratings — Ratings Criteria and Models","url":"https://www.spglobal.com/ratings/en/regulatory/ratings-criteria"},{"@type":"CreativeWork","name":"AM Best — Best’s Credit Rating Methodology (BCRM)","url":"https://www.ambest.com/ratings/methodology/bcrm.pdf"},{"@type":"CreativeWork","name":"FFIEC — Uniform Financial Institutions Rating System, final notice","url":"https://www.federalreserve.gov/newsevents/pressreleases/files/other20261204a1.pdf"},{"@type":"CreativeWork","name":"FDIC — RMS Manual of Examination Policies, Section 1.1","url":"https://www.fdic.gov/resources/supervision-and-examinations/examination-policies-manual/section1-1.pdf"},{"@type":"CreativeWork","name":"McKinsey’s Organizational Health Index","url":"https://www.mckinsey.com/solutions/orgsolutions/overview/organizational-health-index"}],"breadcrumb":{"@id":"https://aboutexplore.pulsus.tech/compare/#breadcrumb"},"mainEntity":{"@id":"https://aboutexplore.pulsus.tech/compare/#faq"},"author":{"@type":"Person","@id":"https://about.pulsus.tech/#creator","name":"Nicola Anderson"},"publisher":{"@type":"Organization","@id":"https://about.pulsus.tech/#org","name":"Tumblehill Labs"}},{"@type":"BreadcrumbList","@id":"https://aboutexplore.pulsus.tech/compare/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Pulsus Explore","item":"https://aboutexplore.pulsus.tech/"},{"@type":"ListItem","position":2,"name":"Compare","item":"https://aboutexplore.pulsus.tech/compare/"}]},{"@type":"FAQPage","@id":"https://aboutexplore.pulsus.tech/compare/#faq","url":"https://aboutexplore.pulsus.tech/compare/","mainEntity":[{"@type":"Question","name":"Is ISAK RATINGS (Organisational Health Ratings) a credit rating agency?","acceptedAnswer":{"@type":"Answer","text":"No. Isak Ratings provides analytical assessments of organisational health, performance and evolution. Its assessments are not credit ratings, regulatory determinations or investment advice. Isak Ratings is not registered as a credit rating agency and does not express opinions on an entity's ability to meet its financial obligations."}},{"@type":"Question","name":"What are ISAK RATINGS, EMM and Pulsus Explore?","acceptedAnswer":{"@type":"Answer","text":"ISAK RATINGS is the rating identity. EMM is the underlying methodology. Pulsus Explore is the distribution platform where the ratings are published."}},{"@type":"Question","name":"How is organisational health different from creditworthiness?","acceptedAnswer":{"@type":"Answer","text":"A credit rating is an opinion on whether an issuer will meet its financial obligations. Organisational health is an organisation’s measured condition over time, read from public data in five stages. Whether an organisation can remain creditworthy while its organisational health deteriorates is an open research question."}},{"@type":"Question","name":"Does Pulsus Explore estimate CAMELS ratings?","acceptedAnswer":{"@type":"Answer","text":"No. CAMELS ratings are confidential ratings that US bank supervisors assign after examination. Explore does not estimate them, and nothing on Explore should be read as one."}},{"@type":"Question","name":"How is Explore different from McKinsey’s Organizational Health Index?","acceptedAnswer":{"@type":"Answer","text":"McKinsey’s Organizational Health Index surveys an organisation’s employees and managers about its management practices. Explore uses public data only, so no survey is needed, but it cannot see inside the organisation. The two answer different questions."}},{"@type":"Question","name":"Can Explore replace an employee survey?","acceptedAnswer":{"@type":"Answer","text":"No. A survey tells you how people inside experience the organisation; Explore tells you how its published performance is moving. Many organisations will want both."}},{"@type":"Question","name":"Has Pulsus Explore been tested?","acceptedAnswer":{"@type":"Answer","text":"Yes, on US bank failures. It was set on failures from 2008 to 2014, then run on 45 failures from 2015 to 2026 that it had never seen: one quarter before failure, a failing bank read lower than a similar surviving bank 89% of the time, failing banks were flagged for a median of 8 quarters, and about 12% of similar surviving banks were flagged too."}},{"@type":"Question","name":"Is Pulsus Explore free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pulsus Explore is free and public with no sign-up, and names no institution. Named detail is on Pulsus Platform for paying members."}}]}]}</script>
 <style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:1000;background:#1c1416;color:#fff;padding:10px 14px;border-radius:8px;font:600 14px/1.2 system-ui,sans-serif;text-decoration:none}.skip-link:focus{left:8px}</style></head><body><a class="skip-link" href="#main">Skip to content</a>
 <div class="suitebar"><div class="wrap"><a href="https://about.pulsus.tech/">Part of the <b>Pulsus Intelligence Suite</b> →</a></div></div>
 <header><div class="wrap nav"><a class="lockup" href="/" aria-label="Pulsus Explore, Live. Signal. Clarity."><span class="wm">PULS<span class="u">U</span>S</span> <span class="prod"><span>EXPLORE</span></span> <span class="tag">Live. <b>Signal</b>. Clarity.</span></a>
@@ -214,56 +274,144 @@ table.two tbody th{width:150px}
 
 <section class="hero">
   <div class="herotext">
-    <div class="eyebrow">Pulsus Explore vs traditional organisational health models</div>
-    <h1>Organisational health. Measured, not merely perceived.</h1>
-    <p class="lede">See how organisations perform, where they stand against their peers, how their health changes over time and where deterioration may be emerging.</p>
-    <p>Pulsus Explore uses a quantitative organisational health model informed by available institutional, financial and operational data. It provides an external perspective without requiring the organisation being assessed to commission a survey.</p>
-    <div class="cta"><a class="btn primary" href="https://explore.pulsus.tech/">Explore organisational health</a></div>
+    <div class="eyebrow">Compare published methodologies</div>
+    <h1>Organisational health, beside credit ratings, CAMELS and survey models.</h1>
+    <p class="lede">Credit rating agencies, an insurance rater, bank supervisors and a management consultancy each publish how they judge an organisation. This page sets their published methods beside ours, says what each one measures, and says plainly where theirs go deeper.</p>
+    <p>ISAK RATINGS (Organisational Health Ratings) measures organisational health: an organisation’s measured condition over time, read from public data and expressed in five stages. It is a narrower question than creditworthiness, financial strength, safety and soundness or organisational effectiveness, and it is answered from public data only.</p>
+    <div class="notice" role="note"><p>Isak Ratings provides analytical assessments of organisational health, performance and evolution. Its assessments are not credit ratings, regulatory determinations or investment advice. Isak Ratings is not registered as a credit rating agency and does not express opinions on an entity's ability to meet its financial obligations.</p></div>
+    <div class="cta"><a class="btn primary" href="https://explore.pulsus.tech/">Explore organisational health</a><a class="btn ghost" href="#side-by-side">See the comparison</a></div>
   </div>
 </section>
 
-<section>
-  <h2>Survey-based organisational health models and Explore, side by side</h2>
-  <p class="meta">For boards, executives, regulators, researchers, investors and institutions seeking to understand organisational health, performance and resilience.</p>
+<section id="roles" aria-labelledby="roles-h">
+  <h2 id="roles-h">Who rates, how, and where it is published</h2>
+  <p>ISAK RATINGS (Organisational Health Ratings), EMM and Pulsus Explore are three names with three roles. They are kept apart so it is clear what is being rated, how, and where it is published.</p>
+  <div class="roles">
+    <div class="role"><span class="k">Rating identity</span><b class="lock">ISAK RATINGS<span class="sub">Organisational Health Ratings</span></b><p>The identity under which organisational health ratings are published. It rates organisational health only, never credit.</p></div>
+    <div class="role"><span class="k">Methodology</span><b>EMM</b><p>The underlying methodology: the same fixed rules every quarter, reading financial momentum against operational disorder, based on figures that regulators and governments publish.</p></div>
+    <div class="role"><span class="k">Distribution platform</span><b>Pulsus Explore</b><p>The free, public platform where the ratings are published, with their methodology, sources and licences.</p></div>
+  </div>
+</section>
+
+<section id="concepts" aria-labelledby="concepts-h">
+  <h2 id="concepts-h">Five different questions</h2>
+  <p>These methods are often grouped together, but each answers a different question. Reading one as if it answered another is the most common mistake.</p>
+  <ul class="concepts">
+    <li><b>Creditworthiness</b><span class="who">Moody’s, Fitch Ratings, S&amp;P Global Ratings</span><span>An opinion of credit risk: how likely an issuer is to meet its financial obligations.</span></li>
+    <li><b>Financial strength</b><span class="who">AM Best’s Financial Strength Rating</span><span>An opinion of an insurer’s ability to meet its ongoing insurance policy and contract obligations.</span></li>
+    <li><b>Safety and soundness</b><span class="who">CAMELS (US bank supervisors)</span><span>A supervisor’s confidential rating of a bank’s financial condition and risk profile, and of the level of supervisory concern.</span></li>
+    <li><b>Organisational effectiveness</b><span class="who">McKinsey’s Organizational Health Index</span><span>How well an organisation’s management practices work, as reported by its own people in a survey.</span></li>
+    <li class="us"><b>Organisational health</b><span class="who">ISAK RATINGS (Organisational Health Ratings), on Pulsus Explore</span><span>An organisation’s measured condition over time, from public data, in five stages: Growth, Stability, Renewal, Drift and Decay.</span></li>
+  </ul>
+</section>
+
+<section id="side-by-side" aria-labelledby="sbs-h">
+  <h2 id="sbs-h">Six published methodologies and ours, side by side</h2>
+  <p class="meta">Each row is drawn from the authority’s own published methodology, linked in the sources. Descriptions are short summaries, not a substitute for the documents.</p>
+  <div class="tablebox">
+    <table class="auth">
+      <caption class="meta" style="caption-side:bottom;text-align:left;padding:10px 14px">Summaries of published methodologies, reviewed December 2026.</caption>
+      <thead><tr><th scope="col">Methodology</th><th scope="col">Objective</th><th scope="col">Inputs</th><th scope="col">Method</th><th scope="col">Outputs</th><th scope="col">Strengths</th><th scope="col">Limitations</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Moody’s<span class="src">Source <a href="#s1">1</a></span></th><td data-label="Objective">Creditworthiness: an opinion of relative credit risk</td><td data-label="Inputs">Public financial information and information from the issuer, including non-public information</td><td data-label="Method">Sector and cross-sector methodologies applied by a rating committee; scorecards are reference tools, and the committee weighs the factors</td><td data-label="Outputs">Credit ratings, with outlooks</td><td data-label="Strengths">Analyst and committee judgement; access to management; long rating histories</td><td data-label="Limitations">Covers rated issuers and their debt; measures credit risk, not the wider condition of the organisation</td></tr>
+        <tr><th scope="row">Fitch Ratings<span class="src">Source <a href="#s2">2</a></span></th><td data-label="Objective">Creditworthiness: an opinion on an issuer’s ability to meet its financial commitments</td><td data-label="Inputs">Public information plus information the issuer provides, which may include forecasts and other non-public information; usually management meetings</td><td data-label="Method">Published sector criteria (for banks, the Bank Rating Criteria) applied by analysts; a rating committee decides</td><td data-label="Outputs">Credit ratings, with outlooks and rating commentary</td><td data-label="Strengths">Committee review with documented rating drivers and sensitivity analysis</td><td data-label="Limitations">No rating is assigned where information is insufficient; covers rated entities</td></tr>
+        <tr><th scope="row">S&amp;P Global Ratings<span class="src">Source <a href="#s3">3</a></span></th><td data-label="Objective">Creditworthiness: a forward-looking opinion of credit risk</td><td data-label="Inputs">Public and issuer-provided information, including meetings with management</td><td data-label="Method">For banks, an anchor based on country banking risk, adjusted for the bank’s business position, capital and earnings, risk position, and funding and liquidity, then for possible external support</td><td data-label="Outputs">Issuer and issue credit ratings, with outlooks</td><td data-label="Strengths">Consistent global criteria; country risk built in; analyst judgement</td><td data-label="Limitations">Covers rated issuers; measures credit risk, not organisational condition</td></tr>
+        <tr><th scope="row">AM Best<span class="src">Source <a href="#s4">4</a></span></th><td data-label="Objective">Financial strength: an insurer’s ability to meet its ongoing insurance policy and contract obligations</td><td data-label="Inputs">Insurer financial data, capital analysis and information from the insurer</td><td data-label="Method">Best’s Credit Rating Methodology: a baseline from balance sheet strength, adjusted for operating performance, business profile and enterprise risk management, then a comprehensive adjustment and any lift or drag</td><td data-label="Outputs">Financial Strength Ratings, Issuer Credit Ratings and Issue Credit Ratings</td><td data-label="Strengths">Built for insurers; deep balance-sheet and capital analysis</td><td data-label="Limitations">Insurers only; covers rated companies</td></tr>
+        <tr><th scope="row">CAMELS (UFIRS)<span class="src">Sources <a href="#s5">5</a>, <a href="#s6">6</a></span></th><td data-label="Objective">Regulatory safety and soundness, and the level of supervisory concern</td><td data-label="Inputs">On-site examination, regulatory reports and confidential supervisory information</td><td data-label="Method">Examiners rate Capital adequacy, Asset quality, Management, Earnings, Liquidity and Sensitivity to market risk, then assign a composite; the composite is not an average of the components</td><td data-label="Outputs">Component and composite ratings from 1 (strongest) to 5 (weakest); confidential, not published</td><td data-label="Strengths">On-site examination with full access to the bank’s records and management</td><td data-label="Limitations">Confidential; supervised depository institutions only; not available to the public. Explore does not estimate CAMELS ratings</td></tr>
+        <tr><th scope="row">McKinsey’s Organizational Health Index<span class="src">Source <a href="#s7">7</a></span></th><td data-label="Objective">Organisational effectiveness: the health of the management practices behind performance</td><td data-label="Inputs">A large survey of the organisation’s employees and managers</td><td data-label="Method">Scores outcomes of organisational health and the management practices behind them, benchmarked against other organisations that have taken the survey</td><td data-label="Outputs">Scores and benchmark comparisons for outcomes and practices</td><td data-label="Strengths">Sees inside the organisation: leadership, culture, accountability and ways of working</td><td data-label="Limitations">The organisation must commission and run the survey; results are generally private to it</td></tr>
+        <tr class="us"><th scope="row"><span class="lock">ISAK RATINGS<span class="sub">Organisational Health Ratings</span></span><span class="src">EMM, on Pulsus Explore</span></th><td data-label="Objective">Organisational health: an organisation’s measured condition over time</td><td data-label="Inputs">Public data only, as published by regulators and governments</td><td data-label="Method">EMM: the same fixed rules every quarter, reading financial momentum against operational disorder</td><td data-label="Outputs">Organisational health readings and five stages, with history, published on Pulsus Explore</td><td data-label="Strengths">Whole sectors at once, without the organisation taking part; a consistent quarterly history</td><td data-label="Limitations">Public data only: no analyst judgement, management meetings, non-public information or examination. Narrower than every method above. Not a credit rating</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="meta authhint">Swipe the table sideways to see every column.</p>
+</section>
+
+<section id="methods" aria-labelledby="methods-h">
+  <h2 id="methods-h">Each methodology in brief</h2>
+  <p>Short, fair summaries of what each authority publishes, with a link to its own methodology page. Where a method goes deeper than ours, we say so.</p>
+  <div class="meths">
+    <article class="meth" id="m-moodys">
+      <h3>Moody’s</h3>
+      <p class="what">Creditworthiness · credit rating agency</p>
+      <p>Moody’s publishes sector and cross-sector rating methodologies that its rating committees use as their analytical framework. They set out the quantitative and qualitative factors most important to credit risk in each sector; scorecards are reference tools, and committees apply judgement in weighing the factors.</p>
+      <p class="deep"><b>Where it goes deeper:</b> analyst and committee judgement, information from the issuer that is not public, and meetings with management.</p>
+      <p class="ref"><a href="https://www.moodys.com/web/en/us/insights/methodologies-and-models.html">Moody’s methodologies and models</a></p>
+    </article>
+    <article class="meth" id="m-fitch">
+      <h3>Fitch Ratings</h3>
+      <p class="what">Creditworthiness · credit rating agency</p>
+      <p>Fitch Ratings publishes criteria for each sector; banks are rated under its Bank Rating Criteria. Analysts apply the criteria to public information and to information the issuer provides, and a rating committee decides the rating. Where information is insufficient, no rating is assigned.</p>
+      <p class="deep"><b>Where it goes deeper:</b> management meetings, non-public information such as forecasts and risk reports, and a committee that weighs the evidence.</p>
+      <p class="ref"><a href="https://www.fitchratings.com/criteria">Fitch Ratings criteria</a></p>
+    </article>
+    <article class="meth" id="m-sp">
+      <h3>S&amp;P Global Ratings</h3>
+      <p class="what">Creditworthiness · credit rating agency</p>
+      <p>S&amp;P Global Ratings publishes its criteria and models. For banks and other financial institutions it starts from an anchor based on the country’s banking industry risk, then adjusts for the institution’s own business position, capital and earnings, risk position, and funding and liquidity, and for possible support from a group or government.</p>
+      <p class="deep"><b>Where it goes deeper:</b> analyst judgement, information from the issuer and management meetings, and an explicit view of country and support risk.</p>
+      <p class="ref"><a href="https://www.spglobal.com/ratings/en/regulatory/ratings-criteria">S&amp;P Global Ratings criteria and models</a></p>
+    </article>
+    <article class="meth" id="m-ambest">
+      <h3>AM Best</h3>
+      <p class="what">Financial strength · insurance rating agency</p>
+      <p>Best’s Credit Rating Methodology (BCRM) rates insurers. A baseline set by balance sheet strength is adjusted for operating performance, business profile and enterprise risk management, then for any comprehensive adjustment and any lift or drag from an affiliated group. The Financial Strength Rating is an opinion of an insurer’s ability to meet its ongoing insurance policy and contract obligations.</p>
+      <p class="deep"><b>Where it goes deeper:</b> detailed capital and reserve analysis, information from the insurer, and analyst judgement.</p>
+      <p class="ref"><a href="https://www.ambest.com/ratings/methodology/bcrm.pdf">Best’s Credit Rating Methodology overview (PDF)</a></p>
+    </article>
+    <article class="meth" id="m-camels">
+      <h3>CAMELS (UFIRS)</h3>
+      <p class="what">Safety and soundness · US bank supervisors</p>
+      <p>The Uniform Financial Institutions Rating System, recommended by the Federal Financial Institutions Examination Council (FFIEC), is how US bank supervisors rate safety and soundness. Examiners rate six components (Capital adequacy, Asset quality, Management, Earnings, Liquidity and Sensitivity to market risk) and assign a composite rating from 1 to 5, where 1 is strongest and 5 shows the most supervisory concern. The FFIEC published revisions in December 2026 that keep this basic structure. CAMELS ratings are confidential supervisory information.</p>
+      <p class="deep"><b>Where it goes deeper:</b> on-site examination, full access to the bank’s books, records and management, and confidential supervisory information. <b>Explore does not estimate CAMELS ratings</b>, and nothing on Explore should be read as one.</p>
+      <p class="ref"><a href="https://www.federalreserve.gov/newsevents/pressreleases/files/other20261204a1.pdf">FFIEC Uniform Financial Institutions Rating System, final notice (PDF)</a></p>
+    </article>
+    <article class="meth" id="m-mckinsey">
+      <h3>McKinsey’s Organizational Health Index</h3>
+      <p class="what">Organisational effectiveness · survey-based diagnostic</p>
+      <p>McKinsey’s Organizational Health Index is a survey-based diagnostic. Employees and managers answer questions about the outcomes of organisational health, such as direction, leadership, accountability and culture, and about the management practices behind them. Results are benchmarked against other organisations that have taken the survey.</p>
+      <p class="deep"><b>Where it goes deeper:</b> it measures management practices inside the organisation, through a large survey of the people who work there. Public data cannot see that.</p>
+      <p class="ref"><a href="https://www.mckinsey.com/solutions/orgsolutions/overview/organizational-health-index">McKinsey’s Organizational Health Index</a></p>
+    </article>
+  </div>
+</section>
+
+<section id="deeper" aria-labelledby="deeper-h">
+  <h2 id="deeper-h">Where the other methods go deeper than ours</h2>
+  <p>Our approach uses public data only, and it is narrower than every method on this page. In plain terms:</p>
+  <ul class="deeper">
+    <li><b>Rating agencies</b> (Moody’s, Fitch Ratings, S&amp;P Global Ratings and AM Best) add analyst judgement, non-public information from the organisation, management meetings and committee review. ISAK RATINGS (Organisational Health Ratings) has none of these.</li>
+    <li><b>Bank supervisors</b> using CAMELS add on-site examination and confidential supervisory information. Their ratings are not public, and Explore does not estimate them.</li>
+    <li><b>McKinsey’s Organizational Health Index</b> measures management practices inside the organisation through a large survey. Public data cannot measure culture or leadership directly.</li>
+    <li><b>What public data does allow</b> is the same reading for every organisation in a sector, every quarter, without anyone having to commission it. That is a different job, not a deeper one.</li>
+  </ul>
+  <p>We have no head-to-head evidence comparing ISAK RATINGS with any of these methods, and we make no claim about relative accuracy.</p>
+</section>
+
+<section id="question" aria-labelledby="question-h">
+  <h2 id="question-h">An open research question</h2>
+  <p>Creditworthiness and organisational health are different measures, built from different evidence. That raises a question we have not answered:</p>
+  <figure class="question"><blockquote><p>Can an organisation remain creditworthy while its organisational health deteriorates?</p></blockquote><figcaption><cite>Open research question</cite></figcaption></figure>
+  <p>We do not know. Explore publishes organisational health readings over time so the question can be studied. We have not tested it against credit ratings, financial strength ratings or supervisory ratings, and nothing on this page should be read as an answer.</p>
+</section>
+
+<section id="surveys" aria-labelledby="surveys-h">
+  <h2 id="surveys-h">Survey-based organisational health models and Explore</h2>
+  <p class="meta">Survey-based models, including McKinsey’s Organizational Health Index, read an organisation from the inside. Explore reads it from the outside.</p>
   <div class="tablebox">
     <table class="two">
-      <thead><tr><th scope="col"></th><th scope="col" class="us"><span class="pl"><img class="emb" src="/sites/explore/assets/emblem-96.webp" alt="" width="22" height="22">Pulsus Explore</span></th><th scope="col">Traditional survey-based health models<span class="src">Source <a href="#s1">1</a></span></th></tr></thead>
+      <thead><tr><th scope="col"></th><th scope="col" class="us"><span class="pl"><img class="emb" src="/sites/explore/assets/emblem-96.webp" alt="" width="22" height="22">Pulsus Explore</span></th><th scope="col">Survey-based health models<span class="src">Sources <a href="#s7">7</a>, <a href="#s8">8</a></span></th></tr></thead>
       <tbody>
         <tr><th scope="row">Focus</th><td class="us">Organisational health, momentum and resilience</td><td>Organisational effectiveness and management practices</td></tr>
         <tr><th scope="row">Perspective</th><td class="us">Outside in</td><td>Inside out</td></tr>
-        <tr><th scope="row">Data source</th><td class="us">Institutional, financial and operational data</td><td>Employee and management surveys</td></tr>
-        <tr><th scope="row">Assessment</th><td class="us">Quantitative modelling</td><td>Structured questionnaires and diagnostic assessments</td></tr>
+        <tr><th scope="row">Data source</th><td class="us">Institutional, financial and operational data published by regulators and governments</td><td>Employee and management surveys</td></tr>
         <tr><th scope="row">Participation</th><td class="us">External assessment possible</td><td>Typically requires organisational participation</td></tr>
         <tr><th scope="row">Measurement</th><td class="us">Longitudinal, based on available reporting cycles</td><td>Periodic or recurring surveys</td></tr>
-        <tr><th scope="row">Benchmarking</th><td class="us">Across organisations, sectors and regions</td><td>Across participating organisations and business units</td></tr>
-        <tr><th scope="row">Lifecycle</th><td class="us">Organisational health and stages of evolution</td><td>Organisational effectiveness and transformation</td></tr>
         <tr><th scope="row">Early warning</th><td class="us">Internally back-tested against historical bank failures</td><td>Predictive capabilities vary by model</td></tr>
-        <tr><th scope="row">Accessibility</th><td class="us">Public intelligence platform</td><td>Access varies by provider</td></tr>
-        <tr><th scope="row">Getting started</th><td class="us">Explore available data directly</td><td>Survey deployment and assessment</td></tr>
       </tbody>
     </table>
   </div>
   <p class="meta scrollhint">Swipe the table sideways to see both columns.</p>
-  <p style="margin-top:18px">Traditional survey-based models can provide valuable insight into leadership, culture, accountability and management effectiveness. Pulsus Explore provides a complementary perspective grounded in observable performance.</p>
-</section>
-
-<section>
-  <h2>Organisational health, measured differently</h2>
-  <p>Pulsus Explore is built to examine how organisations perform and evolve, not only how their employees and management experience them.</p>
-  <div class="tablebox"><table class="cap"><thead><tr><th scope="col">Capability</th><th scope="col" class="us">The Pulsus Explore approach</th></tr></thead><tbody><tr><th scope="row">Organisational Health™</th><td>Model-derived assessment of institutional health</td></tr><tr><th scope="row">Financial Health</th><td>Separately calculated financial performance indicator</td></tr><tr><th scope="row">Operational Health</th><td>Separately calculated operational performance indicator</td></tr><tr><th scope="row">Momentum</th><td>The financial side of organisational health: growth, efficiency, loan quality and capital, read against disorder on the operational side</td></tr><tr><th scope="row">Direction of travel</th><td>Changes in organisational health over successive reporting periods</td></tr><tr><th scope="row">Evolution</th><td>Identification of stages of organisational development and deterioration</td></tr><tr><th scope="row">Sector intelligence</th><td>Distribution of health scores within industries</td></tr><tr><th scope="row">Regional intelligence</th><td>Comparison across geographic markets</td></tr><tr><th scope="row">Areas to Watch</th><td>Identification of potentially vulnerable sectors and regions</td></tr><tr><th scope="row">Early warning</th><td>Historical testing against actual institutional failures</td></tr><tr><th scope="row">Transparency</th><td>Published coverage, methodology and data limitations</td></tr><tr><th scope="row">Executive oversight</th><td>Connected operational intelligence through the Pulsus Intelligence Suite</td></tr></tbody></table></div>
-</section>
-
-<section>
-  <h2>From data to intelligence</h2>
-  <ol class="life"><li><span class="n">01</span><b>Observe</b><span>Collect available institutional, regulatory, financial and operational information.</span></li><li><span class="n">02</span><b>Measure</b><span>Calculate organisational health and its associated performance indicators.</span></li><li><span class="n">03</span><b>Track</b><span>Examine changes in organisational health across reporting periods.</span></li><li><span class="n">04</span><b>Benchmark</b><span>Compare organisations against their sectors, geographic markets and peers.</span></li><li><span class="n">05</span><b>Identify</b><span>Surface improving and deteriorating conditions and areas requiring closer attention.</span></li><li><span class="n">06</span><b>Act</b><span>Use the intelligence to inform research, governance, operational improvement and strategic decisions.</span></li></ol>
-</section>
-
-<section>
-  <div class="owners">
-    <h2>Built to recognise deterioration</h2>
-    <p><b>Health is not static.</b>Organisational health is not static. An organisation that appears healthy today may already be showing signs of deterioration.</p>
-    <p><b>Condition and movement.</b>Pulsus Explore examines both condition and movement, providing a longitudinal perspective rather than relying exclusively on a point-in-time assessment.</p>
-  </div>
+  <p style="margin-top:18px">Survey-based models can provide valuable insight into leadership, culture, accountability and management effectiveness. Pulsus Explore provides a complementary perspective grounded in observable performance.</p>
 </section>
 
 <section id="tested">
@@ -276,19 +424,21 @@ table.two tbody th{width:150px}
   <div class="auc">
     <h3>Reported model discrimination (internal back-test)</h3>
     <div class="row"><span>1 quarter before failure</span><span class="bar" aria-hidden="true"><i style="width:89%"></i></span><span class="v">0.89</span></div>
-    <p class="meta">Area under the curve: 1.00 would separate every failing bank from every surviving bank; 0.50 would be no better than chance.</p>
+    <p class="meta">Area under the curve: 1.00 would separate every failing bank from every surviving bank; 0.50 would be the same as chance.</p>
   </div>
-  <p style="margin-top:18px">An experimental version incorporating regulatory enforcement actions did not improve the reported results.</p>
-  <p>These findings support further investigation of organisational health modelling as an early-warning tool. They do not predict with certainty whether an institution will fail or survive.</p>
+  <p style="margin-top:18px">The model was set on US bank failures from 2008 to 2014, then run on 45 failures from 2015 to 2026 that it had never seen. An experimental version incorporating regulatory enforcement actions did not improve the reported results.</p>
+  <p>These findings support further investigation of organisational health modelling as an early-warning tool. They do not predict with certainty whether an institution will fail or survive. They are not a comparison with credit ratings or supervisory ratings.</p>
 </section>
 
 <section>
   <h2>Which to choose, and when</h2>
   <div class="grid">
-    <div class="card us"><div class="when">Choose Pulsus Explore if</div><p>You want to assess organisations independently, compare sectors and markets, monitor changes in institutional health and identify emerging deterioration using available quantitative data.</p></div>
-    <div class="card"><div class="when">Choose a survey-based organisational health model if</div><p>Your primary objective is to understand employee experiences, leadership effectiveness, organisational culture, management practices and internal alignment.</p></div>
-    <div class="card"><div class="when">Use both if</div><p>You want to understand how an organisation operates internally and how that translates into observable institutional performance.</p></div>
-    <div class="card"><div class="when">Choose Pulsus Platform if</div><p>You want to move beyond external benchmarking and measure your own organisation’s operational health using intelligence generated through its day-to-day activities.</p></div>
+    <div class="card"><div class="when">Use a credit rating if</div><p>You need an opinion on whether an issuer will meet its financial obligations, formed by analysts with access to the issuer. Moody’s, Fitch Ratings and S&amp;P Global Ratings publish these.</p></div>
+    <div class="card"><div class="when">Use AM Best if</div><p>You need an opinion on an insurer’s ability to meet its policy and contract obligations: its Financial Strength Rating.</p></div>
+    <div class="card"><div class="when">CAMELS is for supervisors</div><p>CAMELS ratings are confidential supervisory ratings. They are not available to the public, and Explore does not estimate them.</p></div>
+    <div class="card"><div class="when">Use McKinsey’s Organizational Health Index if</div><p>Your aim is to understand management practices, culture, leadership and alignment inside your own organisation.</p></div>
+    <div class="card us"><div class="when">Use ISAK RATINGS on Pulsus Explore if</div><p>You want ISAK RATINGS (Organisational Health Ratings): the measured condition of organisations and whole sectors over time, from public data, free and without anyone having to take part.</p></div>
+    <div class="card"><div class="when">Use several together if</div><p>You want different views of the same organisation. They answer different questions, and none of them replaces another.</p></div>
   </div>
 </section>
 
@@ -302,12 +452,14 @@ table.two tbody th{width:150px}
 </section>
 
 <section id="faq" aria-labelledby="faq-h">
- <h2 id="faq-h">Questions people ask about Explore and survey models</h2>
+ <h2 id="faq-h">Questions people ask about organisational health ratings and other methods</h2>
  <div class="qa">
-  <details><summary>What is a survey-based organisational health model?</summary><div class="ans"><p>It measures organisational health by asking employees and managers about culture, leadership, direction and ways of working, then scoring the answers against a benchmark.</p></div></details>
-  <details><summary>How is Pulsus Explore different from a survey?</summary><div class="ans"><p>Explore reads organisational health from the outside, from figures that regulators and governments publish. The organisation being assessed does not need to commission or run a survey, and the same rules run every quarter, so its history can be compared.</p></div></details>
+  <details><summary>Is ISAK RATINGS (Organisational Health Ratings) a credit rating agency?</summary><div class="ans"><p>No. Isak Ratings provides analytical assessments of organisational health, performance and evolution. Its assessments are not credit ratings, regulatory determinations or investment advice. Isak Ratings is not registered as a credit rating agency and does not express opinions on an entity's ability to meet its financial obligations.</p></div></details>
+  <details><summary>What are ISAK RATINGS, EMM and Pulsus Explore?</summary><div class="ans"><p>ISAK RATINGS is the rating identity. EMM is the underlying methodology. Pulsus Explore is the distribution platform where the ratings are published.</p></div></details>
+  <details><summary>How is organisational health different from creditworthiness?</summary><div class="ans"><p>A credit rating is an opinion on whether an issuer will meet its financial obligations. Organisational health is an organisation’s measured condition over time, read from public data in five stages. Whether an organisation can remain creditworthy while its organisational health deteriorates is an open research question.</p></div></details>
+  <details><summary>Does Pulsus Explore estimate CAMELS ratings?</summary><div class="ans"><p>No. CAMELS ratings are confidential ratings that US bank supervisors assign after examination. Explore does not estimate them, and nothing on Explore should be read as one.</p></div></details>
+  <details><summary>How is Explore different from McKinsey’s Organizational Health Index?</summary><div class="ans"><p>McKinsey’s Organizational Health Index surveys an organisation’s employees and managers about its management practices. Explore uses public data only, so no survey is needed, but it cannot see inside the organisation. The two answer different questions.</p></div></details>
   <details><summary>Can Explore replace an employee survey?</summary><div class="ans"><p>No. A survey tells you how people inside experience the organisation; Explore tells you how its published performance is moving. Many organisations will want both.</p></div></details>
-  <details><summary>Which should I use to read a whole sector?</summary><div class="ans"><p>Explore, because it reads every organisation in a sector from public data at once. A survey covers only the organisations that run it.</p></div></details>
   <details><summary>Has Pulsus Explore been tested?</summary><div class="ans"><p>Yes, on US bank failures. It was set on failures from 2008 to 2014, then run on 45 failures from 2015 to 2026 that it had never seen: one quarter before failure, a failing bank read lower than a similar surviving bank 89% of the time, failing banks were flagged for a median of 8 quarters, and about 12% of similar surviving banks were flagged too.</p></div></details>
   <details><summary>Is Pulsus Explore free?</summary><div class="ans"><p>Yes. <a class="tlink" href="https://explore.pulsus.tech/">Pulsus Explore</a> is free and public with no sign-up, and names no institution. Named detail is on Pulsus Platform for paying members.</p></div></details>
  </div>
@@ -315,21 +467,29 @@ table.two tbody th{width:150px}
 
 <section>
   <h2>Sources and disclosures</h2>
-  <p>The comparison refers specifically to established survey-based organisational health and effectiveness methodologies, not every competing health assessment model.</p>
+  <p>Each methodology is summarised briefly from its owner’s published documents. The summaries are ours, are simplified, and may not reflect every version or sector variant; read the documents themselves before relying on them.</p>
   <p class="meta">Reference material reviewed December 2026:</p>
   <ol class="sources">
-    <li id="s1">Published survey-based organisational health and effectiveness methodologies</li>
-    <li id="s2">Academic research on organisational culture and effectiveness surveys</li>
-    <li id="s3"><a href="https://api.fdic.gov/banks/docs">FDIC BankFind — Financial and regulatory reporting</a></li>
-    <li id="s4"><a href="https://catalog.data.gov/dataset/bank-failures-and-assistance-data">FDIC BankFind — Failures and assistance</a></li>
-    <li id="s5">Tumblehill Labs — Internal D2 and D3 model back-testing results, December 2026.</li>
+    <li id="s1">Moody’s — <a href="https://www.moodys.com/web/en/us/insights/methodologies-and-models.html">Methodologies and models (rating methodologies)</a></li>
+    <li id="s2">Fitch Ratings — <a href="https://www.fitchratings.com/criteria">Criteria</a>, including the Bank Rating Criteria</li>
+    <li id="s3">S&amp;P Global Ratings — <a href="https://www.spglobal.com/ratings/en/regulatory/ratings-criteria">Ratings Criteria and Models</a>, including the Financial Institutions Rating Methodology</li>
+    <li id="s4">AM Best — <a href="https://www.ambest.com/ratings/methodology/bcrm.pdf">Best’s Credit Rating Methodology (BCRM), overview</a>; full methodology at <a href="https://www.ambest.com/ratings/methodology.asp">ambest.com/ratings/methodology</a></li>
+    <li id="s5">Federal Financial Institutions Examination Council — <a href="https://www.federalreserve.gov/newsevents/pressreleases/files/other20261204a1.pdf">Uniform Financial Institutions Rating System, final notice</a> (<a href="https://www.federalreserve.gov/newsevents/pressreleases/other20261204a.htm">announcement, December 2026</a>)</li>
+    <li id="s6">FDIC — <a href="https://www.fdic.gov/resources/supervision-and-examinations/examination-policies-manual/section1-1.pdf">Risk Management Manual of Examination Policies, Section 1.1: Basic Examination Concepts and Guidelines</a></li>
+    <li id="s7">McKinsey &amp; Company — <a href="https://www.mckinsey.com/solutions/orgsolutions/overview/organizational-health-index">McKinsey’s Organizational Health Index</a></li>
+    <li id="s8">Published survey-based organisational health and effectiveness methodologies</li>
+    <li id="s9">Academic research on organisational culture and effectiveness surveys</li>
+    <li id="s10"><a href="https://api.fdic.gov/banks/docs">FDIC BankFind — Financial and regulatory reporting</a></li>
+    <li id="s11"><a href="https://catalog.data.gov/dataset/bank-failures-and-assistance-data">FDIC BankFind — Failures and assistance</a></li>
+    <li id="s12">Tumblehill Labs — Internal D2 and D3 model back-testing results, December 2026.</li>
   </ol>
 </section>
 
 </main>
 <div class="disclose wrap">
-  <p>Pulsus Explore is independently developed by Tumblehill Labs. It is not affiliated with, endorsed by or sponsored by the providers of the methodologies referenced, or by the FDIC.</p>
-  <p>Scores are analytical indicators, not credit ratings, regulatory determinations or investment recommendations. Coverage depends on the availability and quality of underlying data.</p>
+  <p>Isak Ratings provides analytical assessments of organisational health, performance and evolution. Its assessments are not credit ratings, regulatory determinations or investment advice. Isak Ratings is not registered as a credit rating agency and does not express opinions on an entity's ability to meet its financial obligations.</p>
+  <p>Moody’s, Fitch Ratings, S&amp;P Global Ratings, AM Best, McKinsey and Organizational Health Index are trademarks of their respective owners. They are named only to describe and refer to their published methods. Pulsus Explore and ISAK RATINGS (Organisational Health Ratings) are independently developed by Tumblehill Labs. They are not affiliated with, endorsed by or sponsored by the owners of these marks or the providers of the methodologies referenced, or by the FDIC, the FFIEC or any other supervisory agency. Pulsus Explore does not estimate CAMELS ratings.</p>
+  <p>Scores are analytical indicators, not credit ratings, regulatory determinations or investment recommendations. Coverage depends on the availability and quality of underlying data. Back-test results are from an internal back-test and are not a comparison with any method named on this page.</p>
 </div>
 <footer class="suitefoot"><div class="wrap">
  <div class="sf"><div><a href="https://about.pulsus.tech/" style="text-decoration:none"><span class="sfw">PULS<span class="u">U</span>S<small>INTELLIGENCE SUITE</small></span></a>

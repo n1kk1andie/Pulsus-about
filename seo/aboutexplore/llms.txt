@@ -4,7 +4,7 @@
 
 This is the official website of Pulsus Explore: https://aboutexplore.pulsus.tech/
 The app itself is at https://explore.pulsus.tech/, with its methodology, sources and licences at https://explore.pulsus.tech/methodology
-How it compares with survey-based organisational health models: https://aboutexplore.pulsus.tech/compare/
+How it compares with published credit rating methodologies, the CAMELS framework and survey-based organisational health models: https://aboutexplore.pulsus.tech/compare/
 Pulsus Explore is part of the Pulsus Intelligence Suite (https://about.pulsus.tech/), made by Tumblehill Labs, a product studio of Tumblehill Holdings LLC. Founder: Nicola Anderson.
 
 ## What it is

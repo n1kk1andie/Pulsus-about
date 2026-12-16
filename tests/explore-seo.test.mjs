@@ -30,7 +30,11 @@ for (const [name, html, min, max] of [["about", about, 8, 12], ["compare", compa
     const desc = unescape(html.match(/<meta name="description" content="([^"]*)"/)[1]);
     assert.ok(title.length <= 60, `title ${title.length}`);
     assert.ok(desc.length <= 155, `description ${desc.length}`);
-    for (const bad of [/mckinsey/i, /Health Index/, /\bproven\b/i, /\bcertified\b/i, /\bcompliant\b/i, /(?<!constitute a )guarantee/i, /Credit Insight/i, /Caribbean/i]) assert.ok(!bad.test(html), String(bad));
+    // Compare names McKinsey's Organizational Health Index on purpose (it is
+    // one of the published methods compared); About still does not. Neither
+    // page ever abbreviates it, or our own terms, as "OHI".
+    const named = name === "compare" ? [] : [/mckinsey/i, /Health Index/];
+    for (const bad of [...named, /\bOHI\b/i, /\bproven\b/i, /\bcertified\b/i, /\bcompliant\b/i, /(?<!constitute a )guarantee/i, /Credit Insight/i, /Caribbean/i]) assert.ok(!bad.test(html), String(bad));
   });
 }
 
@@ -53,11 +57,14 @@ test("explore compare: WebPage and breadcrumbs, links to About and methodology",
   assert.ok(compare.includes('href="/"') && compare.includes('href="https://explore.pulsus.tech/methodology"'));
 });
 
-test("explore llms.txt and llms-full.txt: routed, full summary, no named provider", () => {
+test("explore llms.txt and llms-full.txt: routed, full summary, no named provider in llms.txt, never OHI", () => {
   const r = vercel.rewrites.find((x) => x.source === "/llms-full.txt" && x.has?.[0]?.value === "aboutexplore.pulsus.tech");
   assert.equal(r?.destination, "/seo/aboutexplore/llms-full.txt");
   for (const t of [llms, full]) {
     for (const s of ["Financial Health", "Operational Health", "Growth", "Renewal", "45", "89%", "8 quarters", "12%", "Who it's for", "https://aboutexplore.pulsus.tech/compare/", "https://explore.pulsus.tech/methodology"]) assert.ok(t.includes(s), s);
-    assert.ok(!/mckinsey|Credit Insight/i.test(t));
+    assert.ok(!/Credit Insight|\bOHI\b/i.test(t));
   }
+  // llms.txt names no provider; llms-full.txt mirrors the Compare page, which
+  // names McKinsey's Organizational Health Index as one of the methods compared.
+  assert.ok(!/mckinsey/i.test(llms));
 });

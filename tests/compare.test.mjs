@@ -94,10 +94,19 @@ for (const page of ["risk", "tech", "quality", "accord", "communique", "cx", "ta
   });
 }
 
+// The Compare page's mirror in llms-full.txt: everything from its "(full page
+// text)" heading to the end of the file.
+const EXPLORE_MIRROR_H = "## Organisational health compared with credit ratings, CAMELS and McKinsey’s Organizational Health Index (full page text)";
+function explorePageMirror(full) {
+  const i = full.indexOf(EXPLORE_MIRROR_H);
+  assert.ok(i >= 0, "llms-full.txt has the Compare page's full text section");
+  return full.slice(i);
+}
+
 test("explore/compare: back-test figures as published for D2-2026-12d (12% of survivors flagged; only the one-quarter AUC, 0.89)", () => {
   const html = read("sites/explore/compare/index.html");
   const full = read("seo/aboutexplore/llms-full.txt");
-  const page = full.slice(full.indexOf("## Pulsus Explore vs survey-based organisational health models (full page text)"));
+  const page = explorePageMirror(full);
   for (const t of [html, page]) {
     assert.ok(!t.includes("15%"), "the surviving-banks figure is 12%, not 15%");
     assert.ok(t.includes("12%"));
@@ -115,4 +124,76 @@ test("Explore about pages: the back-test's surviving-banks figure is 12% everywh
     assert.ok(!/\bguarantee|\bcertified\b|\bproven\b|\bcompliant\b/i.test(t), `${p}: a banned claim word`);
   }
   assert.ok(read("sites/explore/compare/index.html").includes("They do not predict with certainty whether an institution will fail or survive."));
+});
+
+// Explore Compare sets organisational health (ISAK RATINGS, on Pulsus Explore)
+// beside six published methodologies. It names each authority with a link to
+// its published method, keeps the disclosure and the back-test figures, never
+// claims to beat anyone, never estimates CAMELS and never writes "OHI".
+const EXPLORE_DISCLOSURE = "Isak Ratings provides analytical assessments of organisational health, performance and evolution. Its assessments are not credit ratings, regulatory determinations or investment advice. Isak Ratings is not registered as a credit rating agency and does not express opinions on an entity's ability to meet its financial obligations.";
+const EXPLORE_QUESTION = "Can an organisation remain creditworthy while its organisational health deteriorates?";
+const AUTHORITIES = [
+  ["Moody’s", /href="https:\/\/(www\.)?moodys\.com\/[^"]*"/],
+  ["Fitch Ratings", /href="https:\/\/www\.fitchratings\.com\/[^"]*"/],
+  ["S&P Global Ratings", /href="https:\/\/www\.spglobal\.com\/ratings\/[^"]*"/],
+  ["AM Best", /href="https:\/\/www\.ambest\.com\/[^"]*"/],
+  ["CAMELS", /href="https:\/\/www\.(federalreserve|fdic|ffiec)\.gov\/[^"]*"/],
+  ["McKinsey’s Organizational Health Index", /href="https:\/\/www\.mckinsey\.com\/[^"]*organizational-health-index[^"]*"/],
+];
+const exploreText = (html) => html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ");
+const BANNED = /\boutperform|\bmore accurate\b|\bbetter than\b|\bsuperior\b|\bproven\b|\bguarantee|\bcertified\b|\bcompliant\b|\bpatented\b|patent[- ]pending|\bAstrum\b|\bGeo\b/i;
+const CAMELS_ESTIMATE = /CAMELS[^.]{0,30}\b(rating|composite|score)s?\s+(of|is|was|would be|at|=)\s*[1-5]\b|\b(estimated|implied|shadow|predicted) CAMELS\b|CAMELS[- ][1-5]\b|\b[1-5]-rated\b/i;
+
+test("explore/compare: six authorities named, each with a link to its published methodology", () => {
+  const html = read("sites/explore/compare/index.html");
+  const text = exploreText(html);
+  for (const [name, link] of AUTHORITIES) {
+    assert.ok(text.includes(name), `${name} is named`);
+    assert.match(html, link, `${name}: https link to its published methodology`);
+  }
+  assert.ok(text.includes("Uniform Financial Institutions Rating System"));
+  assert.match(text, /Capital adequacy, Asset quality, Management, Earnings, Liquidity and Sensitivity to market risk/);
+  assert.ok(text.includes("Explore does not estimate CAMELS ratings"));
+  // One authority row each, plus ours, in the side-by-side table, with all six columns.
+  const table = html.match(/<table class="auth">[\s\S]*?<\/table>/)[0];
+  assert.equal((table.match(/<th scope="row">/g) || []).length, 7);
+  for (const col of ["Objective", "Inputs", "Method", "Outputs", "Strengths", "Limitations"]) assert.ok(table.includes(`<th scope="col">${col}</th>`), col);
+});
+
+test("explore/compare: ISAK RATINGS roles, disclosure, research question, brand descriptor", () => {
+  const html = read("sites/explore/compare/index.html");
+  const text = exploreText(html);
+  for (const t of [text, explorePageMirror(read("seo/aboutexplore/llms-full.txt"))]) {
+    assert.ok(t.includes(EXPLORE_QUESTION), "research question, verbatim");
+    assert.match(t, /open research question/i);
+    assert.ok(t.includes("ISAK RATINGS (Organisational Health Ratings)"), "brand with its descriptor");
+    assert.match(t, /ISAK RATINGS is the rating identity\. EMM is the underlying methodology\. Pulsus Explore is the distribution platform where the ratings are published\./);
+    assert.ok(t.includes(EXPLORE_DISCLOSURE), "disclosure, verbatim");
+  }
+  // The disclosure near the top (before the comparison) and in the footer disclosures.
+  assert.ok(html.indexOf(EXPLORE_DISCLOSURE) < html.indexOf('id="side-by-side"'), "disclosure near the top");
+  const disclose = html.match(/<div class="disclose wrap">[\s\S]*?<\/div>/)[0];
+  assert.ok(disclose.includes(EXPLORE_DISCLOSURE), "disclosure in the footer disclosures");
+  for (const mark of ["Moody’s", "Fitch Ratings", "S&amp;P Global Ratings", "AM Best", "McKinsey", "Organizational Health Index"]) assert.ok(disclose.includes(mark), `trademark notice names ${mark}`);
+  assert.match(disclose, /trademarks of their respective owners/);
+  // Isak Ratings is written in capitals everywhere except inside the legal disclosure.
+  assert.ok(!/Isak Ratings/.test(text.split(EXPLORE_DISCLOSURE).join(" ")), "mixed-case Isak Ratings only inside the disclosure");
+});
+
+test("explore/compare: back-test figures kept, no claims of superiority, no CAMELS estimate, never OHI", () => {
+  const html = read("sites/explore/compare/index.html");
+  const pages = [["page", html, exploreText(html)], ["llms-full mirror", null, explorePageMirror(read("seo/aboutexplore/llms-full.txt"))]];
+  for (const [name, raw, t] of pages) {
+    assert.ok(t.includes("12%") && t.includes("0.89"), `${name}: 12% and 0.89`);
+    assert.match(t, /Reported model discrimination \(internal back-test\)/, `${name}: labelled as an internal back-test`);
+    for (const v of ["15%", "0.85", "0.83", "0.77"]) assert.ok(!t.includes(v), `${name}: ${v} is not cited`);
+    for (const s of ["8 quarters", "45 failures", "2015 to 2026", "2008 to 2014"]) assert.ok(t.includes(s), `${name}: ${s}`);
+    assert.ok(!/\bOHI\b/i.test(raw ?? t), `${name}: never "OHI"`);
+    assert.ok(!BANNED.test(raw ?? t), `${name}: ${(raw ?? t).match(BANNED)?.[0]}`);
+    assert.ok(!CAMELS_ESTIMATE.test(t), `${name}: ${t.match(CAMELS_ESTIMATE)?.[0]}`);
+  }
+  // Every JSON-LD block parses and none abbreviates the index.
+  const blocks = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)];
+  assert.ok(blocks.length >= 1);
+  for (const [, b] of blocks) { JSON.parse(b); assert.ok(!/\bOHI\b/i.test(b)); }
 });
