@@ -310,3 +310,22 @@ test("explore/compare: positioning, EMM, McKinsey as organisational health, bran
   assert.ok(html.includes("<h1>Organisational health, beside credit ratings, CAMELS and survey models.</h1>"));
   assert.ok(!html.includes('class="subhead"'));
 });
+
+test("explore/compare: findable by search engines (no noindex anywhere, allowed in robots.txt, in the sitemap with today's lastmod, canonical, title and description)", () => {
+  const html = read("sites/explore/compare/index.html");
+  assert.ok(!/<meta[^>]+name="(robots|googlebot|bingbot)"[^>]*noindex/i.test(html), "no noindex meta");
+  for (const h of vercel.headers ?? []) {
+    const robots = h.headers.find((x) => /x-robots-tag/i.test(x.key));
+    if (robots && /noindex/i.test(robots.value)) assert.ok(!/^\/(compare|:path|\(\.\*\))/.test(h.source) || h.source.startsWith("/webby"), `X-Robots-Tag noindex on ${h.source}`);
+  }
+  const robots = read("seo/aboutexplore/robots.txt");
+  const general = robots.slice(robots.indexOf("User-agent: Googlebot"));
+  assert.ok(/Allow: \//.test(general) && !/Disallow: \/compare/.test(general), "Googlebot and Bingbot may read /compare/");
+  assert.match(robots, /Sitemap: https:\/\/aboutexplore\.pulsus\.tech\/sitemap\.xml/);
+  assert.match(read("seo/aboutexplore/sitemap.xml"), /<loc>https:\/\/aboutexplore\.pulsus\.tech\/compare\/<\/loc>\s*<lastmod>2026-12-16<\/lastmod>/);
+  assert.ok(html.includes('<link rel="canonical" href="https://aboutexplore.pulsus.tech/compare/">'));
+  const title = /<title>([^<]+)<\/title>/.exec(html)?.[1] ?? "";
+  assert.ok(title.length >= 20 && title.length <= 60, `title ${title.length}`);
+  const desc = /<meta name="description" content="([^"]+)"/.exec(html)?.[1] ?? "";
+  assert.ok(desc.length >= 110 && desc.length <= 160, `description ${desc.length}`);
+});
