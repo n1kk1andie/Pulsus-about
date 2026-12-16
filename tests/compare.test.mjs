@@ -131,6 +131,8 @@ test("Explore about pages: the back-test's surviving-banks figure is 12% everywh
 // its published method, keeps the disclosure and the back-test figures, never
 // claims to beat anyone, never estimates CAMELS and never writes "OHI".
 const EXPLORE_DISCLOSURE = "Isak Ratings provides analytical assessments of organisational health, performance and evolution. Its assessments are not credit ratings, regulatory determinations or investment advice. Isak Ratings is not registered as a credit rating agency and does not express opinions on an entity's ability to meet its financial obligations.";
+const EXPLORE_INTRO = "Isak Ratings measures an organisation’s capacity to grow, operate in an orderly manner and renew itself over time. Its methodology uses measurable financial, operational and institutional signals. It can be applied internally using organisational data or externally using publicly available data, as demonstrated through Pulsus Explore.";
+const EXPLORE_EMM = "The Entropic Markov Model (EMM) assesses organisational health through measurable signals of momentum and disorder, tracking changes in organisational condition over time. It can use internal organisational data or publicly available institutional data.";
 const EXPLORE_QUESTION = "Can an organisation remain creditworthy while its organisational health deteriorates?";
 const AUTHORITIES = [
   ["Moody’s", /href="https:\/\/(www\.)?moodys\.com\/[^"]*"/],
@@ -167,7 +169,7 @@ test("explore/compare: ISAK RATINGS roles, disclosure, research question, brand 
     assert.ok(t.includes(EXPLORE_QUESTION), "research question, verbatim");
     assert.match(t, /open research question/i);
     assert.ok(t.includes("ISAK RATINGS (Organisational Health Ratings)"), "brand with its descriptor");
-    assert.match(t, /ISAK RATINGS is the rating identity\. EMM is the underlying methodology\. Pulsus Explore is the distribution platform where the ratings are published\./);
+    assert.ok(t.includes("ISAK RATINGS is the rating provider for Organisational Health Ratings. EMM, the Entropic Markov Model, is its methodology. Pulsus Platform is its internal application, using an organisation’s own data. Pulsus Explore is its external application, using publicly available data."), "brand architecture FAQ");
     assert.ok(t.includes(EXPLORE_DISCLOSURE), "disclosure, verbatim");
   }
   // The disclosure near the top (before the comparison) and in the footer disclosures.
@@ -176,8 +178,12 @@ test("explore/compare: ISAK RATINGS roles, disclosure, research question, brand 
   assert.ok(disclose.includes(EXPLORE_DISCLOSURE), "disclosure in the footer disclosures");
   for (const mark of ["Moody’s", "Fitch Ratings", "S&amp;P Global Ratings", "AM Best", "McKinsey", "Organizational Health Index"]) assert.ok(disclose.includes(mark), `trademark notice names ${mark}`);
   assert.match(disclose, /trademarks of their respective owners/);
-  // Isak Ratings is written in capitals everywhere except inside the legal disclosure.
-  assert.ok(!/Isak Ratings/.test(text.split(EXPLORE_DISCLOSURE).join(" ")), "mixed-case Isak Ratings only inside the disclosure");
+  // "Isak Ratings" in mixed case only in the owner's intro description and the
+  // disclosure; "ISAK RATINGS" in capitals everywhere else, including the
+  // title, meta tags and JSON-LD.
+  for (const [name, t] of [["page", html], ["llms-full mirror", explorePageMirror(read("seo/aboutexplore/llms-full.txt"))]]) {
+    assert.ok(!/Isak Ratings/.test(t.split(EXPLORE_INTRO).join(" ").split(EXPLORE_DISCLOSURE).join(" ")), `${name}: mixed-case Isak Ratings only in the intro and the disclosure`);
+  }
 });
 
 test("explore/compare: back-test figures kept, no claims of superiority, no CAMELS estimate, never OHI", () => {
@@ -218,12 +224,89 @@ test("explore/compare: Isak Ratings isn't defined as public-data-only; public da
     assert.ok(!t.includes("Renewal, Drift and Decay"), "the old stage names and order");
     assert.ok(t.includes("Growth, Stability, Drift, Strain (Decay) and Renewal"));
     assert.ok(!t.includes("it is answered from public data only."), "Isak Ratings itself isn't public-data-only");
-    assert.ok(t.includes("On Pulsus Explore, it is answered from public data only; the same method can also be applied to an organisation’s own data."));
-    assert.ok(t.includes("On Explore: public data only, as published by regulators and governments"));
+    assert.ok(t.includes(EXPLORE_INTRO), "the methodology is described as internal and external, Explore as one application");
+    assert.ok(t.includes("On Explore: quarterly, from figures that regulators and governments publish"));
     assert.ok(t.includes("On Explore: public data only, with no analyst judgement and no examination"));
     assert.ok(t.includes("On Explore, our approach uses public data only"));
     assert.ok(!/ISAK RATINGS \(Organisational Health Ratings\), on Pulsus Explore/.test(t));
   }
   assert.ok(!/<meta name="description" content="[^"]*from public data/.test(html));
   assert.ok(!/og:description" content="[^"]*Isak Ratings/.test(html), "mixed-case Isak Ratings only inside the disclosure");
+});
+
+// The owner's positioning: Isak Ratings / EMM is the methodology; Pulsus
+// Platform applies it internally and Pulsus Explore externally. McKinsey's
+// Organizational Health Index is organisational health measured by survey.
+test("explore/compare: positioning, EMM, McKinsey as organisational health, brand cards, back-test scope", () => {
+  const html = read("sites/explore/compare/index.html");
+  const text = exploreText(html);
+  const mirror = explorePageMirror(read("seo/aboutexplore/llms-full.txt"));
+  // Sentences, also cut at table cells, list items and paragraphs, so a cell
+  // without a full stop is not run into the next one.
+  const sentences = (t) => t.split(/(?<=[.?!])\s+|\s\|\s|\n+/);
+  const blocks = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, " ").replace(/<\/(td|th|p|li|div|h\d|b|span)>/g, "\n").replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/[ \t]+/g, " ");
+  for (const [name, t] of [["page", text], ["llms-full mirror", mirror]]) {
+    const split = name === "page" ? blocks : t;
+    // The intro, verbatim, with the disclosure right after it.
+    const i = t.indexOf(EXPLORE_INTRO);
+    assert.ok(i >= 0, `${name}: intro verbatim`);
+    assert.equal(t.slice(i + EXPLORE_INTRO.length).trimStart().indexOf(EXPLORE_DISCLOSURE), 0, `${name}: disclosure right after the intro`);
+    assert.ok(!/narrower/i.test(t), `${name}: a different question, not a narrower one`);
+    // EMM, verbatim; no "every quarter" or "figures that regulators publish" in any EMM sentence.
+    assert.ok(t.includes(EXPLORE_EMM), `${name}: EMM text`);
+    for (const s of sentences(split).filter((s) => /\bEMM\b|Entropic Markov Model/.test(s))) {
+      assert.ok(!/every quarter|figures that regulators and governments publish/.test(s), `${name}: EMM sentence tied to Explore: ${s}`);
+    }
+    assert.ok(!/scientific methodology|patent/i.test(t), `${name}: no "scientific methodology" or patent wording`);
+    // Section renamed.
+    assert.ok(t.includes("What each methodology can see") && !/go(es)? deeper/i.test(t), `${name}: "What each methodology can see"`);
+    // Four questions; McKinsey is organisational health, measured by survey.
+    assert.ok(t.includes("Four different questions") && !t.includes("Five different questions"), `${name}: four questions`);
+    assert.ok(t.includes("Organisational effectiveness is a separate question; none of the methods compared here primarily measures it."), `${name}: effectiveness kept distinct`);
+    assert.ok(!/Organisational effectiveness[^.]{0,40}McKinsey|McKinsey’s Organizational Health Index[^.]{0,20}Organisational effectiveness/.test(t), `${name}: McKinsey is not classed as organisational effectiveness`);
+    assert.ok(t.includes("Survey-based: McKinsey’s Organizational Health Index") || t.includes("Survey-based (McKinsey’s Organizational Health Index)"), `${name}: McKinsey under organisational health`);
+    // Back-test additions, verbatim.
+    for (const s of [
+      "About two years (median)",
+      "for the 38 of the 45 failures with a reading one quarter before failure",
+      "The bank back-test used financial momentum signals only (none of the failed banks had complaints data), so it does not yet show the separate contribution of operational disorder.",
+      "Back-tested on Explore's external, public-data reading of US banks; the internal application has not been back-tested.",
+    ]) assert.ok(t.includes(s), `${name}: ${s}`);
+    assert.ok(!t.includes("Up to two years"), `${name}: the median, not "up to"`);
+    // No claim that the internal application is validated.
+    assert.ok(!/validat/i.test(t), `${name}: nothing is called validated`);
+    for (const s of sentences(split).filter((s) => /\binternal/i.test(s) && /back-tested/i.test(s))) {
+      assert.ok(/the internal application has not been back-tested/i.test(s), `${name}: ${s}`);
+    }
+  }
+  // Median-warning card.
+  assert.ok(html.includes('<span class="l">Median warning</span><b>8 quarters</b><span>About two years (median)</span>'));
+  // Two-column table: McKinsey's Organizational Health Index vs ISAK RATINGS, 7 rows, no peer benchmarking.
+  const hv = html.match(/<table class="two hv">[\s\S]*?<\/table>/)[0];
+  assert.ok(hv.includes("McKinsey’s Organizational Health Index") && hv.includes(">ISAK RATINGS</th>"));
+  const rows = [...hv.matchAll(/<tr><th scope="row">(.*?)<\/th><td>(.*?)<\/td><td class="us">(.*?)<\/td><\/tr>/g)].map((m) => m.slice(1));
+  assert.deepEqual(rows, [
+    ["Construct", "Organisational health", "Organisational health"],
+    ["Measurement", "Survey-based", "Data-driven"],
+    ["Evidence", "Employee and management perceptions", "Measurable institutional indicators"],
+    ["Application", "Internal", "Internal and external"],
+    ["Assessment", "Survey-based diagnostic", "Rules-based analytical assessment"],
+    ["Longitudinal tracking", "Recurring surveys", "Available reporting cycles"],
+    ["External assessment", "Requires participation", "Possible without participation"],
+  ]);
+  assert.ok(!/benchmark/i.test(hv), "no peer-benchmarking row");
+  // Five brand cards.
+  const cards = [...html.matchAll(/<div class="role[^"]*"><span class="k">(.*?)<\/span><b[^>]*>(.*?)<\/b>/g)].map((m) => [m[1], m[2]]);
+  assert.deepEqual(cards, [
+    ["Assessment discipline", "Organisational Health Ratings"],
+    ["Rating provider", "ISAK RATINGS™"],
+    ["Methodology", "Entropic Markov Model (EMM)"],
+    ["Internal assessment", "Organisational data, on Pulsus Platform"],
+    ["External assessment", "Public data, on Pulsus Explore"],
+  ]);
+  // Title rules: the title, og:title and h1 stay as decided; no sub-heading.
+  assert.ok(html.includes("<title>Organisational health vs ratings and CAMELS | Comparison</title>"));
+  assert.ok(html.includes('<meta property="og:title" content="Organisational health compared with credit ratings, CAMELS and McKinsey’s Organizational Health Index">'));
+  assert.ok(html.includes("<h1>Organisational health, beside credit ratings, CAMELS and survey models.</h1>"));
+  assert.ok(!html.includes('class="subhead"'));
 });
