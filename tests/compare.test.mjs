@@ -200,3 +200,13 @@ test("explore/compare: back-test figures kept, no claims of superiority, no CAME
   assert.ok(blocks.length >= 1);
   for (const [, b] of blocks) { JSON.parse(b); assert.ok(!/\bOHI\b/i.test(b)); }
 });
+
+test("explore/compare: the ISAK RATINGS card in 'Which to choose' isn't tied to Explore or to public data", () => {
+  const card = "You want to assess an organisation’s health, understand whether it is strengthening or deteriorating over time, and identify emerging signs of growth, disorder or renewal using measurable data rather than perception alone.";
+  const html = read("sites/explore/compare/index.html");
+  assert.ok(html.includes(`<div class="when">Use ISAK RATINGS if</div><p>${card}</p>`));
+  assert.ok(!html.includes("Use ISAK RATINGS on Pulsus Explore if"));
+  const full = read("seo/aboutexplore/llms-full.txt");
+  assert.ok(full.includes(`- Use ISAK RATINGS if: ${card}`));
+  assert.ok(!full.includes("Use ISAK RATINGS on Pulsus Explore if"));
+});

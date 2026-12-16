@@ -306,7 +306,7 @@ These findings support further investigation of organisational health modelling 
 
 - Use McKinsey’s Organizational Health Index if: Your aim is to hear from your own employees and managers about how your organisation works.
 
-- Use ISAK RATINGS on Pulsus Explore if: You want ISAK RATINGS (Organisational Health Ratings): the measured condition of organisations and whole sectors over time, from public data, free and without anyone having to take part.
+- Use ISAK RATINGS if: You want to assess an organisation’s health, understand whether it is strengthening or deteriorating over time, and identify emerging signs of growth, disorder or renewal using measurable data rather than perception alone.
 
 - Use several together if: You want different views of the same organisation. They answer different questions, and none of them replaces another.
 
