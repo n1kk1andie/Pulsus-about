@@ -191,6 +191,9 @@ test("explore/compare: back-test figures kept, no claims of superiority, no CAME
     assert.ok(!/\bOHI\b/i.test(raw ?? t), `${name}: never "OHI"`);
     assert.ok(!BANNED.test(raw ?? t), `${name}: ${(raw ?? t).match(BANNED)?.[0]}`);
     assert.ok(!CAMELS_ESTIMATE.test(t), `${name}: ${t.match(CAMELS_ESTIMATE)?.[0]}`);
+    // Only D2 is cited: no D3 model, and no claim about enforcement actions.
+    assert.ok(!/\bD3\b/.test(raw ?? t), `${name}: no D3`);
+    assert.ok(!/enforcement action/i.test(raw ?? t), `${name}: no enforcement-action claim`);
   }
   // Every JSON-LD block parses and none abbreviates the index.
   const blocks = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)];
