@@ -112,7 +112,7 @@ test("explore/compare: back-test figures as published for D2-2026-12d (12% of su
     assert.ok(t.includes("12%"));
     for (const v of ["0.85", "0.83", "0.77"]) assert.ok(!t.includes(v), `${v} isn't saved anywhere, so it isn't cited`);
     assert.ok(t.includes("0.89"));
-    assert.match(t, /Reported model discrimination \(internal back-test\)/);
+    assert.match(t, /Reported model discrimination \(in-house back-test\)/);
   }
   assert.ok(!/2 quarters before failure|4 quarters before failure|8 quarters before failure/.test(html));
 });
@@ -191,7 +191,7 @@ test("explore/compare: back-test figures kept, no claims of superiority, no CAME
   const pages = [["page", html, exploreText(html)], ["llms-full mirror", null, explorePageMirror(read("seo/aboutexplore/llms-full.txt"))]];
   for (const [name, raw, t] of pages) {
     assert.ok(t.includes("12%") && t.includes("0.89"), `${name}: 12% and 0.89`);
-    assert.match(t, /Reported model discrimination \(internal back-test\)/, `${name}: labelled as an internal back-test`);
+    assert.match(t, /Reported model discrimination \(in-house back-test\)/, `${name}: labelled as an in-house back-test`);
     for (const v of ["15%", "0.85", "0.83", "0.77"]) assert.ok(!t.includes(v), `${name}: ${v} is not cited`);
     for (const s of ["8 quarters", "45 failures", "2015 to 2026", "2008 to 2014"]) assert.ok(t.includes(s), `${name}: ${s}`);
     assert.ok(!/\bOHI\b/i.test(raw ?? t), `${name}: never "OHI"`);

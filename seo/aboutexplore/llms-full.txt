@@ -289,9 +289,9 @@ The current production model, D2, was back-tested in-house against previously un
 
 - Median warning: 8 quarters (About two years (median))
 
-- Surviving banks also flagged: 12% (Internal back-test)
+- Surviving banks also flagged: 12% (In-house back-test)
 
-#### Reported model discrimination (internal back-test)
+#### Reported model discrimination (in-house back-test)
 
 1 quarter before failure: 0.89
 
