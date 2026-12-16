@@ -93,3 +93,17 @@ for (const page of ["risk", "tech", "quality", "accord", "communique", "cx", "ta
     assert.match(html, /<th scope="row">(Focus|Enfoque)<\/th>/, "Focus row in the side-by-side table");
   });
 }
+
+test("explore/compare: back-test figures as published for D2-2026-12d (12% of survivors flagged; only the one-quarter AUC, 0.89)", () => {
+  const html = read("sites/explore/compare/index.html");
+  const full = read("seo/aboutexplore/llms-full.txt");
+  const page = full.slice(full.indexOf("## Pulsus Explore vs survey-based organisational health models (full page text)"));
+  for (const t of [html, page]) {
+    assert.ok(!t.includes("15%"), "the surviving-banks figure is 12%, not 15%");
+    assert.ok(t.includes("12%"));
+    for (const v of ["0.85", "0.83", "0.77"]) assert.ok(!t.includes(v), `${v} isn't saved anywhere, so it isn't cited`);
+    assert.ok(t.includes("0.89"));
+    assert.match(t, /Reported model discrimination \(internal back-test\)/);
+  }
+  assert.ok(!/2 quarters before failure|4 quarters before failure|8 quarters before failure/.test(html));
+});

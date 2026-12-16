@@ -204,17 +204,11 @@ Pulsus Explore vs traditional organisational health models
 
  Reported warning horizon8 quartersUp to two years
 
- Surviving banks also flagged15%Internal back-test
+ Surviving banks also flagged12%Internal back-test
 
-#### Reported model discrimination
+#### Reported model discrimination (internal back-test)
 
  1 quarter before failure0.89
-
- 2 quarters before failure0.85
-
- 4 quarters before failure0.83
-
- 8 quarters before failure0.77
 
  Area under the curve: 1.00 would separate every failing bank from every surviving bank; 0.50 would be no better than chance.
 
@@ -259,7 +253,7 @@ No. A survey tells you how people inside experience the organisation; Explore te
 Explore, because it reads every organisation in a sector from public data at once. A survey covers only the organisations that run it.
 
  Has Pulsus Explore been tested?
-Yes, on US bank failures. It was set on failures from 2008 to 2014, then run on 45 failures from 2015 to 2026 that it had never seen: one quarter before failure, a failing bank read lower than a similar surviving bank 89% of the time, failing banks were flagged for a median of 8 quarters, and about 15% of similar surviving banks were flagged too.
+Yes, on US bank failures. It was set on failures from 2008 to 2014, then run on 45 failures from 2015 to 2026 that it had never seen: one quarter before failure, a failing bank read lower than a similar surviving bank 89% of the time, failing banks were flagged for a median of 8 quarters, and about 12% of similar surviving banks were flagged too.
 
  Is Pulsus Explore free?
 Yes. Pulsus Explore is free and public with no sign-up, and names no institution. Named detail is on Pulsus Platform for paying members.
