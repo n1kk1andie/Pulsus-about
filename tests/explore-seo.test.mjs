@@ -68,3 +68,11 @@ test("explore llms.txt and llms-full.txt: routed, full summary, no named provide
   // names McKinsey's Organizational Health Index as one of the methods compared.
   assert.ok(!/mckinsey/i.test(llms));
 });
+
+test("Explore about homepage: the stage is labelled 'Strain (Decay)', as on Explore; no bare 'Decay'", async () => {
+  const { readFileSync } = await import("node:fs");
+  for (const p of ["sites/explore/index.html", "seo/aboutexplore/llms.txt", "seo/aboutexplore/llms-full.txt"]) {
+    const t = readFileSync(new URL(`../${p}`, import.meta.url), "utf8").replace(/Strain \(Decay\)/g, "").replace(/DECAY0/g, "");
+    assert.ok(!/Decay/.test(t), `${p}: a bare "Decay" label`);
+  }
+});
