@@ -107,3 +107,12 @@ test("explore/compare: back-test figures as published for D2-2026-12d (12% of su
   }
   assert.ok(!/2 quarters before failure|4 quarters before failure|8 quarters before failure/.test(html));
 });
+
+test("Explore about pages: the back-test's surviving-banks figure is 12% everywhere, and no banned claim words", () => {
+  for (const p of ["sites/explore/index.html", "sites/explore/compare/index.html", "seo/aboutexplore/llms.txt", "seo/aboutexplore/llms-full.txt"]) {
+    const t = read(p);
+    assert.ok(!t.includes("15%"), `${p}: 15% is not the published figure`);
+    assert.ok(!/\bguarantee|\bcertified\b|\bproven\b|\bcompliant\b/i.test(t), `${p}: a banned claim word`);
+  }
+  assert.ok(read("sites/explore/compare/index.html").includes("They do not predict with certainty whether an institution will fail or survive."));
+});

@@ -57,7 +57,7 @@ test("explore llms.txt and llms-full.txt: routed, full summary, no named provide
   const r = vercel.rewrites.find((x) => x.source === "/llms-full.txt" && x.has?.[0]?.value === "aboutexplore.pulsus.tech");
   assert.equal(r?.destination, "/seo/aboutexplore/llms-full.txt");
   for (const t of [llms, full]) {
-    for (const s of ["Financial Health", "Operational Health", "Growth", "Renewal", "45", "89%", "8 quarters", "15%", "Who it's for", "https://aboutexplore.pulsus.tech/compare/", "https://explore.pulsus.tech/methodology"]) assert.ok(t.includes(s), s);
+    for (const s of ["Financial Health", "Operational Health", "Growth", "Renewal", "45", "89%", "8 quarters", "12%", "Who it's for", "https://aboutexplore.pulsus.tech/compare/", "https://explore.pulsus.tech/methodology"]) assert.ok(t.includes(s), s);
     assert.ok(!/mckinsey|Credit Insight/i.test(t));
   }
 });
