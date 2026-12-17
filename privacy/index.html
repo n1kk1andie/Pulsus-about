@@ -106,6 +106,7 @@
   <ul class="sum">
     <li>These pages set <b>no cookies</b> of their own, unless you turn Analytics off: then one cookie, <code>pz_analytics</code>, remembers that choice (<a href="#turn-off">section 3</a>).</li>
     <li>We count visits with our own visit counter. It uses no cookies and does not store your IP address. It may record the name of the organisation whose network you visit from (<a href="#counter">section 3</a>).</li>
+    <li>We use Vercel Web Analytics, which records anonymous page views, country and referrer without cookies or IP addresses.</li>
     <li>The pages load typefaces from <b>Google Fonts</b>, so your browser connects to Google (<a href="#fonts">section 4</a>).</li>
     <li>If you have registered to view the Pulsus demos, your browser sends a demo-access cookie, <code>pz_demo</code>, to these pages (<a href="#demo-cookie">section 5</a>).</li>
     <li>If you ask for a demo through the form, we receive what you type (<a href="#form">section 6</a>).</li>
@@ -266,6 +267,7 @@
 <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
   <!-- Visit counter (no cookies; no IP address is kept) -->
   <script>/* Pulsus visit counter (executive.pulsus.tech/t.js). Not loaded if Analytics was turned off in the Privacy & Trust panel: cookie pz_analytics=off, see privacy-widget.js. */(function(d){if(/(?:^|;\s*)pz_analytics=off(?:;|$)/.test(d.cookie))return;var s=d.createElement("script");s.src="https://executive.pulsus.tech/t.js";s.async=true;d.head.appendChild(s)})(document);</script>
+  <script>/* Vercel Web Analytics (cookieless; no IP address is stored): anonymous page views, country, referrer and device. Not loaded if Analytics was turned off in the Privacy & Trust panel: cookie pz_analytics=off, see privacy-widget.js. */(function(d,w){if(/(?:^|;\s*)pz_analytics=off(?:;|$)/.test(d.cookie))return;w.va=w.va||function(){(w.vaq=w.vaq||[]).push(arguments)};var s=d.createElement("script");s.src="/_vercel/insights/script.js";s.defer=true;d.head.appendChild(s)})(document,window);</script>
   <script src="/assets/privacy-widget.js" data-site="pulsus" defer></script>
 </body>
 </html>

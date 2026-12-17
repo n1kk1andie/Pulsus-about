@@ -26,7 +26,7 @@ for (const key of ["risk", "tech", "quality", "accord", "communique", "cx", "tal
     assert.ok(html.includes('id="s1"') && html.includes("Sources and disclosures"));
     assert.match(html, /<title>[^<]* vs [^<]*\| [^<]*Comparison<\/title>/);
     assert.ok(/not affiliated with, endorsed by or sponsored by/.test(html));
-    for (const [, p] of html.matchAll(/src="(\/[^"]+)"/g)) assert.ok(existsSync(new URL(`..${p}`, import.meta.url)), p);
+    for (const [, p] of html.matchAll(/src="(\/[^"]+)"/g)) if (!p.startsWith("/_vercel/")) assert.ok(existsSync(new URL(`..${p}`, import.meta.url)), p);
   });
 }
 
@@ -54,7 +54,7 @@ for (const key of ["cx", "talent", "panorama"]) {
     assert.equal(html.match(/<h1\b/g).length, 1);
     assert.ok(/Fuentes y avisos/.test(html));
     assert.ok(/afiliad/.test(html));
-    for (const [, p] of html.matchAll(/src="(\/[^"]+)"/g)) assert.ok(existsSync(new URL(`..${p}`, import.meta.url)), p);
+    for (const [, p] of html.matchAll(/src="(\/[^"]+)"/g)) if (!p.startsWith("/_vercel/")) assert.ok(existsSync(new URL(`..${p}`, import.meta.url)), p);
   });
 }
 
