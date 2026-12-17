@@ -33,3 +33,14 @@ test("the privacy notice names Vercel Web Analytics in one sentence", () => {
   const html = readFileSync(path.join(ROOT, "privacy/index.html"), "utf8");
   assert.ok(html.includes("<li>We use Vercel Web Analytics, which records anonymous page views, country and referrer without cookies or IP addresses.</li>"));
 });
+
+test("every Compare page loads Vercel Web Analytics once, after the opt-out check (no visit counter added)", () => {
+  const compare = pages().filter((p) => /[\\/]compare[\\/]index\.html$/.test(p));
+  assert.ok(compare.length >= 15, `${compare.length} pages`);
+  for (const p of compare) {
+    const html = readFileSync(p, "utf8");
+    const tags = html.match(/<script>\/\* Vercel Web Analytics[^\n]*<\/script>/g) || [];
+    assert.equal(tags.length, 1, path.relative(ROOT, p));
+    assert.ok(tags[0].indexOf("pz_analytics=off") < tags[0].indexOf("/_vercel/insights/script.js"));
+  }
+});
